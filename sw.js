@@ -1,7 +1,7 @@
 // Peptide Scheduler Service Worker
-// Version 1.8.2
+// Version 1.8.3
 
-const CACHE_NAME = 'peptide-scheduler-v22';
+const CACHE_NAME = 'peptide-scheduler-v23';
 const ASSETS = [
   './',
   './index.html',
@@ -49,7 +49,8 @@ self.addEventListener('fetch', event => {
 
 // Push notification handler
 self.addEventListener('push', event => {
-  const data = event.data ? event.data.json() : {};
+  let data = {};
+  try { data = event.data ? event.data.json() : {}; } catch (e) { data = { body: event.data ? event.data.text() : '' }; }
   const title = data.title || '💉 Peptide Reminder';
   const options = {
     body: data.body || 'Time for your peptide dose!',
@@ -62,7 +63,7 @@ self.addEventListener('push', event => {
       { action: 'snooze', title: '⏰ Snooze 30 min' }
     ],
     requireInteraction: true,
-    tag: 'peptide-reminder'
+    tag: data.tag || 'peptide-reminder'
   };
   event.waitUntil(self.registration.showNotification(title, options));
 });
