@@ -59,8 +59,9 @@ bump the cache version.
 | 15   | peptide-scheduler-v18       | 1.6.9   | Guaranteed update: startup version check against version.json wipes cache on mismatch |
 | 16   | peptide-scheduler-v19       | 1.7.0   | Add Yggdrasil (green Norse/World Tree) theme |
 | 17   | peptide-scheduler-v20       | 1.8.0   | Add 6 galaxy themes: Dark Nebula, Cosmic Void, Andromeda, Solar Flare, Quantum Drift, Supernova |
+| 18   | peptide-scheduler-v21       | 1.8.1   | Fix Settings screen showing stale version 1.7.0 |
 
-**Next push should use: `peptide-scheduler-v21`**
+**Next push should use: `peptide-scheduler-v22`**
 
 ---
 
