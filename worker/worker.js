@@ -359,45 +359,52 @@ async function runDue(env, now = Date.now()) {
   if (changed) await save(env, db);
   return sent;
 }
+async function handle(req, env) {
+  const url = new URL(req.url);
+  if (req.method === "OPTIONS") return new Response(null, { status: 204, headers: cors(req) });
+  if (url.pathname === "/health") {
+    const db = await load(env);
+    return json(req, { ok: true, subscribers: Object.keys(db.subs).length, hasKeys: !!(env.VAPID_PRIVATE_KEY && env.VAPID_PUBLIC_KEY) });
+  }
+  if (req.method !== "POST") return json(req, { error: "not found" }, 404);
+  let body;
+  try {
+    body = await req.json();
+  } catch {
+    return json(req, { error: "bad json" }, 400);
+  }
+  if (url.pathname === "/sync") {
+    if (!validSub(body.subscription)) return json(req, { error: "bad subscription" }, 400);
+    const reminders = (Array.isArray(body.reminders) ? body.reminders : []).slice(0, MAX_REMINDERS).filter((r) => r && Number.isFinite(r.ts) && r.ts > Date.now() - 6e4 && r.ts < Date.now() + 40 * 864e5).map((r) => ({ id: String(r.id || "").slice(0, 60), ts: r.ts, title: String(r.title || "\u{1F489} Peptides").slice(0, 80), body: String(r.body || "").slice(0, 300) }));
+    const db = await load(env);
+    const id = await sha(body.subscription.endpoint);
+    if (!db.subs[id] && Object.keys(db.subs).length >= MAX_SUBS) return json(req, { error: "too many subscribers" }, 429);
+    db.subs[id] = { sub: { endpoint: body.subscription.endpoint, keys: body.subscription.keys }, reminders, updated: Date.now() };
+    await save(env, db);
+    return json(req, { ok: true, queued: reminders.length });
+  }
+  if (url.pathname === "/unsubscribe") {
+    const db = await load(env);
+    if (body.endpoint) {
+      delete db.subs[await sha(body.endpoint)];
+      await save(env, db);
+    }
+    return json(req, { ok: true });
+  }
+  if (url.pathname === "/test") {
+    if (!validSub(body.subscription)) return json(req, { error: "bad subscription" }, 400);
+    const res = await push(env, body.subscription, { title: "\u2705 Server alerts working", body: "Background push is connected.", tag: "test" }, 300);
+    return json(req, { ok: res.status < 300, status: res.status });
+  }
+  return json(req, { error: "not found" }, 404);
+}
 var worker_default = {
   async fetch(req, env) {
-    const url = new URL(req.url);
-    if (req.method === "OPTIONS") return new Response(null, { status: 204, headers: cors(req) });
-    if (url.pathname === "/health") {
-      const db = await load(env);
-      return json(req, { ok: true, subscribers: Object.keys(db.subs).length, hasKeys: !!(env.VAPID_PRIVATE_KEY && env.VAPID_PUBLIC_KEY) });
-    }
-    if (req.method !== "POST") return json(req, { error: "not found" }, 404);
-    let body;
     try {
-      body = await req.json();
-    } catch {
-      return json(req, { error: "bad json" }, 400);
+      return await handle(req, env);
+    } catch (e) {
+      return json(req, { ok: false, error: "server error: " + (e && e.message || e) }, 500);
     }
-    if (url.pathname === "/sync") {
-      if (!validSub(body.subscription)) return json(req, { error: "bad subscription" }, 400);
-      const reminders = (Array.isArray(body.reminders) ? body.reminders : []).slice(0, MAX_REMINDERS).filter((r) => r && Number.isFinite(r.ts) && r.ts > Date.now() - 6e4 && r.ts < Date.now() + 40 * 864e5).map((r) => ({ id: String(r.id || "").slice(0, 60), ts: r.ts, title: String(r.title || "\u{1F489} Peptides").slice(0, 80), body: String(r.body || "").slice(0, 300) }));
-      const db = await load(env);
-      const id = await sha(body.subscription.endpoint);
-      if (!db.subs[id] && Object.keys(db.subs).length >= MAX_SUBS) return json(req, { error: "too many subscribers" }, 429);
-      db.subs[id] = { sub: { endpoint: body.subscription.endpoint, keys: body.subscription.keys }, reminders, updated: Date.now() };
-      await save(env, db);
-      return json(req, { ok: true, queued: reminders.length });
-    }
-    if (url.pathname === "/unsubscribe") {
-      const db = await load(env);
-      if (body.endpoint) {
-        delete db.subs[await sha(body.endpoint)];
-        await save(env, db);
-      }
-      return json(req, { ok: true });
-    }
-    if (url.pathname === "/test") {
-      if (!validSub(body.subscription)) return json(req, { error: "bad subscription" }, 400);
-      const res = await push(env, body.subscription, { title: "\u2705 Server alerts working", body: "Background push is connected.", tag: "test" }, 300);
-      return json(req, { ok: res.status < 300, status: res.status });
-    }
-    return json(req, { error: "not found" }, 404);
   },
   async scheduled(event, env, ctx) {
     ctx.waitUntil(runDue(env));

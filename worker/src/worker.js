@@ -56,8 +56,7 @@ async function runDue(env, now = Date.now()) {
   return sent;
 }
 
-export default {
-  async fetch(req, env) {
+async function handle(req, env) {
     const url = new URL(req.url);
     if (req.method === 'OPTIONS') return new Response(null, { status: 204, headers: cors(req) });
     if (url.pathname === '/health') {
@@ -90,6 +89,12 @@ export default {
       return json(req, { ok: res.status < 300, status: res.status });
     }
     return json(req, { error: 'not found' }, 404);
+}
+
+export default {
+  async fetch(req, env) {
+    try { return await handle(req, env); }
+    catch (e) { return json(req, { ok: false, error: 'server error: ' + (e && e.message || e) }, 500); }
   },
   async scheduled(event, env, ctx) { ctx.waitUntil(runDue(env)); },
   runDue,
