@@ -1,7 +1,7 @@
 // Peptide Scheduler Service Worker
-// Version 1.8.3
+// Version 1.8.4
 
-const CACHE_NAME = 'peptide-scheduler-v23';
+const CACHE_NAME = 'peptide-scheduler-v24';
 const ASSETS = [
   './',
   './index.html',
@@ -36,12 +36,15 @@ self.addEventListener('activate', event => {
 
 // Fetch: serve from cache, fallback to network
 self.addEventListener('fetch', event => {
+  // Only cache-serve same-origin GETs. Never touch cross-origin / POST calls (push server).
+  if (event.request.method !== 'GET' || new URL(event.request.url).origin !== self.location.origin) return;
   event.respondWith(
     caches.match(event.request).then(cached => {
       return cached || fetch(event.request).catch(() => {
         if (event.request.destination === 'document') {
           return caches.match('./index.html');
         }
+        return new Response('', { status: 504, statusText: 'Offline' });
       });
     })
   );

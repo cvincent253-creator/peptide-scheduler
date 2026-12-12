@@ -62,8 +62,9 @@ bump the cache version.
 | 18   | peptide-scheduler-v21       | 1.8.1   | Fix Settings screen showing stale version 1.7.0 |
 | 19   | peptide-scheduler-v22       | 1.8.2   | Reminder slots fix, honest notification banner, timed calendar alerts (.ics), library synced to peptidedosages.com (143 entries) |
 | 20   | peptide-scheduler-v23       | 1.8.3   | Optional Cloudflare push server for real background alerts (worker/ folder) |
+| 21   | peptide-scheduler-v24       | 1.8.4   | Service worker no longer intercepts cross-origin/POST requests (fixes push server connect) |
 
-**Next push should use: `peptide-scheduler-v24`**
+**Next push should use: `peptide-scheduler-v25`**
 
 ---
 
