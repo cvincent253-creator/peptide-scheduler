@@ -326,7 +326,8 @@ function validSub(s) {
   return s && typeof s.endpoint === "string" && s.endpoint.startsWith("https://") && s.endpoint.length < 1e3 && s.keys && typeof s.keys.p256dh === "string" && typeof s.keys.auth === "string";
 }
 async function push(env, sub, data, ttl = 3600) {
-  const vapid = { subject: SUBJECT, publicKey: env.VAPID_PUBLIC_KEY, privateKey: env.VAPID_PRIVATE_KEY };
+  const clean = (k) => String(k || "").replace(/[\u2010-\u2015\u2212]/g, "-").replace(/[^A-Za-z0-9_-]/g, "");
+  const vapid = { subject: SUBJECT, publicKey: clean(env.VAPID_PUBLIC_KEY), privateKey: clean(env.VAPID_PRIVATE_KEY) };
   const payload = await buildPushPayload(
     { data: JSON.stringify(data), options: { ttl, urgency: "high" } },
     { endpoint: sub.endpoint, expirationTime: null, keys: sub.keys },
@@ -364,7 +365,7 @@ async function handle(req, env) {
   if (req.method === "OPTIONS") return new Response(null, { status: 204, headers: cors(req) });
   if (url.pathname === "/health") {
     const db = await load(env);
-    return json(req, { ok: true, subscribers: Object.keys(db.subs).length, hasKeys: !!(env.VAPID_PRIVATE_KEY && env.VAPID_PUBLIC_KEY) });
+    return json(req, { ok: true, subscribers: Object.keys(db.subs).length, hasKeys: !!(env.VAPID_PRIVATE_KEY && env.VAPID_PUBLIC_KEY), privLen: String(env.VAPID_PRIVATE_KEY || "").length, pubLen: String(env.VAPID_PUBLIC_KEY || "").length });
   }
   if (req.method !== "POST") return json(req, { error: "not found" }, 404);
   let body;
