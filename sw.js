@@ -1,17 +1,17 @@
 // Peptide Scheduler Service Worker
-// Version 1.8.6
+// Version 1.8.7
 
-const CACHE_NAME = 'peptide-scheduler-v26';
+const CACHE_NAME = 'peptide-scheduler-v27';
 const ASSETS = [
   './',
   './index.html',
   './peptide-data.json',
   './manifest.json',
-  './themes/viking-gold.jpg',
-  './themes/stormbringer.jpg',
-  './themes/blood-eagle.jpg',
-  './themes/valhalla.jpg',
-  './themes/yggdrasil.jpg'
+  './themes/viking-gold-bg.jpg',
+  './themes/stormbringer-bg.jpg',
+  './themes/blood-eagle-bg.jpg',
+  './themes/valhalla-bg.jpg',
+  './themes/yggdrasil-bg.jpg'
 ];
 
 // Install: cache assets and immediately skip waiting so the new SW activates automatically
