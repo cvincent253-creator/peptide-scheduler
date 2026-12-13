@@ -23,7 +23,13 @@ const ASSETS = [
   './themes/refined-bg.jpg',
   './themes/vital-bg.jpg',
   './themes/editorial-bg.jpg',
-  './themes/cowprint-bg.jpg'
+  './themes/cowprint-bg.jpg',
+  './themes/back-roads-bg.jpg',
+  './themes/vacancy-bg.jpg',
+  './themes/hallowed-ground-bg.jpg',
+  './themes/hunters-journal-bg.jpg',
+  './themes/crossroads-bg.jpg',
+  './themes/storm-season-bg.jpg'
 ];
 
 // Install: cache assets and immediately skip waiting so the new SW activates automatically

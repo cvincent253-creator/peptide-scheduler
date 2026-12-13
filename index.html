@@ -764,6 +764,78 @@
   html[data-theme="blood-eagle"]  #blood-eagle-header   { display: block; background: #180808; }
   html[data-theme="valhalla"]     #valhalla-header      { display: block; background: #100a28; }
   html[data-theme="yggdrasil"]    #yggdrasil-header      { display: block; background: #071408; }
+  /* ===== HUNTER THEMES (original dark-Americana art) ===== */
+  html[data-theme="back-roads"] {
+    --bg:#07080a; --card:rgba(16,18,22,0.6); --card2:rgba(16,18,22,0.5); --border:rgba(230,200,150,0.16);
+    --primary:#e0a040; --primary-dim:rgba(224,160,64,0.16); --secondary:#b8862e; --accent:#f0c070;
+    --text:#ece4d4; --text-dim:#a8a090; --text-muted:rgba(255,255,255,.55);
+    --success:#7ab648; --success-dim:rgba(122,182,72,0.15);
+    --warning:#e8a020; --warning-dim:rgba(232,160,32,0.15);
+    --danger:#e05030; --danger-dim:rgba(224,80,48,0.15); --purple:#e0a040;
+    --on-primary:#0a0806; --nav-bg:rgba(8,8,10,0.55);
+    --art: url('themes/back-roads-bg.jpg');
+  }
+  html[data-theme="vacancy"] {
+    --bg:#0a0506; --card:rgba(24,12,14,0.6); --card2:rgba(24,12,14,0.5); --border:rgba(240,170,160,0.16);
+    --primary:#e8403a; --primary-dim:rgba(232,64,58,0.16); --secondary:#c03028; --accent:#ff7a6e;
+    --text:#f0dcd8; --text-dim:#b09894; --text-muted:rgba(255,255,255,.55);
+    --success:#7ab648; --success-dim:rgba(122,182,72,0.15);
+    --warning:#e8a020; --warning-dim:rgba(232,160,32,0.15);
+    --danger:#e05030; --danger-dim:rgba(224,80,48,0.15); --purple:#e8403a;
+    --on-primary:#0a0806; --nav-bg:rgba(8,8,10,0.55);
+    --art: url('themes/vacancy-bg.jpg');
+  }
+  html[data-theme="hallowed-ground"] {
+    --bg:#06080c; --card:rgba(14,18,24,0.6); --card2:rgba(14,18,24,0.5); --border:rgba(200,210,230,0.16);
+    --primary:#c8b078; --primary-dim:rgba(200,176,120,0.16); --secondary:#9aa8c0; --accent:#e0cc98;
+    --text:#e4e6ec; --text-dim:#9ca2b0; --text-muted:rgba(255,255,255,.55);
+    --success:#7ab648; --success-dim:rgba(122,182,72,0.15);
+    --warning:#e8a020; --warning-dim:rgba(232,160,32,0.15);
+    --danger:#e05030; --danger-dim:rgba(224,80,48,0.15); --purple:#c8b078;
+    --on-primary:#0a0806; --nav-bg:rgba(8,8,10,0.55);
+    --art: url('themes/hallowed-ground-bg.jpg');
+  }
+  html[data-theme="hunters-journal"] {
+    --bg:#0b0704; --card:rgba(26,18,12,0.6); --card2:rgba(26,18,12,0.5); --border:rgba(240,200,150,0.16);
+    --primary:#d08a30; --primary-dim:rgba(208,138,48,0.16); --secondary:#a86c24; --accent:#e8b060;
+    --text:#f0e2cc; --text-dim:#b4a088; --text-muted:rgba(255,255,255,.55);
+    --success:#7ab648; --success-dim:rgba(122,182,72,0.15);
+    --warning:#e8a020; --warning-dim:rgba(232,160,32,0.15);
+    --danger:#e05030; --danger-dim:rgba(224,80,48,0.15); --purple:#d08a30;
+    --on-primary:#0a0806; --nav-bg:rgba(8,8,10,0.55);
+    --art: url('themes/hunters-journal-bg.jpg');
+  }
+  html[data-theme="crossroads"] {
+    --bg:#0a0404; --card:rgba(24,10,10,0.6); --card2:rgba(24,10,10,0.5); --border:rgba(240,170,150,0.16);
+    --primary:#c83a28; --primary-dim:rgba(200,58,40,0.16); --secondary:#a02a1c; --accent:#e86a50;
+    --text:#f0dcd4; --text-dim:#b0948c; --text-muted:rgba(255,255,255,.55);
+    --success:#7ab648; --success-dim:rgba(122,182,72,0.15);
+    --warning:#e8a020; --warning-dim:rgba(232,160,32,0.15);
+    --danger:#e05030; --danger-dim:rgba(224,80,48,0.15); --purple:#c83a28;
+    --on-primary:#0a0806; --nav-bg:rgba(8,8,10,0.55);
+    --art: url('themes/crossroads-bg.jpg');
+  }
+  html[data-theme="storm-season"] {
+    --bg:#05060c; --card:rgba(12,14,26,0.6); --card2:rgba(12,14,26,0.5); --border:rgba(180,195,250,0.16);
+    --primary:#8a9cf0; --primary-dim:rgba(138,156,240,0.16); --secondary:#6a7cd0; --accent:#b0c0ff;
+    --text:#e2e6f4; --text-dim:#9aa0b8; --text-muted:rgba(255,255,255,.55);
+    --success:#7ab648; --success-dim:rgba(122,182,72,0.15);
+    --warning:#e8a020; --warning-dim:rgba(232,160,32,0.15);
+    --danger:#e05030; --danger-dim:rgba(224,80,48,0.15); --purple:#8a9cf0;
+    --on-primary:#0a0806; --nav-bg:rgba(8,8,10,0.55);
+    --art: url('themes/storm-season-bg.jpg');
+  }
+  html[data-theme="back-roads"] body, html[data-theme="vacancy"] body, html[data-theme="hallowed-ground"] body, html[data-theme="hunters-journal"] body, html[data-theme="crossroads"] body, html[data-theme="storm-season"] body { background: transparent; }
+  html[data-theme="back-roads"] body::before, html[data-theme="vacancy"] body::before, html[data-theme="hallowed-ground"] body::before, html[data-theme="hunters-journal"] body::before, html[data-theme="crossroads"] body::before, html[data-theme="storm-season"] body::before { content: ""; position: fixed; inset: 0; z-index: -1; pointer-events: none;
+    background: linear-gradient(180deg, rgba(0,0,0,.15) 0%, rgba(0,0,0,.4) 28%, rgba(0,0,0,.62) 100%), var(--art) center top / cover no-repeat, var(--bg); }
+  html[data-theme="back-roads"] .card, html[data-theme="vacancy"] .card, html[data-theme="hallowed-ground"] .card, html[data-theme="hunters-journal"] .card, html[data-theme="crossroads"] .card, html[data-theme="storm-season"] .card, html[data-theme="back-roads"] .stat-card, html[data-theme="vacancy"] .stat-card, html[data-theme="hallowed-ground"] .stat-card, html[data-theme="hunters-journal"] .stat-card, html[data-theme="crossroads"] .stat-card, html[data-theme="storm-season"] .stat-card, html[data-theme="back-roads"] .sched-peptide, html[data-theme="vacancy"] .sched-peptide, html[data-theme="hallowed-ground"] .sched-peptide, html[data-theme="hunters-journal"] .sched-peptide, html[data-theme="crossroads"] .sched-peptide, html[data-theme="storm-season"] .sched-peptide, html[data-theme="back-roads"] .modal, html[data-theme="vacancy"] .modal, html[data-theme="hallowed-ground"] .modal, html[data-theme="hunters-journal"] .modal, html[data-theme="crossroads"] .modal, html[data-theme="storm-season"] .modal, html[data-theme="back-roads"] .lib-item, html[data-theme="vacancy"] .lib-item, html[data-theme="hallowed-ground"] .lib-item, html[data-theme="hunters-journal"] .lib-item, html[data-theme="crossroads"] .lib-item, html[data-theme="storm-season"] .lib-item, html[data-theme="back-roads"] .search-box, html[data-theme="vacancy"] .search-box, html[data-theme="hallowed-ground"] .search-box, html[data-theme="hunters-journal"] .search-box, html[data-theme="crossroads"] .search-box, html[data-theme="storm-season"] .search-box, html[data-theme="back-roads"] .tabs, html[data-theme="vacancy"] .tabs, html[data-theme="hallowed-ground"] .tabs, html[data-theme="hunters-journal"] .tabs, html[data-theme="crossroads"] .tabs, html[data-theme="storm-season"] .tabs {
+    -webkit-backdrop-filter: blur(16px) saturate(1.2); backdrop-filter: blur(16px) saturate(1.2);
+    box-shadow: inset 0 1px 0 rgba(255,255,255,.06), 0 6px 24px rgba(0,0,0,.32); }
+  html[data-theme="back-roads"] .modal, html[data-theme="vacancy"] .modal, html[data-theme="hallowed-ground"] .modal, html[data-theme="hunters-journal"] .modal, html[data-theme="crossroads"] .modal, html[data-theme="storm-season"] .modal { background: rgba(10,9,8,.78); }
+  html[data-theme="back-roads"] .notif-banner, html[data-theme="vacancy"] .notif-banner, html[data-theme="hallowed-ground"] .notif-banner, html[data-theme="hunters-journal"] .notif-banner, html[data-theme="crossroads"] .notif-banner, html[data-theme="storm-season"] .notif-banner, html[data-theme="back-roads"] .cat-chip, html[data-theme="vacancy"] .cat-chip, html[data-theme="hallowed-ground"] .cat-chip, html[data-theme="hunters-journal"] .cat-chip, html[data-theme="crossroads"] .cat-chip, html[data-theme="storm-season"] .cat-chip { background: var(--card); -webkit-backdrop-filter: blur(14px); backdrop-filter: blur(14px); }
+  html[data-theme="back-roads"] .page-header h1, html[data-theme="vacancy"] .page-header h1, html[data-theme="hallowed-ground"] .page-header h1, html[data-theme="hunters-journal"] .page-header h1, html[data-theme="crossroads"] .page-header h1, html[data-theme="storm-season"] .page-header h1, html[data-theme="back-roads"] .page-header .sub, html[data-theme="vacancy"] .page-header .sub, html[data-theme="hallowed-ground"] .page-header .sub, html[data-theme="hunters-journal"] .page-header .sub, html[data-theme="crossroads"] .page-header .sub, html[data-theme="storm-season"] .page-header .sub { text-shadow: 0 2px 10px rgba(0,0,0,.95), 0 0 2px rgba(0,0,0,.8); }
+  html[data-theme="back-roads"] .page-header .sub, html[data-theme="vacancy"] .page-header .sub, html[data-theme="hallowed-ground"] .page-header .sub, html[data-theme="hunters-journal"] .page-header .sub, html[data-theme="crossroads"] .page-header .sub, html[data-theme="storm-season"] .page-header .sub { color: rgba(255,255,255,.82); }
+  html[data-theme="back-roads"] .page-header h1, html[data-theme="vacancy"] .page-header h1, html[data-theme="hallowed-ground"] .page-header h1, html[data-theme="hunters-journal"] .page-header h1, html[data-theme="crossroads"] .page-header h1, html[data-theme="storm-season"] .page-header h1, html[data-theme="back-roads"] .modal-header h2, html[data-theme="vacancy"] .modal-header h2, html[data-theme="hallowed-ground"] .modal-header h2, html[data-theme="hunters-journal"] .modal-header h2, html[data-theme="crossroads"] .modal-header h2, html[data-theme="storm-season"] .modal-header h2 { font-family: 'Fraunces', Georgia, serif; font-weight: 600; letter-spacing: -0.2px; }
   /* FULL-APP ART + GLASS (Viking + space themes) */
   html[data-theme="viking-gold"] { --art: url('themes/viking-gold-bg.jpg'); --card: rgba(28,22,8,0.6); --card2: rgba(24,20,6,0.55); --border: rgba(232,208,144,0.16); --nav-bg: rgba(13,10,2,0.55); --text-muted: rgba(255,255,255,.55); }
   html[data-theme="stormbringer"] { --art: url('themes/stormbringer-bg.jpg'); --card: rgba(12,22,36,0.6); --card2: rgba(10,20,32,0.55); --border: rgba(160,200,240,0.16); --nav-bg: rgba(5,11,18,0.55); --text-muted: rgba(255,255,255,.55); }
@@ -12956,7 +13028,13 @@ const THEMES = [
   { id:'andromeda',    name:'Andromeda',      desc:'Deep navy · blue spiral · magenta cluster',  bg:'#020316', accent:'#3858e8', line:'rgba(56,88,232,0.22)' },
   { id:'solar-flare',  name:'Solar Flare',    desc:'Void black · amber corona · stellar heat',   bg:'#060100', accent:'#e06818', line:'rgba(224,104,24,0.22)' },
   { id:'quantum-drift',name:'Quantum Drift',  desc:'Dark void · neon teal · particle streams',   bg:'#000c12', accent:'#00c0b0', line:'rgba(0,192,176,0.22)' },
-  { id:'supernova',    name:'Supernova',      desc:'Void black · crimson burst · shockwave rings',bg:'#060000', accent:'#d82010', line:'rgba(216,32,16,0.22)' }
+  { id:'supernova',    name:'Supernova',      desc:'Void black · crimson burst · shockwave rings',bg:'#060000', accent:'#d82010', line:'rgba(216,32,16,0.22)' },
+  { id:'back-roads', name:'Back Roads', desc:'Midnight highway · fog · amber streetlight', bg:'#07080a', accent:'#e0a040', line:'rgba(224,160,64,0.22)' },
+  { id:'vacancy', name:'Vacancy', desc:'Roadside motel · red neon · rain', bg:'#0a0506', accent:'#e8403a', line:'rgba(232,64,58,0.22)' },
+  { id:'hallowed-ground', name:'Hallowed Ground', desc:'Moonlit graveyard · fog · lantern', bg:'#06080c', accent:'#c8b078', line:'rgba(200,176,120,0.22)' },
+  { id:'hunters-journal', name:"Hunter's Journal", desc:'Candlelight · salt · silver · old maps', bg:'#0b0704', accent:'#d08a30', line:'rgba(208,138,48,0.22)' },
+  { id:'crossroads', name:'Crossroads', desc:'Midnight crossroads · dead tree · red sky', bg:'#0a0404', accent:'#c83a28', line:'rgba(200,58,40,0.22)' },
+  { id:'storm-season', name:'Storm Season', desc:'Lightning · farmhouse · dark cornfield', bg:'#05060c', accent:'#8a9cf0', line:'rgba(138,156,240,0.22)' }
 ];
 
 function applyTheme(id) {
