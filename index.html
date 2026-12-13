@@ -8,7 +8,7 @@
 // If the server has a newer version than what's running, wipe all SW caches and force a reload.
 // This guarantees updates reach the device even if the service worker update mechanism fails.
 (function() {
-  var APP_V = '1.8.5'; window.APP_V = APP_V;
+  var APP_V = '1.8.6'; window.APP_V = APP_V;
   try {
     fetch('./version.json?_=' + Date.now(), { cache: 'no-store' })
       .then(function(r) { return r.ok ? r.json() : null; })
@@ -764,6 +764,27 @@
   html[data-theme="blood-eagle"]  #blood-eagle-header   { display: block; background: #180808; }
   html[data-theme="valhalla"]     #valhalla-header      { display: block; background: #100a28; }
   html[data-theme="yggdrasil"]    #yggdrasil-header      { display: block; background: #071408; }
+  /* CANVA ART HEADERS (Viking) — painted art replaces the SVG line art */
+  #viking-gold-header .vhdr-bg, #stormbringer-header .vhdr-bg, #blood-eagle-header .vhdr-bg,
+  #valhalla-header .vhdr-bg, #yggdrasil-header .vhdr-bg { background-size: cover; background-position: right center; background-repeat: no-repeat; }
+  #viking-gold-header .vhdr-bg > svg, #stormbringer-header .vhdr-bg > svg, #blood-eagle-header .vhdr-bg > svg,
+  #valhalla-header .vhdr-bg > svg, #yggdrasil-header .vhdr-bg > svg { display: none; }
+  #viking-gold-header .vhdr-bg::after, #stormbringer-header .vhdr-bg::after, #blood-eagle-header .vhdr-bg::after,
+  #valhalla-header .vhdr-bg::after, #yggdrasil-header .vhdr-bg::after {
+    content: ""; position: absolute; inset: 0;
+    background: linear-gradient(90deg, rgba(0,0,0,.72) 0%, rgba(0,0,0,.45) 50%, rgba(0,0,0,0) 75%);
+  }
+  #viking-gold-header .vhdr-bg  { background-image: url('themes/viking-gold.jpg'); }
+  #stormbringer-header .vhdr-bg { background-image: url('themes/stormbringer.jpg'); }
+  #blood-eagle-header .vhdr-bg  { background-image: url('themes/blood-eagle.jpg'); }
+  #valhalla-header .vhdr-bg     { background-image: url('themes/valhalla.jpg'); }
+  #yggdrasil-header .vhdr-bg    { background-image: url('themes/yggdrasil.jpg'); }
+  #viking-gold-header .vhdr-text, #stormbringer-header .vhdr-text, #blood-eagle-header .vhdr-text,
+  #valhalla-header .vhdr-text, #yggdrasil-header .vhdr-text { padding-top: 10px; padding-bottom: 22px; }
+  #viking-gold-header .vhdr-text .vsub, #stormbringer-header .vhdr-text .vsub, #blood-eagle-header .vhdr-text .vsub,
+  #valhalla-header .vhdr-text .vsub, #yggdrasil-header .vhdr-text .vsub { color: rgba(255,255,255,.82) !important; text-shadow: 0 1px 4px rgba(0,0,0,.9); }
+  #viking-gold-header .vhdr-text h1, #stormbringer-header .vhdr-text h1, #blood-eagle-header .vhdr-text h1,
+  #valhalla-header .vhdr-text h1, #yggdrasil-header .vhdr-text h1 { text-shadow: 0 2px 8px rgba(0,0,0,.85); }
   html[data-theme="dark-nebula"]  #dark-nebula-header    { display: block; background: #0a0312; }
   html[data-theme="cosmic-void"]  #cosmic-void-header    { display: block; background: #020818; }
   html[data-theme="andromeda"]    #andromeda-header      { display: block; background: #060828; }
@@ -826,7 +847,7 @@
   <div class="cow-spot" style="width:32px;height:22px;bottom:4px;right:110px;transform:rotate(30deg);border-radius:40% 60% 50% 50% / 60% 40% 55% 45%"></div>
   <div id="cow-header-text">
     <h1>💉 Peptide Scheduler</h1>
-    <div class="cow-sub">v1.8.5 — Your peptide protocol, organized</div>
+    <div class="cow-sub">v1.8.6 — Your peptide protocol, organized</div>
   </div>
 </div>
 
@@ -852,7 +873,7 @@
   </div>
   <div class="vhdr-text">
     <h1 style="color:#c8960c">⚔ Peptide Scheduler</h1>
-    <div class="vsub" style="color:#a07820">v1.8.5 — Forged in iron, tracked in gold</div>
+    <div class="vsub" style="color:#a07820">v1.8.6 — Forged in iron, tracked in gold</div>
   </div>
   <div class="vhdr-strip">
     <span style="background:#c8960c"></span><span style="background:#a07820"></span><span style="background:#6b5010"></span><span style="background:#3d2e08"></span>
@@ -878,7 +899,7 @@
   </div>
   <div class="vhdr-text">
     <h1 style="color:#6ab0e8">⛵ Peptide Scheduler</h1>
-    <div class="vsub" style="color:#4a7fa8">v1.8.5 — Ride the storm, track the dose</div>
+    <div class="vsub" style="color:#4a7fa8">v1.8.6 — Ride the storm, track the dose</div>
   </div>
   <div class="vhdr-strip">
     <span style="background:#6ab0e8"></span><span style="background:#4a88c0"></span><span style="background:#2a5888"></span><span style="background:#1a3050"></span>
@@ -910,7 +931,7 @@
   </div>
   <div class="vhdr-text">
     <h1 style="color:#d04040">🪓 Peptide Scheduler</h1>
-    <div class="vsub" style="color:#903030">v1.8.5 — Honor the ritual, log the dose</div>
+    <div class="vsub" style="color:#903030">v1.8.6 — Honor the ritual, log the dose</div>
   </div>
   <div class="vhdr-strip">
     <span style="background:#d04040"></span><span style="background:#a03030"></span><span style="background:#6a2020"></span><span style="background:#3d1010"></span>
@@ -945,7 +966,7 @@
   </div>
   <div class="vhdr-text">
     <h1 style="color:#b090f0">✦ Peptide Scheduler</h1>
-    <div class="vsub" style="color:#7858c0">v1.8.5 — Walk worthy to Valhalla</div>
+    <div class="vsub" style="color:#7858c0">v1.8.6 — Walk worthy to Valhalla</div>
   </div>
   <div class="vhdr-strip">
     <span style="background:#b090f0"></span><span style="background:#8058c8"></span><span style="background:#5030a0"></span><span style="background:#2a1860"></span>
@@ -983,7 +1004,7 @@
   </div>
   <div class="vhdr-text">
     <h1 style="color:#4ea858">🌲 Peptide Scheduler</h1>
-    <div class="vsub" style="color:#3a7840">v1.8.5 — Rooted in the World Tree</div>
+    <div class="vsub" style="color:#3a7840">v1.8.6 — Rooted in the World Tree</div>
   </div>
   <div class="vhdr-strip">
     <span style="background:#4ea858"></span><span style="background:#2a6830"></span><span style="background:#70c870"></span><span style="background:#c8a030"></span>
@@ -1033,7 +1054,7 @@
   </div>
   <div class="vhdr-text">
     <h1 style="color:#a080f8">★ Peptide Scheduler</h1>
-    <div class="vsub" style="color:#604890">v1.8.5 — Lost in the nebula</div>
+    <div class="vsub" style="color:#604890">v1.8.6 — Lost in the nebula</div>
   </div>
   <div class="vhdr-strip">
     <span style="background:#8060e0"></span><span style="background:#5030a0"></span><span style="background:#b090ff"></span><span style="background:#1a3070"></span>
@@ -1081,7 +1102,7 @@
   </div>
   <div class="vhdr-text">
     <h1 style="color:#40aaff">◎ Peptide Scheduler</h1>
-    <div class="vsub" style="color:#104870">v1.8.5 — Nothing escapes the void</div>
+    <div class="vsub" style="color:#104870">v1.8.6 — Nothing escapes the void</div>
   </div>
   <div class="vhdr-strip">
     <span style="background:#0888f0"></span><span style="background:#0050b0"></span><span style="background:#60ccff"></span><span style="background:#040820"></span>
@@ -1134,7 +1155,7 @@
   </div>
   <div class="vhdr-text">
     <h1 style="color:#8090f8">⊛ Peptide Scheduler</h1>
-    <div class="vsub" style="color:#4050a0">v1.8.5 — Two galaxies collide</div>
+    <div class="vsub" style="color:#4050a0">v1.8.6 — Two galaxies collide</div>
   </div>
   <div class="vhdr-strip">
     <span style="background:#3858e8"></span><span style="background:#1030a0"></span><span style="background:#e060c8"></span><span style="background:#801880"></span>
@@ -1183,7 +1204,7 @@
   </div>
   <div class="vhdr-text">
     <h1 style="color:#e87030">☀ Peptide Scheduler</h1>
-    <div class="vsub" style="color:#804018">v1.8.5 — Born of stellar fire</div>
+    <div class="vsub" style="color:#804018">v1.8.6 — Born of stellar fire</div>
   </div>
   <div class="vhdr-strip">
     <span style="background:#e06818"></span><span style="background:#903008"></span><span style="background:#ffc848"></span><span style="background:#3a1400"></span>
@@ -1232,7 +1253,7 @@
   </div>
   <div class="vhdr-text">
     <h1 style="color:#00d8c8">⊗ Peptide Scheduler</h1>
-    <div class="vsub" style="color:#005848">v1.8.5 — Riding quantum streams</div>
+    <div class="vsub" style="color:#005848">v1.8.6 — Riding quantum streams</div>
   </div>
   <div class="vhdr-strip">
     <span style="background:#00c0b0"></span><span style="background:#006858"></span><span style="background:#40f0e0"></span><span style="background:#000c12"></span>
@@ -1284,7 +1305,7 @@
   </div>
   <div class="vhdr-text">
     <h1 style="color:#e83020">✹ Peptide Scheduler</h1>
-    <div class="vsub" style="color:#801008">v1.8.5 — A star dies in glory</div>
+    <div class="vsub" style="color:#801008">v1.8.6 — A star dies in glory</div>
   </div>
   <div class="vhdr-strip">
     <span style="background:#d82010"></span><span style="background:#800000"></span><span style="background:#ff7820"></span><span style="background:#ffc040"></span>
@@ -1505,7 +1526,7 @@
     <div class="toggle-row">
       <div>
         <div style="font-size:14px;font-weight:600">App Version</div>
-        <div style="font-size:12px;color:var(--text-dim)">1.8.5</div>
+        <div style="font-size:12px;color:var(--text-dim)">1.8.6</div>
       </div>
     </div>
     <div style="margin-top:12px">
@@ -1590,7 +1611,7 @@
       <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="color:var(--text-muted);flex-shrink:0"><polyline points="9 18 15 12 9 6"/></svg>
     </div>
   </div>
-  <div style="text-align:center;font-size:11px;color:var(--text-muted);margin-top:16px">Peptide Scheduler v1.8.5</div>
+  <div style="text-align:center;font-size:11px;color:var(--text-muted);margin-top:16px">Peptide Scheduler v1.8.6</div>
 </div>
 
 <!-- INSIGHTS PAGE -->
