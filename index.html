@@ -8,7 +8,7 @@
 // If the server has a newer version than what's running, wipe all SW caches and force a reload.
 // This guarantees updates reach the device even if the service worker update mechanism fails.
 (function() {
-  var APP_V = '1.9.0'; window.APP_V = APP_V;
+  var APP_V = '1.9.1'; window.APP_V = APP_V;
   try {
     fetch('./version.json?_=' + Date.now(), { cache: 'no-store' })
       .then(function(r) { return r.ok ? r.json() : null; })
@@ -968,6 +968,21 @@
     margin-top: 3px;
     text-shadow: 0 1px 2px rgba(0,0,0,0.25);
   }
+
+  /* ===== CLEAR TILES (all themes): no tint, no blur — outline + text shadow keep items readable ===== */
+  html .card, html .stat-card, html .sched-peptide, html .lib-item, html .search-box, html .tabs, html .notif-banner, html .cat-chip {
+    background: transparent !important; -webkit-backdrop-filter: none !important; backdrop-filter: none !important; box-shadow: none !important;
+  }
+  html:not([data-theme="clinical"]):not([data-theme="vital"]):not([data-theme="editorial"]):not([data-theme="cowprint"]) .card, html:not([data-theme="clinical"]):not([data-theme="vital"]):not([data-theme="editorial"]):not([data-theme="cowprint"]) .stat-card, html:not([data-theme="clinical"]):not([data-theme="vital"]):not([data-theme="editorial"]):not([data-theme="cowprint"]) .sched-peptide, html:not([data-theme="clinical"]):not([data-theme="vital"]):not([data-theme="editorial"]):not([data-theme="cowprint"]) .lib-item, html:not([data-theme="clinical"]):not([data-theme="vital"]):not([data-theme="editorial"]):not([data-theme="cowprint"]) .search-box, html:not([data-theme="clinical"]):not([data-theme="vital"]):not([data-theme="editorial"]):not([data-theme="cowprint"]) .tabs, html:not([data-theme="clinical"]):not([data-theme="vital"]):not([data-theme="editorial"]):not([data-theme="cowprint"]) .notif-banner, html:not([data-theme="clinical"]):not([data-theme="vital"]):not([data-theme="editorial"]):not([data-theme="cowprint"]) .cat-chip { border: 1px solid rgba(255,255,255,.28) !important; }
+  html[data-theme="clinical"] .card, html[data-theme="vital"] .card, html[data-theme="editorial"] .card, html[data-theme="cowprint"] .card, html[data-theme="clinical"] .stat-card, html[data-theme="vital"] .stat-card, html[data-theme="editorial"] .stat-card, html[data-theme="cowprint"] .stat-card, html[data-theme="clinical"] .sched-peptide, html[data-theme="vital"] .sched-peptide, html[data-theme="editorial"] .sched-peptide, html[data-theme="cowprint"] .sched-peptide, html[data-theme="clinical"] .lib-item, html[data-theme="vital"] .lib-item, html[data-theme="editorial"] .lib-item, html[data-theme="cowprint"] .lib-item, html[data-theme="clinical"] .search-box, html[data-theme="vital"] .search-box, html[data-theme="editorial"] .search-box, html[data-theme="cowprint"] .search-box, html[data-theme="clinical"] .tabs, html[data-theme="vital"] .tabs, html[data-theme="editorial"] .tabs, html[data-theme="cowprint"] .tabs, html[data-theme="clinical"] .notif-banner, html[data-theme="vital"] .notif-banner, html[data-theme="editorial"] .notif-banner, html[data-theme="cowprint"] .notif-banner, html[data-theme="clinical"] .cat-chip, html[data-theme="vital"] .cat-chip, html[data-theme="editorial"] .cat-chip, html[data-theme="cowprint"] .cat-chip { border: 1px solid rgba(0,0,0,.16) !important; }
+  html:not([data-theme="clinical"]):not([data-theme="vital"]):not([data-theme="editorial"]):not([data-theme="cowprint"]) .card *, html:not([data-theme="clinical"]):not([data-theme="vital"]):not([data-theme="editorial"]):not([data-theme="cowprint"]) .stat-card *, html:not([data-theme="clinical"]):not([data-theme="vital"]):not([data-theme="editorial"]):not([data-theme="cowprint"]) .sched-peptide *, html:not([data-theme="clinical"]):not([data-theme="vital"]):not([data-theme="editorial"]):not([data-theme="cowprint"]) .lib-item *, html:not([data-theme="clinical"]):not([data-theme="vital"]):not([data-theme="editorial"]):not([data-theme="cowprint"]) .search-box *, html:not([data-theme="clinical"]):not([data-theme="vital"]):not([data-theme="editorial"]):not([data-theme="cowprint"]) .tabs *, html:not([data-theme="clinical"]):not([data-theme="vital"]):not([data-theme="editorial"]):not([data-theme="cowprint"]) .notif-banner *, html:not([data-theme="clinical"]):not([data-theme="vital"]):not([data-theme="editorial"]):not([data-theme="cowprint"]) .cat-chip *, html:not([data-theme="clinical"]):not([data-theme="vital"]):not([data-theme="editorial"]):not([data-theme="cowprint"]) .page-header, html:not([data-theme="clinical"]):not([data-theme="vital"]):not([data-theme="editorial"]):not([data-theme="cowprint"]) .page-header * { text-shadow: 0 1px 3px rgba(0,0,0,.95), 0 0 10px rgba(0,0,0,.7); }
+  html[data-theme="clinical"] .card *, html[data-theme="vital"] .card *, html[data-theme="editorial"] .card *, html[data-theme="cowprint"] .card *, html[data-theme="clinical"] .stat-card *, html[data-theme="vital"] .stat-card *, html[data-theme="editorial"] .stat-card *, html[data-theme="cowprint"] .stat-card *, html[data-theme="clinical"] .sched-peptide *, html[data-theme="vital"] .sched-peptide *, html[data-theme="editorial"] .sched-peptide *, html[data-theme="cowprint"] .sched-peptide *, html[data-theme="clinical"] .lib-item *, html[data-theme="vital"] .lib-item *, html[data-theme="editorial"] .lib-item *, html[data-theme="cowprint"] .lib-item *, html[data-theme="clinical"] .search-box *, html[data-theme="vital"] .search-box *, html[data-theme="editorial"] .search-box *, html[data-theme="cowprint"] .search-box *, html[data-theme="clinical"] .tabs *, html[data-theme="vital"] .tabs *, html[data-theme="editorial"] .tabs *, html[data-theme="cowprint"] .tabs *, html[data-theme="clinical"] .notif-banner *, html[data-theme="vital"] .notif-banner *, html[data-theme="editorial"] .notif-banner *, html[data-theme="cowprint"] .notif-banner *, html[data-theme="clinical"] .cat-chip *, html[data-theme="vital"] .cat-chip *, html[data-theme="editorial"] .cat-chip *, html[data-theme="cowprint"] .cat-chip * { text-shadow: 0 0 2px #fff, 0 0 6px #fff, 0 0 12px rgba(255,255,255,.9); }
+  html:not([data-theme="clinical"]):not([data-theme="vital"]):not([data-theme="editorial"]):not([data-theme="cowprint"]) body::before { background: linear-gradient(180deg, rgba(0,0,0,.3) 0%, rgba(0,0,0,.52) 28%, rgba(0,0,0,.7) 100%), var(--art) center top / cover no-repeat, var(--bg) !important; }
+  html[data-theme="clinical"] body::before, html[data-theme="vital"] body::before, html[data-theme="editorial"] body::before, html[data-theme="cowprint"] body::before { background: linear-gradient(180deg, rgba(255,255,255,.4) 0%, rgba(255,255,255,.55) 35%, rgba(255,255,255,.62) 100%), var(--art) center top / cover no-repeat, var(--bg) !important; }
+  html .lib-item { margin-bottom: 6px; }
+  html:not([data-theme="clinical"]):not([data-theme="vital"]):not([data-theme="editorial"]):not([data-theme="cowprint"]) { --text-dim: rgba(255,255,255,.82); --text-muted: rgba(255,255,255,.66); }
+  html[data-theme="clinical"], html[data-theme="vital"], html[data-theme="editorial"], html[data-theme="cowprint"] { --text-dim: #3d3d44; --text-muted: #5a5a62; }
+  html[data-theme="cowprint"] body::before { background: linear-gradient(180deg, rgba(255,240,245,.66) 0%, rgba(255,240,245,.8) 30%, rgba(255,240,245,.85) 100%), var(--art) center top / cover no-repeat, var(--bg) !important; }
 </style>
 </head>
 <body>
@@ -982,7 +997,7 @@
   <div class="cow-spot" style="width:32px;height:22px;bottom:4px;right:110px;transform:rotate(30deg);border-radius:40% 60% 50% 50% / 60% 40% 55% 45%"></div>
   <div id="cow-header-text">
     <h1>💉 Peptide Scheduler</h1>
-    <div class="cow-sub">v1.9.0 — Your peptide protocol, organized</div>
+    <div class="cow-sub">v1.9.1 — Your peptide protocol, organized</div>
   </div>
 </div>
 
@@ -1008,7 +1023,7 @@
   </div>
   <div class="vhdr-text">
     <h1 style="color:#c8960c">⚔ Peptide Scheduler</h1>
-    <div class="vsub" style="color:#a07820">v1.9.0 — Forged in iron, tracked in gold</div>
+    <div class="vsub" style="color:#a07820">v1.9.1 — Forged in iron, tracked in gold</div>
   </div>
   <div class="vhdr-strip">
     <span style="background:#c8960c"></span><span style="background:#a07820"></span><span style="background:#6b5010"></span><span style="background:#3d2e08"></span>
@@ -1034,7 +1049,7 @@
   </div>
   <div class="vhdr-text">
     <h1 style="color:#6ab0e8">⛵ Peptide Scheduler</h1>
-    <div class="vsub" style="color:#4a7fa8">v1.9.0 — Ride the storm, track the dose</div>
+    <div class="vsub" style="color:#4a7fa8">v1.9.1 — Ride the storm, track the dose</div>
   </div>
   <div class="vhdr-strip">
     <span style="background:#6ab0e8"></span><span style="background:#4a88c0"></span><span style="background:#2a5888"></span><span style="background:#1a3050"></span>
@@ -1066,7 +1081,7 @@
   </div>
   <div class="vhdr-text">
     <h1 style="color:#d04040">🪓 Peptide Scheduler</h1>
-    <div class="vsub" style="color:#903030">v1.9.0 — Honor the ritual, log the dose</div>
+    <div class="vsub" style="color:#903030">v1.9.1 — Honor the ritual, log the dose</div>
   </div>
   <div class="vhdr-strip">
     <span style="background:#d04040"></span><span style="background:#a03030"></span><span style="background:#6a2020"></span><span style="background:#3d1010"></span>
@@ -1101,7 +1116,7 @@
   </div>
   <div class="vhdr-text">
     <h1 style="color:#b090f0">✦ Peptide Scheduler</h1>
-    <div class="vsub" style="color:#7858c0">v1.9.0 — Walk worthy to Valhalla</div>
+    <div class="vsub" style="color:#7858c0">v1.9.1 — Walk worthy to Valhalla</div>
   </div>
   <div class="vhdr-strip">
     <span style="background:#b090f0"></span><span style="background:#8058c8"></span><span style="background:#5030a0"></span><span style="background:#2a1860"></span>
@@ -1139,7 +1154,7 @@
   </div>
   <div class="vhdr-text">
     <h1 style="color:#4ea858">🌲 Peptide Scheduler</h1>
-    <div class="vsub" style="color:#3a7840">v1.9.0 — Rooted in the World Tree</div>
+    <div class="vsub" style="color:#3a7840">v1.9.1 — Rooted in the World Tree</div>
   </div>
   <div class="vhdr-strip">
     <span style="background:#4ea858"></span><span style="background:#2a6830"></span><span style="background:#70c870"></span><span style="background:#c8a030"></span>
@@ -1189,7 +1204,7 @@
   </div>
   <div class="vhdr-text">
     <h1 style="color:#a080f8">★ Peptide Scheduler</h1>
-    <div class="vsub" style="color:#604890">v1.9.0 — Lost in the nebula</div>
+    <div class="vsub" style="color:#604890">v1.9.1 — Lost in the nebula</div>
   </div>
   <div class="vhdr-strip">
     <span style="background:#8060e0"></span><span style="background:#5030a0"></span><span style="background:#b090ff"></span><span style="background:#1a3070"></span>
@@ -1237,7 +1252,7 @@
   </div>
   <div class="vhdr-text">
     <h1 style="color:#40aaff">◎ Peptide Scheduler</h1>
-    <div class="vsub" style="color:#104870">v1.9.0 — Nothing escapes the void</div>
+    <div class="vsub" style="color:#104870">v1.9.1 — Nothing escapes the void</div>
   </div>
   <div class="vhdr-strip">
     <span style="background:#0888f0"></span><span style="background:#0050b0"></span><span style="background:#60ccff"></span><span style="background:#040820"></span>
@@ -1290,7 +1305,7 @@
   </div>
   <div class="vhdr-text">
     <h1 style="color:#8090f8">⊛ Peptide Scheduler</h1>
-    <div class="vsub" style="color:#4050a0">v1.9.0 — Two galaxies collide</div>
+    <div class="vsub" style="color:#4050a0">v1.9.1 — Two galaxies collide</div>
   </div>
   <div class="vhdr-strip">
     <span style="background:#3858e8"></span><span style="background:#1030a0"></span><span style="background:#e060c8"></span><span style="background:#801880"></span>
@@ -1339,7 +1354,7 @@
   </div>
   <div class="vhdr-text">
     <h1 style="color:#e87030">☀ Peptide Scheduler</h1>
-    <div class="vsub" style="color:#804018">v1.9.0 — Born of stellar fire</div>
+    <div class="vsub" style="color:#804018">v1.9.1 — Born of stellar fire</div>
   </div>
   <div class="vhdr-strip">
     <span style="background:#e06818"></span><span style="background:#903008"></span><span style="background:#ffc848"></span><span style="background:#3a1400"></span>
@@ -1388,7 +1403,7 @@
   </div>
   <div class="vhdr-text">
     <h1 style="color:#00d8c8">⊗ Peptide Scheduler</h1>
-    <div class="vsub" style="color:#005848">v1.9.0 — Riding quantum streams</div>
+    <div class="vsub" style="color:#005848">v1.9.1 — Riding quantum streams</div>
   </div>
   <div class="vhdr-strip">
     <span style="background:#00c0b0"></span><span style="background:#006858"></span><span style="background:#40f0e0"></span><span style="background:#000c12"></span>
@@ -1440,7 +1455,7 @@
   </div>
   <div class="vhdr-text">
     <h1 style="color:#e83020">✹ Peptide Scheduler</h1>
-    <div class="vsub" style="color:#801008">v1.9.0 — A star dies in glory</div>
+    <div class="vsub" style="color:#801008">v1.9.1 — A star dies in glory</div>
   </div>
   <div class="vhdr-strip">
     <span style="background:#d82010"></span><span style="background:#800000"></span><span style="background:#ff7820"></span><span style="background:#ffc040"></span>
@@ -1661,7 +1676,7 @@
     <div class="toggle-row">
       <div>
         <div style="font-size:14px;font-weight:600">App Version</div>
-        <div style="font-size:12px;color:var(--text-dim)">1.9.0</div>
+        <div style="font-size:12px;color:var(--text-dim)">1.9.1</div>
       </div>
     </div>
     <div style="margin-top:12px">
@@ -1746,7 +1761,7 @@
       <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="color:var(--text-muted);flex-shrink:0"><polyline points="9 18 15 12 9 6"/></svg>
     </div>
   </div>
-  <div style="text-align:center;font-size:11px;color:var(--text-muted);margin-top:16px">Peptide Scheduler v1.9.0</div>
+  <div style="text-align:center;font-size:11px;color:var(--text-muted);margin-top:16px">Peptide Scheduler v1.9.1</div>
 </div>
 
 <!-- INSIGHTS PAGE -->
