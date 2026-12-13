@@ -8,7 +8,7 @@
 // If the server has a newer version than what's running, wipe all SW caches and force a reload.
 // This guarantees updates reach the device even if the service worker update mechanism fails.
 (function() {
-  var APP_V = '1.8.7'; window.APP_V = APP_V;
+  var APP_V = '1.8.8'; window.APP_V = APP_V;
   try {
     fetch('./version.json?_=' + Date.now(), { cache: 'no-store' })
       .then(function(r) { return r.ok ? r.json() : null; })
@@ -764,30 +764,41 @@
   html[data-theme="blood-eagle"]  #blood-eagle-header   { display: block; background: #180808; }
   html[data-theme="valhalla"]     #valhalla-header      { display: block; background: #100a28; }
   html[data-theme="yggdrasil"]    #yggdrasil-header      { display: block; background: #071408; }
-  /* FULL-APP ART + GLASS (Viking themes) */
-  html[data-theme="viking-gold"] { --art: url('themes/viking-gold-bg.jpg'); --card: rgba(28,22,8,0.6); --card2: rgba(24,20,6,0.55); --border: rgba(232,208,144,0.16); --nav-bg: rgba(13,10,2,0.55); }
-  html[data-theme="stormbringer"] { --art: url('themes/stormbringer-bg.jpg'); --card: rgba(12,22,36,0.6); --card2: rgba(10,20,32,0.55); --border: rgba(160,200,240,0.16); --nav-bg: rgba(5,11,18,0.55); }
-  html[data-theme="blood-eagle"] { --art: url('themes/blood-eagle-bg.jpg'); --card: rgba(24,8,8,0.6); --card2: rgba(21,7,7,0.55); --border: rgba(240,180,180,0.16); --nav-bg: rgba(10,4,4,0.55); }
-  html[data-theme="valhalla"] { --art: url('themes/valhalla-bg.jpg'); --card: rgba(16,10,40,0.6); --card2: rgba(14,8,32,0.55); --border: rgba(200,180,255,0.16); --nav-bg: rgba(6,4,18,0.55); }
-  html[data-theme="yggdrasil"] { --art: url('themes/yggdrasil-bg.jpg'); --card: rgba(7,20,8,0.6); --card2: rgba(6,18,6,0.55); --border: rgba(160,220,170,0.16); --nav-bg: rgba(1,10,3,0.55); }
-  html[data-theme="viking-gold"] body, html[data-theme="stormbringer"] body, html[data-theme="blood-eagle"] body, html[data-theme="valhalla"] body, html[data-theme="yggdrasil"] body { background: transparent; }
-  html[data-theme="viking-gold"] body::before, html[data-theme="stormbringer"] body::before, html[data-theme="blood-eagle"] body::before, html[data-theme="valhalla"] body::before, html[data-theme="yggdrasil"] body::before {
+  /* FULL-APP ART + GLASS (Viking + space themes) */
+  html[data-theme="viking-gold"] { --art: url('themes/viking-gold-bg.jpg'); --card: rgba(28,22,8,0.6); --card2: rgba(24,20,6,0.55); --border: rgba(232,208,144,0.16); --nav-bg: rgba(13,10,2,0.55); --text-muted: rgba(255,255,255,.55); }
+  html[data-theme="stormbringer"] { --art: url('themes/stormbringer-bg.jpg'); --card: rgba(12,22,36,0.6); --card2: rgba(10,20,32,0.55); --border: rgba(160,200,240,0.16); --nav-bg: rgba(5,11,18,0.55); --text-muted: rgba(255,255,255,.55); }
+  html[data-theme="blood-eagle"] { --art: url('themes/blood-eagle-bg.jpg'); --card: rgba(24,8,8,0.6); --card2: rgba(21,7,7,0.55); --border: rgba(240,180,180,0.16); --nav-bg: rgba(10,4,4,0.55); --text-muted: rgba(255,255,255,.55); }
+  html[data-theme="valhalla"] { --art: url('themes/valhalla-bg.jpg'); --card: rgba(16,10,40,0.6); --card2: rgba(14,8,32,0.55); --border: rgba(200,180,255,0.16); --nav-bg: rgba(6,4,18,0.55); --text-muted: rgba(255,255,255,.55); }
+  html[data-theme="yggdrasil"] { --art: url('themes/yggdrasil-bg.jpg'); --card: rgba(7,20,8,0.6); --card2: rgba(6,18,6,0.55); --border: rgba(160,220,170,0.16); --nav-bg: rgba(1,10,3,0.55); --text-muted: rgba(255,255,255,.55); }
+  html[data-theme="dark-nebula"] { --art: url('themes/dark-nebula-bg.jpg'); --card: rgba(14,5,26,0.6); --card2: rgba(12,4,22,0.55); --border: rgba(190,160,255,0.16); --nav-bg: rgba(3,1,8,0.55); --text-muted: rgba(255,255,255,.55); }
+  html[data-theme="cosmic-void"] { --art: url('themes/cosmic-void-bg.jpg'); --card: rgba(2,10,28,0.6); --card2: rgba(1,8,22,0.55); --border: rgba(140,190,255,0.16); --nav-bg: rgba(0,2,6,0.55); --text-muted: rgba(255,255,255,.55); }
+  html[data-theme="andromeda"] { --art: url('themes/andromeda-bg.jpg'); --card: rgba(8,10,44,0.6); --card2: rgba(7,8,36,0.55); --border: rgba(160,175,255,0.16); --nav-bg: rgba(2,3,22,0.55); --text-muted: rgba(255,255,255,.55); }
+  html[data-theme="solar-flare"] { --art: url('themes/solar-flare-bg.jpg'); --card: rgba(30,10,0,0.6); --card2: rgba(26,8,0,0.55); --border: rgba(255,190,140,0.16); --nav-bg: rgba(6,1,0,0.55); --text-muted: rgba(255,255,255,.55); }
+  html[data-theme="quantum-drift"] { --art: url('themes/quantum-drift-bg.jpg'); --card: rgba(1,28,34,0.6); --card2: rgba(1,24,30,0.55); --border: rgba(140,240,230,0.16); --nav-bg: rgba(0,12,18,0.55); --text-muted: rgba(255,255,255,.55); }
+  html[data-theme="supernova"] { --art: url('themes/supernova-bg.jpg'); --card: rgba(30,4,0,0.6); --card2: rgba(26,2,0,0.55); --border: rgba(255,160,150,0.16); --nav-bg: rgba(6,0,0,0.55); --text-muted: rgba(255,255,255,.55); }
+  html[data-theme="viking-gold"] body, html[data-theme="stormbringer"] body, html[data-theme="blood-eagle"] body, html[data-theme="valhalla"] body, html[data-theme="yggdrasil"] body, html[data-theme="dark-nebula"] body, html[data-theme="cosmic-void"] body, html[data-theme="andromeda"] body, html[data-theme="solar-flare"] body, html[data-theme="quantum-drift"] body, html[data-theme="supernova"] body { background: transparent; }
+  html[data-theme="viking-gold"] body::before, html[data-theme="stormbringer"] body::before, html[data-theme="blood-eagle"] body::before, html[data-theme="valhalla"] body::before, html[data-theme="yggdrasil"] body::before, html[data-theme="dark-nebula"] body::before, html[data-theme="cosmic-void"] body::before, html[data-theme="andromeda"] body::before, html[data-theme="solar-flare"] body::before, html[data-theme="quantum-drift"] body::before, html[data-theme="supernova"] body::before {
     content: ""; position: fixed; inset: 0; z-index: -1; pointer-events: none;
     background: linear-gradient(180deg, rgba(0,0,0,.1) 0%, rgba(0,0,0,.38) 28%, rgba(0,0,0,.6) 100%), var(--art) center top / cover no-repeat, var(--bg);
   }
-  html[data-theme="viking-gold"] .card, html[data-theme="stormbringer"] .card, html[data-theme="blood-eagle"] .card, html[data-theme="valhalla"] .card, html[data-theme="yggdrasil"] .card, html[data-theme="viking-gold"] .stat-card, html[data-theme="stormbringer"] .stat-card, html[data-theme="blood-eagle"] .stat-card, html[data-theme="valhalla"] .stat-card, html[data-theme="yggdrasil"] .stat-card, html[data-theme="viking-gold"] .sched-peptide, html[data-theme="stormbringer"] .sched-peptide, html[data-theme="blood-eagle"] .sched-peptide, html[data-theme="valhalla"] .sched-peptide, html[data-theme="yggdrasil"] .sched-peptide, html[data-theme="viking-gold"] .modal, html[data-theme="stormbringer"] .modal, html[data-theme="blood-eagle"] .modal, html[data-theme="valhalla"] .modal, html[data-theme="yggdrasil"] .modal, html[data-theme="viking-gold"] .lib-item, html[data-theme="stormbringer"] .lib-item, html[data-theme="blood-eagle"] .lib-item, html[data-theme="valhalla"] .lib-item, html[data-theme="yggdrasil"] .lib-item, html[data-theme="viking-gold"] .search-box, html[data-theme="stormbringer"] .search-box, html[data-theme="blood-eagle"] .search-box, html[data-theme="valhalla"] .search-box, html[data-theme="yggdrasil"] .search-box, html[data-theme="viking-gold"] .tabs, html[data-theme="stormbringer"] .tabs, html[data-theme="blood-eagle"] .tabs, html[data-theme="valhalla"] .tabs, html[data-theme="yggdrasil"] .tabs {
+  html[data-theme="viking-gold"] .card, html[data-theme="stormbringer"] .card, html[data-theme="blood-eagle"] .card, html[data-theme="valhalla"] .card, html[data-theme="yggdrasil"] .card, html[data-theme="dark-nebula"] .card, html[data-theme="cosmic-void"] .card, html[data-theme="andromeda"] .card, html[data-theme="solar-flare"] .card, html[data-theme="quantum-drift"] .card, html[data-theme="supernova"] .card, html[data-theme="viking-gold"] .stat-card, html[data-theme="stormbringer"] .stat-card, html[data-theme="blood-eagle"] .stat-card, html[data-theme="valhalla"] .stat-card, html[data-theme="yggdrasil"] .stat-card, html[data-theme="dark-nebula"] .stat-card, html[data-theme="cosmic-void"] .stat-card, html[data-theme="andromeda"] .stat-card, html[data-theme="solar-flare"] .stat-card, html[data-theme="quantum-drift"] .stat-card, html[data-theme="supernova"] .stat-card, html[data-theme="viking-gold"] .sched-peptide, html[data-theme="stormbringer"] .sched-peptide, html[data-theme="blood-eagle"] .sched-peptide, html[data-theme="valhalla"] .sched-peptide, html[data-theme="yggdrasil"] .sched-peptide, html[data-theme="dark-nebula"] .sched-peptide, html[data-theme="cosmic-void"] .sched-peptide, html[data-theme="andromeda"] .sched-peptide, html[data-theme="solar-flare"] .sched-peptide, html[data-theme="quantum-drift"] .sched-peptide, html[data-theme="supernova"] .sched-peptide, html[data-theme="viking-gold"] .modal, html[data-theme="stormbringer"] .modal, html[data-theme="blood-eagle"] .modal, html[data-theme="valhalla"] .modal, html[data-theme="yggdrasil"] .modal, html[data-theme="dark-nebula"] .modal, html[data-theme="cosmic-void"] .modal, html[data-theme="andromeda"] .modal, html[data-theme="solar-flare"] .modal, html[data-theme="quantum-drift"] .modal, html[data-theme="supernova"] .modal, html[data-theme="viking-gold"] .lib-item, html[data-theme="stormbringer"] .lib-item, html[data-theme="blood-eagle"] .lib-item, html[data-theme="valhalla"] .lib-item, html[data-theme="yggdrasil"] .lib-item, html[data-theme="dark-nebula"] .lib-item, html[data-theme="cosmic-void"] .lib-item, html[data-theme="andromeda"] .lib-item, html[data-theme="solar-flare"] .lib-item, html[data-theme="quantum-drift"] .lib-item, html[data-theme="supernova"] .lib-item, html[data-theme="viking-gold"] .search-box, html[data-theme="stormbringer"] .search-box, html[data-theme="blood-eagle"] .search-box, html[data-theme="valhalla"] .search-box, html[data-theme="yggdrasil"] .search-box, html[data-theme="dark-nebula"] .search-box, html[data-theme="cosmic-void"] .search-box, html[data-theme="andromeda"] .search-box, html[data-theme="solar-flare"] .search-box, html[data-theme="quantum-drift"] .search-box, html[data-theme="supernova"] .search-box, html[data-theme="viking-gold"] .tabs, html[data-theme="stormbringer"] .tabs, html[data-theme="blood-eagle"] .tabs, html[data-theme="valhalla"] .tabs, html[data-theme="yggdrasil"] .tabs, html[data-theme="dark-nebula"] .tabs, html[data-theme="cosmic-void"] .tabs, html[data-theme="andromeda"] .tabs, html[data-theme="solar-flare"] .tabs, html[data-theme="quantum-drift"] .tabs, html[data-theme="supernova"] .tabs {
     -webkit-backdrop-filter: blur(16px) saturate(1.3); backdrop-filter: blur(16px) saturate(1.3);
     box-shadow: inset 0 1px 0 rgba(255,255,255,.07), 0 6px 24px rgba(0,0,0,.28);
   }
-  html[data-theme="viking-gold"] .modal, html[data-theme="stormbringer"] .modal, html[data-theme="blood-eagle"] .modal, html[data-theme="valhalla"] .modal, html[data-theme="yggdrasil"] .modal { background: rgba(10,10,14,.72); }
-  html[data-theme="viking-gold"] .notif-banner, html[data-theme="stormbringer"] .notif-banner, html[data-theme="blood-eagle"] .notif-banner, html[data-theme="valhalla"] .notif-banner, html[data-theme="yggdrasil"] .notif-banner, html[data-theme="viking-gold"] .cat-chip, html[data-theme="stormbringer"] .cat-chip, html[data-theme="blood-eagle"] .cat-chip, html[data-theme="valhalla"] .cat-chip, html[data-theme="yggdrasil"] .cat-chip { background: var(--card); -webkit-backdrop-filter: blur(14px); backdrop-filter: blur(14px); }
-  html[data-theme="viking-gold"] .page-header h1, html[data-theme="stormbringer"] .page-header h1, html[data-theme="blood-eagle"] .page-header h1, html[data-theme="valhalla"] .page-header h1, html[data-theme="yggdrasil"] .page-header h1, html[data-theme="viking-gold"] .page-header .sub, html[data-theme="stormbringer"] .page-header .sub, html[data-theme="blood-eagle"] .page-header .sub, html[data-theme="valhalla"] .page-header .sub, html[data-theme="yggdrasil"] .page-header .sub { text-shadow: 0 2px 10px rgba(0,0,0,.95), 0 0 2px rgba(0,0,0,.8); }
-  html[data-theme="viking-gold"] , html[data-theme="stormbringer"] , html[data-theme="blood-eagle"] , html[data-theme="valhalla"] , html[data-theme="yggdrasil"]  { --text-muted: rgba(255,255,255,.55); }
-  html[data-theme="viking-gold"] .vhdr-text h1, html[data-theme="stormbringer"] .vhdr-text h1, html[data-theme="blood-eagle"] .vhdr-text h1, html[data-theme="valhalla"] .vhdr-text h1, html[data-theme="yggdrasil"] .vhdr-text h1, html[data-theme="viking-gold"] .vhdr-text .vsub, html[data-theme="stormbringer"] .vhdr-text .vsub, html[data-theme="blood-eagle"] .vhdr-text .vsub, html[data-theme="valhalla"] .vhdr-text .vsub, html[data-theme="yggdrasil"] .vhdr-text .vsub { text-shadow: 0 2px 10px rgba(0,0,0,.95), 0 0 2px rgba(0,0,0,.8); }
+  html[data-theme="viking-gold"] .modal, html[data-theme="stormbringer"] .modal, html[data-theme="blood-eagle"] .modal, html[data-theme="valhalla"] .modal, html[data-theme="yggdrasil"] .modal, html[data-theme="dark-nebula"] .modal, html[data-theme="cosmic-void"] .modal, html[data-theme="andromeda"] .modal, html[data-theme="solar-flare"] .modal, html[data-theme="quantum-drift"] .modal, html[data-theme="supernova"] .modal { background: rgba(10,10,14,.72); }
+  html[data-theme="viking-gold"] .notif-banner, html[data-theme="stormbringer"] .notif-banner, html[data-theme="blood-eagle"] .notif-banner, html[data-theme="valhalla"] .notif-banner, html[data-theme="yggdrasil"] .notif-banner, html[data-theme="dark-nebula"] .notif-banner, html[data-theme="cosmic-void"] .notif-banner, html[data-theme="andromeda"] .notif-banner, html[data-theme="solar-flare"] .notif-banner, html[data-theme="quantum-drift"] .notif-banner, html[data-theme="supernova"] .notif-banner, html[data-theme="viking-gold"] .cat-chip, html[data-theme="stormbringer"] .cat-chip, html[data-theme="blood-eagle"] .cat-chip, html[data-theme="valhalla"] .cat-chip, html[data-theme="yggdrasil"] .cat-chip, html[data-theme="dark-nebula"] .cat-chip, html[data-theme="cosmic-void"] .cat-chip, html[data-theme="andromeda"] .cat-chip, html[data-theme="solar-flare"] .cat-chip, html[data-theme="quantum-drift"] .cat-chip, html[data-theme="supernova"] .cat-chip { background: var(--card); -webkit-backdrop-filter: blur(14px); backdrop-filter: blur(14px); }
+  html[data-theme="viking-gold"] .page-header h1, html[data-theme="stormbringer"] .page-header h1, html[data-theme="blood-eagle"] .page-header h1, html[data-theme="valhalla"] .page-header h1, html[data-theme="yggdrasil"] .page-header h1, html[data-theme="dark-nebula"] .page-header h1, html[data-theme="cosmic-void"] .page-header h1, html[data-theme="andromeda"] .page-header h1, html[data-theme="solar-flare"] .page-header h1, html[data-theme="quantum-drift"] .page-header h1, html[data-theme="supernova"] .page-header h1, html[data-theme="viking-gold"] .page-header .sub, html[data-theme="stormbringer"] .page-header .sub, html[data-theme="blood-eagle"] .page-header .sub, html[data-theme="valhalla"] .page-header .sub, html[data-theme="yggdrasil"] .page-header .sub, html[data-theme="dark-nebula"] .page-header .sub, html[data-theme="cosmic-void"] .page-header .sub, html[data-theme="andromeda"] .page-header .sub, html[data-theme="solar-flare"] .page-header .sub, html[data-theme="quantum-drift"] .page-header .sub, html[data-theme="supernova"] .page-header .sub, html[data-theme="viking-gold"] .vhdr-text h1, html[data-theme="stormbringer"] .vhdr-text h1, html[data-theme="blood-eagle"] .vhdr-text h1, html[data-theme="valhalla"] .vhdr-text h1, html[data-theme="yggdrasil"] .vhdr-text h1, html[data-theme="dark-nebula"] .vhdr-text h1, html[data-theme="cosmic-void"] .vhdr-text h1, html[data-theme="andromeda"] .vhdr-text h1, html[data-theme="solar-flare"] .vhdr-text h1, html[data-theme="quantum-drift"] .vhdr-text h1, html[data-theme="supernova"] .vhdr-text h1 { text-shadow: 0 2px 10px rgba(0,0,0,.95), 0 0 2px rgba(0,0,0,.8); }
+  html[data-theme="viking-gold"] .vhdr-text .vsub, html[data-theme="stormbringer"] .vhdr-text .vsub, html[data-theme="blood-eagle"] .vhdr-text .vsub, html[data-theme="valhalla"] .vhdr-text .vsub, html[data-theme="yggdrasil"] .vhdr-text .vsub, html[data-theme="dark-nebula"] .vhdr-text .vsub, html[data-theme="cosmic-void"] .vhdr-text .vsub, html[data-theme="andromeda"] .vhdr-text .vsub, html[data-theme="solar-flare"] .vhdr-text .vsub, html[data-theme="quantum-drift"] .vhdr-text .vsub, html[data-theme="supernova"] .vhdr-text .vsub { color: rgba(255,255,255,.82) !important; text-shadow: 0 1px 4px rgba(0,0,0,.9); }
+  html[data-theme="viking-gold"] .vhdr-text, html[data-theme="stormbringer"] .vhdr-text, html[data-theme="blood-eagle"] .vhdr-text, html[data-theme="valhalla"] .vhdr-text, html[data-theme="yggdrasil"] .vhdr-text, html[data-theme="dark-nebula"] .vhdr-text, html[data-theme="cosmic-void"] .vhdr-text, html[data-theme="andromeda"] .vhdr-text, html[data-theme="solar-flare"] .vhdr-text, html[data-theme="quantum-drift"] .vhdr-text, html[data-theme="supernova"] .vhdr-text { padding-top: 10px; padding-bottom: 22px; }
+  html[data-theme="viking-gold"] .page-header .sub, html[data-theme="stormbringer"] .page-header .sub, html[data-theme="blood-eagle"] .page-header .sub, html[data-theme="valhalla"] .page-header .sub, html[data-theme="yggdrasil"] .page-header .sub, html[data-theme="dark-nebula"] .page-header .sub, html[data-theme="cosmic-void"] .page-header .sub, html[data-theme="andromeda"] .page-header .sub, html[data-theme="solar-flare"] .page-header .sub, html[data-theme="quantum-drift"] .page-header .sub, html[data-theme="supernova"] .page-header .sub { color: rgba(255,255,255,.82); }
+  html[data-theme="solar-flare"] body::before, html[data-theme="supernova"] body::before {
+    background: linear-gradient(180deg, rgba(0,0,0,.42) 0%, rgba(0,0,0,.5) 28%, rgba(0,0,0,.62) 100%), var(--art) center top / cover no-repeat, var(--bg);
+  }
   /* headers go transparent so the full-screen art shows through */
-  html[data-theme="viking-gold"] [id$="-header"], html[data-theme="stormbringer"] [id$="-header"], html[data-theme="blood-eagle"] [id$="-header"], html[data-theme="valhalla"] [id$="-header"], html[data-theme="yggdrasil"] [id$="-header"] { background: transparent !important; }
-  html[data-theme="viking-gold"] [id$="-header"] .vhdr-bg, html[data-theme="stormbringer"] [id$="-header"] .vhdr-bg, html[data-theme="blood-eagle"] [id$="-header"] .vhdr-bg, html[data-theme="valhalla"] [id$="-header"] .vhdr-bg, html[data-theme="yggdrasil"] [id$="-header"] .vhdr-bg { background-image: none !important; }
-  html[data-theme="viking-gold"] [id$="-header"] .vhdr-bg::after, html[data-theme="stormbringer"] [id$="-header"] .vhdr-bg::after, html[data-theme="blood-eagle"] [id$="-header"] .vhdr-bg::after, html[data-theme="valhalla"] [id$="-header"] .vhdr-bg::after, html[data-theme="yggdrasil"] [id$="-header"] .vhdr-bg::after { display: none; }
+  html[data-theme="viking-gold"] [id$="-header"], html[data-theme="stormbringer"] [id$="-header"], html[data-theme="blood-eagle"] [id$="-header"], html[data-theme="valhalla"] [id$="-header"], html[data-theme="yggdrasil"] [id$="-header"], html[data-theme="dark-nebula"] [id$="-header"], html[data-theme="cosmic-void"] [id$="-header"], html[data-theme="andromeda"] [id$="-header"], html[data-theme="solar-flare"] [id$="-header"], html[data-theme="quantum-drift"] [id$="-header"], html[data-theme="supernova"] [id$="-header"] { background: transparent !important; }
+  html[data-theme="viking-gold"] [id$="-header"] .vhdr-bg, html[data-theme="stormbringer"] [id$="-header"] .vhdr-bg, html[data-theme="blood-eagle"] [id$="-header"] .vhdr-bg, html[data-theme="valhalla"] [id$="-header"] .vhdr-bg, html[data-theme="yggdrasil"] [id$="-header"] .vhdr-bg, html[data-theme="dark-nebula"] [id$="-header"] .vhdr-bg, html[data-theme="cosmic-void"] [id$="-header"] .vhdr-bg, html[data-theme="andromeda"] [id$="-header"] .vhdr-bg, html[data-theme="solar-flare"] [id$="-header"] .vhdr-bg, html[data-theme="quantum-drift"] [id$="-header"] .vhdr-bg, html[data-theme="supernova"] [id$="-header"] .vhdr-bg { background-image: none !important; }
+  html[data-theme="viking-gold"] [id$="-header"] .vhdr-bg > svg, html[data-theme="stormbringer"] [id$="-header"] .vhdr-bg > svg, html[data-theme="blood-eagle"] [id$="-header"] .vhdr-bg > svg, html[data-theme="valhalla"] [id$="-header"] .vhdr-bg > svg, html[data-theme="yggdrasil"] [id$="-header"] .vhdr-bg > svg, html[data-theme="dark-nebula"] [id$="-header"] .vhdr-bg > svg, html[data-theme="cosmic-void"] [id$="-header"] .vhdr-bg > svg, html[data-theme="andromeda"] [id$="-header"] .vhdr-bg > svg, html[data-theme="solar-flare"] [id$="-header"] .vhdr-bg > svg, html[data-theme="quantum-drift"] [id$="-header"] .vhdr-bg > svg, html[data-theme="supernova"] [id$="-header"] .vhdr-bg > svg { display: none; }
+  html[data-theme="viking-gold"] [id$="-header"] .vhdr-bg::after, html[data-theme="stormbringer"] [id$="-header"] .vhdr-bg::after, html[data-theme="blood-eagle"] [id$="-header"] .vhdr-bg::after, html[data-theme="valhalla"] [id$="-header"] .vhdr-bg::after, html[data-theme="yggdrasil"] [id$="-header"] .vhdr-bg::after, html[data-theme="dark-nebula"] [id$="-header"] .vhdr-bg::after, html[data-theme="cosmic-void"] [id$="-header"] .vhdr-bg::after, html[data-theme="andromeda"] [id$="-header"] .vhdr-bg::after, html[data-theme="solar-flare"] [id$="-header"] .vhdr-bg::after, html[data-theme="quantum-drift"] [id$="-header"] .vhdr-bg::after, html[data-theme="supernova"] [id$="-header"] .vhdr-bg::after { display: none; }
   /* CANVA ART HEADERS (Viking) — painted art replaces the SVG line art */
   #viking-gold-header .vhdr-bg, #stormbringer-header .vhdr-bg, #blood-eagle-header .vhdr-bg,
   #valhalla-header .vhdr-bg, #yggdrasil-header .vhdr-bg { background-size: cover; background-position: right center; background-repeat: no-repeat; }
@@ -866,7 +877,7 @@
   <div class="cow-spot" style="width:32px;height:22px;bottom:4px;right:110px;transform:rotate(30deg);border-radius:40% 60% 50% 50% / 60% 40% 55% 45%"></div>
   <div id="cow-header-text">
     <h1>💉 Peptide Scheduler</h1>
-    <div class="cow-sub">v1.8.7 — Your peptide protocol, organized</div>
+    <div class="cow-sub">v1.8.8 — Your peptide protocol, organized</div>
   </div>
 </div>
 
@@ -892,7 +903,7 @@
   </div>
   <div class="vhdr-text">
     <h1 style="color:#c8960c">⚔ Peptide Scheduler</h1>
-    <div class="vsub" style="color:#a07820">v1.8.7 — Forged in iron, tracked in gold</div>
+    <div class="vsub" style="color:#a07820">v1.8.8 — Forged in iron, tracked in gold</div>
   </div>
   <div class="vhdr-strip">
     <span style="background:#c8960c"></span><span style="background:#a07820"></span><span style="background:#6b5010"></span><span style="background:#3d2e08"></span>
@@ -918,7 +929,7 @@
   </div>
   <div class="vhdr-text">
     <h1 style="color:#6ab0e8">⛵ Peptide Scheduler</h1>
-    <div class="vsub" style="color:#4a7fa8">v1.8.7 — Ride the storm, track the dose</div>
+    <div class="vsub" style="color:#4a7fa8">v1.8.8 — Ride the storm, track the dose</div>
   </div>
   <div class="vhdr-strip">
     <span style="background:#6ab0e8"></span><span style="background:#4a88c0"></span><span style="background:#2a5888"></span><span style="background:#1a3050"></span>
@@ -950,7 +961,7 @@
   </div>
   <div class="vhdr-text">
     <h1 style="color:#d04040">🪓 Peptide Scheduler</h1>
-    <div class="vsub" style="color:#903030">v1.8.7 — Honor the ritual, log the dose</div>
+    <div class="vsub" style="color:#903030">v1.8.8 — Honor the ritual, log the dose</div>
   </div>
   <div class="vhdr-strip">
     <span style="background:#d04040"></span><span style="background:#a03030"></span><span style="background:#6a2020"></span><span style="background:#3d1010"></span>
@@ -985,7 +996,7 @@
   </div>
   <div class="vhdr-text">
     <h1 style="color:#b090f0">✦ Peptide Scheduler</h1>
-    <div class="vsub" style="color:#7858c0">v1.8.7 — Walk worthy to Valhalla</div>
+    <div class="vsub" style="color:#7858c0">v1.8.8 — Walk worthy to Valhalla</div>
   </div>
   <div class="vhdr-strip">
     <span style="background:#b090f0"></span><span style="background:#8058c8"></span><span style="background:#5030a0"></span><span style="background:#2a1860"></span>
@@ -1023,7 +1034,7 @@
   </div>
   <div class="vhdr-text">
     <h1 style="color:#4ea858">🌲 Peptide Scheduler</h1>
-    <div class="vsub" style="color:#3a7840">v1.8.7 — Rooted in the World Tree</div>
+    <div class="vsub" style="color:#3a7840">v1.8.8 — Rooted in the World Tree</div>
   </div>
   <div class="vhdr-strip">
     <span style="background:#4ea858"></span><span style="background:#2a6830"></span><span style="background:#70c870"></span><span style="background:#c8a030"></span>
@@ -1073,7 +1084,7 @@
   </div>
   <div class="vhdr-text">
     <h1 style="color:#a080f8">★ Peptide Scheduler</h1>
-    <div class="vsub" style="color:#604890">v1.8.7 — Lost in the nebula</div>
+    <div class="vsub" style="color:#604890">v1.8.8 — Lost in the nebula</div>
   </div>
   <div class="vhdr-strip">
     <span style="background:#8060e0"></span><span style="background:#5030a0"></span><span style="background:#b090ff"></span><span style="background:#1a3070"></span>
@@ -1121,7 +1132,7 @@
   </div>
   <div class="vhdr-text">
     <h1 style="color:#40aaff">◎ Peptide Scheduler</h1>
-    <div class="vsub" style="color:#104870">v1.8.7 — Nothing escapes the void</div>
+    <div class="vsub" style="color:#104870">v1.8.8 — Nothing escapes the void</div>
   </div>
   <div class="vhdr-strip">
     <span style="background:#0888f0"></span><span style="background:#0050b0"></span><span style="background:#60ccff"></span><span style="background:#040820"></span>
@@ -1174,7 +1185,7 @@
   </div>
   <div class="vhdr-text">
     <h1 style="color:#8090f8">⊛ Peptide Scheduler</h1>
-    <div class="vsub" style="color:#4050a0">v1.8.7 — Two galaxies collide</div>
+    <div class="vsub" style="color:#4050a0">v1.8.8 — Two galaxies collide</div>
   </div>
   <div class="vhdr-strip">
     <span style="background:#3858e8"></span><span style="background:#1030a0"></span><span style="background:#e060c8"></span><span style="background:#801880"></span>
@@ -1223,7 +1234,7 @@
   </div>
   <div class="vhdr-text">
     <h1 style="color:#e87030">☀ Peptide Scheduler</h1>
-    <div class="vsub" style="color:#804018">v1.8.7 — Born of stellar fire</div>
+    <div class="vsub" style="color:#804018">v1.8.8 — Born of stellar fire</div>
   </div>
   <div class="vhdr-strip">
     <span style="background:#e06818"></span><span style="background:#903008"></span><span style="background:#ffc848"></span><span style="background:#3a1400"></span>
@@ -1272,7 +1283,7 @@
   </div>
   <div class="vhdr-text">
     <h1 style="color:#00d8c8">⊗ Peptide Scheduler</h1>
-    <div class="vsub" style="color:#005848">v1.8.7 — Riding quantum streams</div>
+    <div class="vsub" style="color:#005848">v1.8.8 — Riding quantum streams</div>
   </div>
   <div class="vhdr-strip">
     <span style="background:#00c0b0"></span><span style="background:#006858"></span><span style="background:#40f0e0"></span><span style="background:#000c12"></span>
@@ -1324,7 +1335,7 @@
   </div>
   <div class="vhdr-text">
     <h1 style="color:#e83020">✹ Peptide Scheduler</h1>
-    <div class="vsub" style="color:#801008">v1.8.7 — A star dies in glory</div>
+    <div class="vsub" style="color:#801008">v1.8.8 — A star dies in glory</div>
   </div>
   <div class="vhdr-strip">
     <span style="background:#d82010"></span><span style="background:#800000"></span><span style="background:#ff7820"></span><span style="background:#ffc040"></span>
@@ -1545,7 +1556,7 @@
     <div class="toggle-row">
       <div>
         <div style="font-size:14px;font-weight:600">App Version</div>
-        <div style="font-size:12px;color:var(--text-dim)">1.8.7</div>
+        <div style="font-size:12px;color:var(--text-dim)">1.8.8</div>
       </div>
     </div>
     <div style="margin-top:12px">
@@ -1630,7 +1641,7 @@
       <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="color:var(--text-muted);flex-shrink:0"><polyline points="9 18 15 12 9 6"/></svg>
     </div>
   </div>
-  <div style="text-align:center;font-size:11px;color:var(--text-muted);margin-top:16px">Peptide Scheduler v1.8.7</div>
+  <div style="text-align:center;font-size:11px;color:var(--text-muted);margin-top:16px">Peptide Scheduler v1.8.8</div>
 </div>
 
 <!-- INSIGHTS PAGE -->
