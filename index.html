@@ -816,7 +816,7 @@
   html[data-theme="clinical"] { --art: url('themes/clinical-bg.jpg'); --card: rgba(255,255,255,0.72); --card2: rgba(255,255,255,0.6); --border: rgba(255,255,255,0.75); --nav-bg: rgba(255,255,255,0.6); }
   html[data-theme="vital"] { --art: url('themes/vital-bg.jpg'); --card: rgba(255,255,255,0.72); --card2: rgba(255,255,255,0.6); --border: rgba(255,255,255,0.75); --nav-bg: rgba(255,255,255,0.6); }
   html[data-theme="editorial"] { --art: url('themes/editorial-bg.jpg'); --card: rgba(255,255,255,0.72); --card2: rgba(255,255,255,0.6); --border: rgba(255,255,255,0.75); --nav-bg: rgba(255,255,255,0.6); }
-  html[data-theme="cowprint"] { --art: url('themes/cowprint-bg.jpg'); --card: rgba(255,255,255,0.8); --card2: rgba(255,255,255,0.7); --border: rgba(255,255,255,0.75); --nav-bg: rgba(255,255,255,0.6); }
+  html[data-theme="cowprint"] { --art: url('themes/cowprint-bg.jpg'); --card: rgba(255,255,255,0.84); --card2: rgba(255,255,255,0.74); --border: rgba(255,255,255,0.75); --nav-bg: rgba(255,255,255,0.6); }
   html[data-theme="clinical"] body, html[data-theme="vital"] body, html[data-theme="editorial"] body, html[data-theme="cowprint"] body { background: transparent; }
   html[data-theme="clinical"] body::before, html[data-theme="vital"] body::before, html[data-theme="editorial"] body::before, html[data-theme="cowprint"] body::before { content: ""; position: fixed; inset: 0; z-index: -1; pointer-events: none;
     background: linear-gradient(180deg, rgba(255,255,255,.22) 0%, rgba(255,255,255,.3) 35%, rgba(255,255,255,.42) 100%), var(--art) center top / cover no-repeat, var(--bg); }
@@ -826,9 +826,12 @@
   html[data-theme="clinical"] .modal, html[data-theme="vital"] .modal, html[data-theme="editorial"] .modal, html[data-theme="cowprint"] .modal { background: rgba(255,255,255,.85); }
   html[data-theme="clinical"] .notif-banner, html[data-theme="vital"] .notif-banner, html[data-theme="editorial"] .notif-banner, html[data-theme="cowprint"] .notif-banner, html[data-theme="clinical"] .cat-chip, html[data-theme="vital"] .cat-chip, html[data-theme="editorial"] .cat-chip, html[data-theme="cowprint"] .cat-chip { background: var(--card); -webkit-backdrop-filter: blur(14px); backdrop-filter: blur(14px); }
   html[data-theme="clinical"] .page-header h1, html[data-theme="vital"] .page-header h1, html[data-theme="editorial"] .page-header h1, html[data-theme="cowprint"] .page-header h1, html[data-theme="clinical"] .page-header .sub, html[data-theme="vital"] .page-header .sub, html[data-theme="editorial"] .page-header .sub, html[data-theme="cowprint"] .page-header .sub { text-shadow: 0 0 12px rgba(255,255,255,1), 0 0 4px rgba(255,255,255,1), 0 0 2px rgba(255,255,255,1); }
+  html[data-theme="clinical"] .lib-item, html[data-theme="vital"] .lib-item, html[data-theme="editorial"] .lib-item, html[data-theme="cowprint"] .lib-item { background: var(--card); padding: 14px 10px; border-radius: 12px; margin-bottom: 4px; border-bottom: none; }
   html[data-theme="cowprint"] #cow-header { background: transparent !important; }
   html[data-theme="cowprint"] #cow-header .cow-spot { display: none; }
-  html[data-theme="cowprint"] #cow-header-text h1, html[data-theme="cowprint"] #cow-header-text .cow-sub { text-shadow: 0 2px 8px rgba(0,0,0,.85), 0 0 2px rgba(0,0,0,.7); }
+  html[data-theme="cowprint"] #cow-header-text h1, html[data-theme="cowprint"] #cow-header-text .cow-sub { color: #1a1a1a; text-shadow: 0 0 10px #fff, 0 0 4px #fff, 0 0 2px #fff, 0 0 1px #fff; }
+  html[data-theme="cowprint"] #cow-header-text .cow-sub { font-weight: 600; }
+  html[data-theme="cowprint"] .page-header .sub { color: #1a1a1a; font-weight: 600; text-shadow: 0 0 10px #fff, 0 0 4px #fff, 0 0 2px #fff, 0 0 1px #fff; }
   /* CANVA ART HEADERS (Viking) — painted art replaces the SVG line art */
   #viking-gold-header .vhdr-bg, #stormbringer-header .vhdr-bg, #blood-eagle-header .vhdr-bg,
   #valhalla-header .vhdr-bg, #yggdrasil-header .vhdr-bg { background-size: cover; background-position: right center; background-repeat: no-repeat; }
