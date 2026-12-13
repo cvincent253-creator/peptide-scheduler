@@ -1,7 +1,7 @@
 // Peptide Scheduler Service Worker
-// Version 1.8.8
+// Version 1.8.9
 
-const CACHE_NAME = 'peptide-scheduler-v28';
+const CACHE_NAME = 'peptide-scheduler-v29';
 const ASSETS = [
   './',
   './index.html',
