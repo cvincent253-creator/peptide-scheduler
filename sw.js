@@ -17,7 +17,13 @@ const ASSETS = [
   './themes/andromeda-bg.jpg',
   './themes/solar-flare-bg.jpg',
   './themes/quantum-drift-bg.jpg',
-  './themes/supernova-bg.jpg'
+  './themes/supernova-bg.jpg',
+  './themes/midnight-bg.jpg',
+  './themes/clinical-bg.jpg',
+  './themes/refined-bg.jpg',
+  './themes/vital-bg.jpg',
+  './themes/editorial-bg.jpg',
+  './themes/cowprint-bg.jpg'
 ];
 
 // Install: cache assets and immediately skip waiting so the new SW activates automatically
