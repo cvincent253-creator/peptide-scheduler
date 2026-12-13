@@ -8,7 +8,7 @@
 // If the server has a newer version than what's running, wipe all SW caches and force a reload.
 // This guarantees updates reach the device even if the service worker update mechanism fails.
 (function() {
-  var APP_V = '1.8.9'; window.APP_V = APP_V;
+  var APP_V = '1.9.0'; window.APP_V = APP_V;
   try {
     fetch('./version.json?_=' + Date.now(), { cache: 'no-store' })
       .then(function(r) { return r.ok ? r.json() : null; })
@@ -982,7 +982,7 @@
   <div class="cow-spot" style="width:32px;height:22px;bottom:4px;right:110px;transform:rotate(30deg);border-radius:40% 60% 50% 50% / 60% 40% 55% 45%"></div>
   <div id="cow-header-text">
     <h1>💉 Peptide Scheduler</h1>
-    <div class="cow-sub">v1.8.9 — Your peptide protocol, organized</div>
+    <div class="cow-sub">v1.9.0 — Your peptide protocol, organized</div>
   </div>
 </div>
 
@@ -1008,7 +1008,7 @@
   </div>
   <div class="vhdr-text">
     <h1 style="color:#c8960c">⚔ Peptide Scheduler</h1>
-    <div class="vsub" style="color:#a07820">v1.8.9 — Forged in iron, tracked in gold</div>
+    <div class="vsub" style="color:#a07820">v1.9.0 — Forged in iron, tracked in gold</div>
   </div>
   <div class="vhdr-strip">
     <span style="background:#c8960c"></span><span style="background:#a07820"></span><span style="background:#6b5010"></span><span style="background:#3d2e08"></span>
@@ -1034,7 +1034,7 @@
   </div>
   <div class="vhdr-text">
     <h1 style="color:#6ab0e8">⛵ Peptide Scheduler</h1>
-    <div class="vsub" style="color:#4a7fa8">v1.8.9 — Ride the storm, track the dose</div>
+    <div class="vsub" style="color:#4a7fa8">v1.9.0 — Ride the storm, track the dose</div>
   </div>
   <div class="vhdr-strip">
     <span style="background:#6ab0e8"></span><span style="background:#4a88c0"></span><span style="background:#2a5888"></span><span style="background:#1a3050"></span>
@@ -1066,7 +1066,7 @@
   </div>
   <div class="vhdr-text">
     <h1 style="color:#d04040">🪓 Peptide Scheduler</h1>
-    <div class="vsub" style="color:#903030">v1.8.9 — Honor the ritual, log the dose</div>
+    <div class="vsub" style="color:#903030">v1.9.0 — Honor the ritual, log the dose</div>
   </div>
   <div class="vhdr-strip">
     <span style="background:#d04040"></span><span style="background:#a03030"></span><span style="background:#6a2020"></span><span style="background:#3d1010"></span>
@@ -1101,7 +1101,7 @@
   </div>
   <div class="vhdr-text">
     <h1 style="color:#b090f0">✦ Peptide Scheduler</h1>
-    <div class="vsub" style="color:#7858c0">v1.8.9 — Walk worthy to Valhalla</div>
+    <div class="vsub" style="color:#7858c0">v1.9.0 — Walk worthy to Valhalla</div>
   </div>
   <div class="vhdr-strip">
     <span style="background:#b090f0"></span><span style="background:#8058c8"></span><span style="background:#5030a0"></span><span style="background:#2a1860"></span>
@@ -1139,7 +1139,7 @@
   </div>
   <div class="vhdr-text">
     <h1 style="color:#4ea858">🌲 Peptide Scheduler</h1>
-    <div class="vsub" style="color:#3a7840">v1.8.9 — Rooted in the World Tree</div>
+    <div class="vsub" style="color:#3a7840">v1.9.0 — Rooted in the World Tree</div>
   </div>
   <div class="vhdr-strip">
     <span style="background:#4ea858"></span><span style="background:#2a6830"></span><span style="background:#70c870"></span><span style="background:#c8a030"></span>
@@ -1189,7 +1189,7 @@
   </div>
   <div class="vhdr-text">
     <h1 style="color:#a080f8">★ Peptide Scheduler</h1>
-    <div class="vsub" style="color:#604890">v1.8.9 — Lost in the nebula</div>
+    <div class="vsub" style="color:#604890">v1.9.0 — Lost in the nebula</div>
   </div>
   <div class="vhdr-strip">
     <span style="background:#8060e0"></span><span style="background:#5030a0"></span><span style="background:#b090ff"></span><span style="background:#1a3070"></span>
@@ -1237,7 +1237,7 @@
   </div>
   <div class="vhdr-text">
     <h1 style="color:#40aaff">◎ Peptide Scheduler</h1>
-    <div class="vsub" style="color:#104870">v1.8.9 — Nothing escapes the void</div>
+    <div class="vsub" style="color:#104870">v1.9.0 — Nothing escapes the void</div>
   </div>
   <div class="vhdr-strip">
     <span style="background:#0888f0"></span><span style="background:#0050b0"></span><span style="background:#60ccff"></span><span style="background:#040820"></span>
@@ -1290,7 +1290,7 @@
   </div>
   <div class="vhdr-text">
     <h1 style="color:#8090f8">⊛ Peptide Scheduler</h1>
-    <div class="vsub" style="color:#4050a0">v1.8.9 — Two galaxies collide</div>
+    <div class="vsub" style="color:#4050a0">v1.9.0 — Two galaxies collide</div>
   </div>
   <div class="vhdr-strip">
     <span style="background:#3858e8"></span><span style="background:#1030a0"></span><span style="background:#e060c8"></span><span style="background:#801880"></span>
@@ -1339,7 +1339,7 @@
   </div>
   <div class="vhdr-text">
     <h1 style="color:#e87030">☀ Peptide Scheduler</h1>
-    <div class="vsub" style="color:#804018">v1.8.9 — Born of stellar fire</div>
+    <div class="vsub" style="color:#804018">v1.9.0 — Born of stellar fire</div>
   </div>
   <div class="vhdr-strip">
     <span style="background:#e06818"></span><span style="background:#903008"></span><span style="background:#ffc848"></span><span style="background:#3a1400"></span>
@@ -1388,7 +1388,7 @@
   </div>
   <div class="vhdr-text">
     <h1 style="color:#00d8c8">⊗ Peptide Scheduler</h1>
-    <div class="vsub" style="color:#005848">v1.8.9 — Riding quantum streams</div>
+    <div class="vsub" style="color:#005848">v1.9.0 — Riding quantum streams</div>
   </div>
   <div class="vhdr-strip">
     <span style="background:#00c0b0"></span><span style="background:#006858"></span><span style="background:#40f0e0"></span><span style="background:#000c12"></span>
@@ -1440,7 +1440,7 @@
   </div>
   <div class="vhdr-text">
     <h1 style="color:#e83020">✹ Peptide Scheduler</h1>
-    <div class="vsub" style="color:#801008">v1.8.9 — A star dies in glory</div>
+    <div class="vsub" style="color:#801008">v1.9.0 — A star dies in glory</div>
   </div>
   <div class="vhdr-strip">
     <span style="background:#d82010"></span><span style="background:#800000"></span><span style="background:#ff7820"></span><span style="background:#ffc040"></span>
@@ -1661,7 +1661,7 @@
     <div class="toggle-row">
       <div>
         <div style="font-size:14px;font-weight:600">App Version</div>
-        <div style="font-size:12px;color:var(--text-dim)">1.8.9</div>
+        <div style="font-size:12px;color:var(--text-dim)">1.9.0</div>
       </div>
     </div>
     <div style="margin-top:12px">
@@ -1721,11 +1721,11 @@
       <div style="font-size:16px;font-weight:700">Supply</div>
       <div style="font-size:12px;color:var(--text-dim);margin-top:2px">Vial &amp; reorder alerts</div>
     </div>
-    <div class="card" style="cursor:pointer;margin-bottom:0;position:relative" onclick="openSub('shop')">
-      <div id="cart-badge" class="nav-badge" style="display:none;top:12px;right:12px;left:auto">0</div>
-      <div style="width:44px;height:44px;border-radius:12px;background:var(--primary-dim);display:flex;align-items:center;justify-content:center;margin-bottom:10px"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="var(--primary)" stroke-width="2"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/></svg></div>
-      <div style="font-size:16px;font-weight:700">Order</div>
-      <div style="font-size:12px;color:var(--text-dim);margin-top:2px">Reorder from your supplier</div>
+    <div class="card" style="cursor:pointer;margin-bottom:0;position:relative" onclick="openSub('inventory')">
+      <div id="inv-badge" class="nav-badge" style="display:none;top:12px;right:12px;left:auto">0</div>
+      <div style="width:44px;height:44px;border-radius:12px;background:var(--primary-dim);display:flex;align-items:center;justify-content:center;margin-bottom:10px"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="var(--primary)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 8l-9-5-9 5 9 5 9-5z"/><path d="M3 8v8l9 5 9-5V8"/><path d="M12 13v8"/></svg></div>
+      <div style="font-size:16px;font-weight:700">Inventory</div>
+      <div style="font-size:12px;color:var(--text-dim);margin-top:2px">Vials on hand</div>
     </div>
   </div>
 
@@ -1746,7 +1746,7 @@
       <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="color:var(--text-muted);flex-shrink:0"><polyline points="9 18 15 12 9 6"/></svg>
     </div>
   </div>
-  <div style="text-align:center;font-size:11px;color:var(--text-muted);margin-top:16px">Peptide Scheduler v1.8.9</div>
+  <div style="text-align:center;font-size:11px;color:var(--text-muted);margin-top:16px">Peptide Scheduler v1.9.0</div>
 </div>
 
 <!-- INSIGHTS PAGE -->
@@ -1880,28 +1880,15 @@
   <div id="supply-list"></div>
 </div>
 
-<!-- ORDER / SHOP PAGE -->
-<div class="page" id="page-shop">
+<!-- INVENTORY PAGE (linked to the Peptide Inventory app) -->
+<div class="page" id="page-inventory">
   <div class="page-header">
     <div style="display:flex;align-items:center;gap:8px">
       <button class="btn btn-ghost btn-icon" onclick="backToMore()" style="font-size:20px;line-height:1">‹</button>
-      <div><h1>Order</h1><div class="sub">Reorder from your supplier</div></div>
+      <div><h1>Inventory</h1><div class="sub">Synced with your Inventory app</div></div>
     </div>
   </div>
-  <div id="shop-intro"></div>
-  <div id="shop-list"></div>
-  <div id="cart-bar"></div>
-</div>
-
-<!-- STORE OWNER PAGE -->
-<div class="page" id="page-owner">
-  <div class="page-header">
-    <div style="display:flex;align-items:center;gap:8px">
-      <button class="btn btn-ghost btn-icon" onclick="backToMore()" style="font-size:20px;line-height:1">‹</button>
-      <div><h1>Store</h1><div class="sub">Owner controls</div></div>
-    </div>
-  </div>
-  <div id="owner-body"></div>
+  <div id="inv-body"></div>
 </div>
 
 </div><!-- end main-content -->
@@ -11448,10 +11435,7 @@ let state = {
     eveningTime: '21:00',
     theme: 'midnight'
   },
-  store: { cashtag:'', venmo:'', paypal:'', zelle:'', applePayUrl:'', autoBtc:true, note:'', catalog:{}, ownerPin:'', shipFee:30 },
-  cart: {},
-  orders: [],
-  shipping: { method:'pickup', name:'', addr:'', city:'', state:'', zip:'', phone:'' },
+  invQueue: [],     // vial count-downs waiting to sync to the Inventory app
   profile: { name:'' }
 };
 let calViewDate = new Date();
@@ -11463,7 +11447,6 @@ let currentLibFilter = 'all';
 async function init() {
   await loadPeptideDB();
   loadState();
-  await loadStoreConfig();
   applyTheme(state.settings.theme || 'midnight');
   populateCalcPrefill();
   renderToday();
@@ -11474,11 +11457,12 @@ async function init() {
   updateMoreBadges();
   registerSW();
   scheduleReminders();
+  flushInvQueue(); // send any vial count-downs saved while offline
 
   // Handle URL hash
   const hash = location.hash.replace('#','');
   const topLevel = ['today','schedule','calendar','library','more'];
-  const subPages = ['insights','calculator','appearance','feedback','settings','supply','shop'];
+  const subPages = ['insights','calculator','appearance','feedback','settings','supply','inventory'];
   if (topLevel.includes(hash)) {
     const btn = document.querySelector(`[data-page="${hash}"]`);
     if (btn) showPage(hash, btn);
@@ -11541,35 +11525,13 @@ function loadState() {
     };
   });
 
-  // Normalize store / cart / orders
-  state.store = { cashtag:'', venmo:'', paypal:'', zelle:'', applePayUrl:'', autoBtc:true, note:'', catalog:{}, ownerPin:'', shipFee:30, ...(state.store||{}) };
-  if (!state.store.catalog) state.store.catalog = {};
-  state.cart = state.cart || {};
-  state.orders = state.orders || [];
-  state.shipping = { method:'pickup', name:'', addr:'', city:'', state:'', zip:'', phone:'', ...(state.shipping||{}) };
+  // Store feature removed (personal use) — drop old store/payment/customer data from this device
+  if (state.store || state.cart || state.orders || state.shipping) {
+    delete state.store; delete state.cart; delete state.orders; delete state.shipping;
+    setTimeout(saveState, 0); // persist the cleanup
+  }
+  state.invQueue = Array.isArray(state.invQueue) ? state.invQueue : [];
   state.profile = { name:'', ...(state.profile||{}) };
-}
-
-// Optional hosted catalog (store-config.json) — lets the SELLER publish prices/stock
-// to all buyers by editing & re-deploying one file. Owner's local edits win on the owner device.
-async function loadStoreConfig() {
-  try {
-    const res = await fetch('./store-config.json', { cache: 'no-store' });
-    if (!res.ok) return;
-    const cfg = await res.json();
-    if (!cfg) return;
-    if (!state.store.ownerPin) {
-      state.store.cashtag = cfg.cashtag || state.store.cashtag;
-      state.store.venmo = cfg.venmo || state.store.venmo;
-      state.store.paypal = cfg.paypal || state.store.paypal;
-      state.store.zelle = cfg.zelle || state.store.zelle;
-      state.store.applePayUrl = cfg.applePayUrl || state.store.applePayUrl;
-      state.store.autoBtc = cfg.autoBtc !== undefined ? cfg.autoBtc : state.store.autoBtc;
-      state.store.note = cfg.note || state.store.note;
-      state.store.shipFee = cfg.shipFee != null ? cfg.shipFee : state.store.shipFee;
-      state.store.catalog = cfg.catalog || state.store.catalog;
-    }
-  } catch(e) { /* no hosted config — fine */ }
 }
 
 function saveState() {
@@ -11605,8 +11567,7 @@ function showPage(pageId, btn) {
   if (pageId === 'calculator') renderCalculator();
   if (pageId === 'appearance') renderAppearance();
   if (pageId === 'supply') renderSupply();
-  if (pageId === 'shop') renderShop();
-  if (pageId === 'owner') renderOwner();
+  if (pageId === 'inventory') renderInventory();
   if (pageId === 'more') { updateMoreThemeName(); updateMoreBadges(); }
 }
 
@@ -12862,7 +12823,7 @@ function restoreBackup(file) {
 function confirmClearData() {
   if (confirm('Clear ALL data? This cannot be undone.\n\nThis will remove your protocol, logs, and settings.')) {
     localStorage.removeItem('peptide-scheduler-state');
-    state = { myPeptides: [], logs: {}, settings: { notificationsEnabled: false, morningTime: '08:00', eveningTime: '21:00', theme: 'midnight' }, store: { cashtag:'', venmo:'', paypal:'', zelle:'', applePayUrl:'', autoBtc:true, note:'', catalog:{}, ownerPin:'', shipFee:30 }, cart: {}, orders: [], shipping: { method:'pickup', name:'', addr:'', city:'', state:'', zip:'', phone:'' }, profile: { name:'' } };
+    state = { myPeptides: [], logs: {}, settings: { notificationsEnabled: false, morningTime: '08:00', eveningTime: '21:00', theme: 'midnight' }, invQueue: [], profile: { name:'' } };
     applyTheme('midnight');
     renderToday(); renderSchedule(); renderCalendar();
     showToast('All data cleared', 'info');
@@ -13314,6 +13275,7 @@ function lowSupplyCount() {
 function formatShort(d) { const m = ['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec']; return `${m[d.getMonth()]} ${d.getDate()}`; }
 
 function renderSupply() {
+  if (!INV && invCfg() && !_invLoading) { _invLoading = true; invFetch().finally(() => { _invLoading = false; if (INV) renderSupply(); }); }
   const sum = document.getElementById('supply-summary');
   const list = document.getElementById('supply-list');
   if (state.myPeptides.length === 0) {
@@ -13323,9 +13285,9 @@ function renderSupply() {
   }
   const lowCount = lowSupplyCount();
   sum.innerHTML = lowCount > 0
-    ? `<div class="notif-banner" style="background:var(--warning-dim);border-color:var(--warning)" onclick="reorderAllLow()">
+    ? `<div class="notif-banner" style="background:var(--warning-dim);border-color:var(--warning)" onclick="openSub('inventory')">
         <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="var(--warning)" stroke-width="2"><path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"/><line x1="12" y1="9" x2="12" y2="13"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg>
-        <div><div style="font-size:13px;font-weight:600;color:var(--warning)">${lowCount} ${lowCount===1?'item needs':'items need'} reordering</div><div style="font-size:11px;color:var(--text-dim)">Tap to add low items to your order</div></div>
+        <div><div style="font-size:13px;font-weight:600;color:var(--warning)">${lowCount} ${lowCount===1?'item needs':'items need'} reordering</div><div style="font-size:11px;color:var(--text-dim)">Tap to check what you have in inventory</div></div>
       </div>`
     : '<div class="card card-sm" style="background:var(--success-dim);border-color:var(--success);margin-bottom:12px"><div style="font-size:13px;color:var(--success);font-weight:600">✓ All vials well stocked</div></div>';
 
@@ -13352,19 +13314,27 @@ function renderSupply() {
       </div>
       ${expWarn ? `<div style="margin-top:10px;background:var(--warning-dim);border-radius:8px;padding:7px 10px;font-size:11px;color:var(--warning);font-weight:600">⏳ ${s.expiresInDays > 0 ? 'Reconstituted vial expires in ' + s.expiresInDays + ' day' + (s.expiresInDays===1?'':'s') : 'Past ' + s.shelf + '-day shelf life — discard'}</div>` : ''}
       <div style="display:flex;gap:8px;margin-top:12px;flex-wrap:wrap">
-        <button class="btn btn-primary btn-sm" onclick="reorderPeptide('${mp.id}')">Reorder</button>
-        <button class="btn btn-ghost btn-sm" onclick="markNewVial('${mp.id}')">New vial opened</button>
+        ${invStockPill(mp)}
+        <button class="btn btn-primary btn-sm" onclick="markNewVial('${mp.id}')">New vial opened</button>
         <button class="btn btn-ghost btn-sm" onclick="openVialSetup('${mp.id}')">Edit</button>
       </div>
     </div>`;
   }).join('');
 }
 
-function markNewVial(id) {
+async function markNewVial(id) {
   const mp = state.myPeptides.find(p => p.id === id); if (!mp) return;
   mp.vialStartDate = todayStr();
   saveState(); renderSupply(); updateMoreBadges();
-  showToast('New vial logged — supply reset', 'success');
+  if (!invCfg()) { showToast('New vial logged — connect Inventory (More › Inventory) to count down vials', 'success'); return; }
+  const item = await pickInvItem(mp);
+  if (!item) { showToast('New vial logged — not linked to an inventory item', 'info'); return; }
+  state.invQueue.push({ pid: mp.id, invId: item.id, ts: Date.now() });
+  saveState();
+  const ok = await flushInvQueue();
+  const left = INV ? ((INV.P || []).find(x => x.id === item.id) || {}).qty : null;
+  showToast(ok ? `New vial logged · ${item.name}: ${left != null ? left : '?'} left in inventory` : 'New vial logged · inventory will update when you\'re back online', ok ? 'success' : 'info');
+  renderSupply(); updateMoreBadges();
 }
 function openVialSetup(id) {
   const mp = state.myPeptides.find(p => p.id === id); const pd = getPeptideData(id); if (!mp) return;
@@ -13376,35 +13346,195 @@ function openVialSetup(id) {
   if (!mp.vialStartDate) mp.vialStartDate = todayStr();
   saveState(); renderSupply(); updateMoreBadges();
 }
-function reorderAllLow() {
-  let added = 0;
-  state.myPeptides.forEach(mp => { const s = supplyInfo(mp); if (!s.unknown && (s.low || s.expiresInDays <= 3)) { const k = catalogKeyFor(mp.id); if (k && catalogEntry(k).forSale) { addToCart(k, 1, true); added++; } } });
-  saveState();
-  if (added) openSub('shop'); else showToast('Those items aren\'t in the store yet', 'warning');
-}
 
 // ================================================================
-// ORDER / SHOP
+// INVENTORY LINK — shares the Peptide Inventory app's JSONBin record.
+// The key is stored ONLY on this device (never in the code).
+// "New vial opened" in Supply counts one vial down in the Inventory app.
 // ================================================================
-function catalogEntry(id) { return (state.store.catalog && state.store.catalog[id]) || null; }
-// Find a catalog key for a protocol peptide id (catalog keys may carry an '@variant' suffix).
-function catalogKeyFor(peptideId) {
-  if (state.store.catalog[peptideId]) return peptideId;
-  return Object.keys(state.store.catalog).find(k => k === peptideId || k.split('@')[0] === peptideId) || null;
+const INV_BASE = 'https://api.jsonbin.io/v3/b';
+const INV_BIN = '6a03d785c0954111d815cc1f';
+const INV_CFG = 'pepsinv_jbin';   // same storage key the Inventory app uses
+const INV_LOCAL = 'peptide_v4';   // Inventory app's local copy (same origin)
+const INV_APP_URL = 'https://cvincent253-creator.github.io/pepsinventory/';
+let INV = null, _invLoading = false;
+
+function invCfg() { try { const c = JSON.parse(localStorage.getItem(INV_CFG) || 'null'); return c && c.key ? c : null; } catch(e) { return null; } }
+function invHeaders(json) {
+  const c = invCfg(); if (!c) return null;
+  const hd = {}; hd[c.type === 'master' ? 'X-Master-Key' : 'X-Access-Key'] = c.key;
+  if (json) hd['Content-Type'] = 'application/json';
+  return hd;
 }
-function reorderPeptide(pid) {
-  const k = catalogKeyFor(pid);
-  if (!k) { showToast('Not in your store yet — add it in Store (Owner)', 'warning'); return; }
-  addToCart(k, 1); openSub('shop');
+function invEsc(s) { return String(s == null ? '' : s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/"/g,'&quot;'); }
+
+async function invFetch() {
+  const hd = invHeaders(false);
+  if (hd) {
+    try {
+      const r = await fetch(INV_BASE + '/' + INV_BIN + '/latest', { headers: hd, cache: 'no-store' });
+      if (r.ok) { const j = await r.json(); const rec = j.record || j; if (rec && Array.isArray(rec.P)) { INV = rec; return INV; } }
+    } catch(e) {}
+  }
+  try { const raw = localStorage.getItem(INV_LOCAL); if (raw) { const j = JSON.parse(raw); if (j && Array.isArray(j.P)) { INV = INV || j; } } } catch(e) {}
+  return INV;
 }
-// Resolve a catalog id (DB id, 'inv:' custom, optionally '@size' suffix) to display info.
-function pInfo(id) {
-  const baseId = String(id).split('@')[0].replace(/^inv:/, '');
-  const pd = getPeptideData(baseId);
-  const c = state.store.catalog[id] || {};
-  if (pd) return { name: c.name || pd.name, cat: getCategoryById(pd.category), pd };
-  return { name: c.name || baseId, cat: null, pd: null };
+
+// Inventory rows that belong to a protocol peptide (fuzzy name match)
+function invCandidates(mp) {
+  if (!INV) return [];
+  return (INV.P || []).filter(it => matchPeptideId(it.name) === mp.id);
 }
+function invItemFor(mp) {
+  if (!INV) return null;
+  if (mp.invId) { const it = (INV.P || []).find(x => x.id === mp.invId); if (it) return it; }
+  const c = invCandidates(mp);
+  return c.length === 1 ? c[0] : null;
+}
+function invStockPill(mp) {
+  if (!invCfg()) return '';
+  const it = invItemFor(mp);
+  if (!it) return INV ? '<span class="badge badge-ghost" style="align-self:center">Not in inventory</span>' : '';
+  const q = Number(it.qty) || 0, low = q <= (Number(it.low) || 0);
+  const cls = q === 0 ? 'badge-danger' : low ? 'badge-warning' : 'badge-success';
+  return `<span class="badge ${cls}" style="align-self:center">📦 ${q} ${invEsc(it.unit || 'vials')} in stock</span>`;
+}
+
+// Ask which inventory row to use when the name matches more than one (or none)
+function pickInvItem(mp) {
+  return new Promise(async resolve => {
+    if (!INV) await invFetch();
+    if (!INV) return resolve(null);
+    const direct = invItemFor(mp);
+    if (direct) { mp.invId = direct.id; saveState(); return resolve(direct); }
+    const cands = invCandidates(mp);
+    const list = cands.length ? cands : (INV.P || []);
+    if (!list.length) return resolve(null);
+    const pd = getPeptideData(mp.id);
+    const d = document.createElement('div');
+    d.className = 'modal-overlay open';
+    d.style.display = 'flex';
+    d.innerHTML = `<div class="modal" style="max-height:80vh">
+      <div class="modal-header"><h2>Which vial?</h2></div>
+      <div style="font-size:13px;color:var(--text-dim);margin-bottom:12px">Pick the inventory item for <strong>${invEsc(pd ? pd.name : mp.id)}</strong>. I'll remember it.</div>
+      ${list.map(it => `<button class="btn btn-outline btn-full" style="margin-bottom:8px;justify-content:space-between" data-id="${invEsc(it.id)}"><span>${invEsc(it.name)}${it.conc ? ' · ' + invEsc(it.conc) : ''}</span><span>${Number(it.qty)||0} ${invEsc(it.unit||'vials')}</span></button>`).join('')}
+      <button class="btn btn-ghost btn-full" data-id="">Don't count this one</button>
+    </div>`;
+    document.body.appendChild(d);
+    d.addEventListener('click', ev => {
+      const b = ev.target.closest('button[data-id]');
+      if (!b) { if (ev.target === d) { d.remove(); resolve(null); } return; }
+      d.remove();
+      const it = (INV.P || []).find(x => x.id === b.dataset.id);
+      if (it) { mp.invId = it.id; saveState(); }
+      resolve(it || null);
+    });
+  });
+}
+
+// Push queued vial count-downs to the shared record. Returns true when the queue is empty.
+async function flushInvQueue() {
+  if (!state.invQueue || !state.invQueue.length) return true;
+  const hd = invHeaders(true); if (!hd || !navigator.onLine) return false;
+  try {
+    const r = await fetch(INV_BASE + '/' + INV_BIN + '/latest', { headers: invHeaders(false), cache: 'no-store' });
+    if (!r.ok) return false;
+    const j = await r.json(); const rec = j.record || j;
+    if (!rec || !Array.isArray(rec.P)) return false;
+    rec.H = Array.isArray(rec.H) ? rec.H : [];
+    state.invQueue.forEach(op => {
+      const it = rec.P.find(x => x.id === op.invId);
+      if (!it) return;
+      it.qty = Math.max(0, (Number(it.qty) || 0) - 1);
+      rec.H.push({ t: 'use', n: it.name, a: 1, u: it.unit || 'vials', ts: op.ts, src: 'scheduler' });
+    });
+    rec.ts = Date.now();
+    const w = await fetch(INV_BASE + '/' + INV_BIN, { method: 'PUT', headers: hd, body: JSON.stringify(rec) });
+    if (!w.ok) return false;
+    INV = rec;
+    try { localStorage.setItem(INV_LOCAL, JSON.stringify(rec)); } catch(e) {}
+    state.invQueue = []; saveState(); updateMoreBadges();
+    return true;
+  } catch(e) { return false; }
+}
+window.addEventListener('online', () => { flushInvQueue(); });
+
+function openInvSetup(onDone) {
+  const c = invCfg();
+  const d = document.createElement('div');
+  d.className = 'modal-overlay open'; d.style.display = 'flex';
+  d.innerHTML = `<div class="modal">
+    <div class="modal-header"><h2>☁️ Connect Inventory</h2></div>
+    <div style="font-size:13px;color:var(--text-dim);margin-bottom:12px;line-height:1.45">Paste the same JSONBin <strong>Access key</strong> you use in the Inventory app. It's saved only on this device, never in the app's code.</div>
+    <textarea id="inv-key" rows="3" class="form-input" placeholder="Paste key here" style="font-family:ui-monospace,monospace;font-size:13px;resize:none">${c ? invEsc(c.key) : ''}</textarea>
+    <div style="display:flex;gap:8px;margin:10px 0">
+      <label class="card card-sm" style="flex:1;margin:0;font-size:13px"><input type="radio" name="inv-type" value="access" ${!c || c.type !== 'master' ? 'checked' : ''}> Access key</label>
+      <label class="card card-sm" style="flex:1;margin:0;font-size:13px"><input type="radio" name="inv-type" value="master" ${c && c.type === 'master' ? 'checked' : ''}> Master key</label>
+    </div>
+    <div id="inv-msg" style="font-size:13px;min-height:18px;margin-bottom:10px"></div>
+    <button class="btn btn-primary btn-full" id="inv-save" style="margin-bottom:8px">Test &amp; save</button>
+    ${c ? '<button class="btn btn-outline btn-full" id="inv-off" style="margin-bottom:8px;color:var(--danger)">Disconnect</button>' : ''}
+    <button class="btn btn-ghost btn-full" id="inv-cancel">Cancel</button>
+  </div>`;
+  document.body.appendChild(d);
+  const msg = t => { d.querySelector('#inv-msg').innerHTML = t; };
+  d.querySelector('#inv-cancel').onclick = () => d.remove();
+  const off = d.querySelector('#inv-off');
+  if (off) off.onclick = () => { try { localStorage.removeItem(INV_CFG); } catch(e) {} INV = null; d.remove(); if (onDone) onDone(); };
+  d.querySelector('#inv-save').onclick = async () => {
+    const key = d.querySelector('#inv-key').value.trim();
+    const type = d.querySelector('input[name="inv-type"]:checked').value;
+    if (!key) { msg('<span style="color:var(--danger)">Paste a key first.</span>'); return; }
+    msg('Testing…');
+    try {
+      const hd = {}; hd[type === 'master' ? 'X-Master-Key' : 'X-Access-Key'] = key;
+      const r = await fetch(INV_BASE + '/' + INV_BIN + '/latest', { headers: hd });
+      if (!r.ok) { msg('<span style="color:var(--danger)">That key didn\'t work (' + r.status + ').</span>'); return; }
+      localStorage.setItem(INV_CFG, JSON.stringify({ key, type }));
+      msg('<span style="color:var(--success)">✓ Connected</span>');
+      INV = null; await invFetch(); await flushInvQueue();
+      setTimeout(() => { d.remove(); if (onDone) onDone(); }, 500);
+    } catch(e) { msg('<span style="color:var(--danger)">Couldn\'t reach JSONBin. Check your connection.</span>'); }
+  };
+}
+
+async function renderInventory(refresh) {
+  const body = document.getElementById('inv-body'); if (!body) return;
+  if (!invCfg()) {
+    body.innerHTML = `<div class="card">
+      <div style="font-size:15px;font-weight:700;margin-bottom:6px">Connect your Inventory app</div>
+      <div style="font-size:13px;color:var(--text-dim);line-height:1.5;margin-bottom:12px">See your vials here, and have <strong>New vial opened</strong> (in Supply) count one down in your inventory automatically.</div>
+      <button class="btn btn-primary btn-full" onclick="openInvSetup(()=>renderInventory(true))">☁️ Connect Inventory</button>
+    </div>
+    <a class="btn btn-outline btn-full" href="${INV_APP_URL}" target="_blank" rel="noopener">Open Inventory app ↗</a>`;
+    return;
+  }
+  if (!INV || refresh) { body.innerHTML = '<div class="card" style="text-align:center;color:var(--text-dim)">Loading inventory…</div>'; await flushInvQueue(); await invFetch(); }
+  if (!INV) { body.innerHTML = '<div class="card">Couldn\'t load inventory. <button class="btn btn-ghost btn-sm" onclick="renderInventory(true)">Retry</button></div>'; return; }
+  const items = (INV.P || []).slice().sort((a, b) => String(a.name).localeCompare(String(b.name)));
+  const linkedTo = id => { const mp = state.myPeptides.find(m => m.invId === id || (!m.invId && invItemFor(m) && invItemFor(m).id === id)); const pd = mp ? getPeptideData(mp.id) : null; return mp ? (pd ? pd.name : mp.id) : ''; };
+  const low = items.filter(it => (Number(it.qty) || 0) <= (Number(it.low) || 0)).length;
+  const pend = (state.invQueue || []).length;
+  body.innerHTML = `
+    ${pend ? `<div class="card card-sm" style="background:var(--warning-dim);border-color:var(--warning);color:var(--warning);font-size:13px;font-weight:600">⏳ ${pend} vial count-down${pend===1?'':'s'} waiting to sync</div>` : ''}
+    <div class="stats-row">
+      <div class="stat-card"><div class="stat-num">${items.length}</div><div class="stat-label">Items</div></div>
+      <div class="stat-card"><div class="stat-num" style="color:${low ? 'var(--warning)' : 'var(--success)'}">${low}</div><div class="stat-label">Low / out</div></div>
+      <div class="stat-card"><div class="stat-num">${items.reduce((s, it) => s + (Number(it.qty) || 0), 0)}</div><div class="stat-label">Total vials</div></div>
+    </div>
+    <div class="card" style="padding:4px 16px">
+      ${items.length ? items.map(it => { const q = Number(it.qty) || 0, isLow = q <= (Number(it.low) || 0), lt = linkedTo(it.id);
+        return `<div class="lib-item" style="cursor:default">
+          <div class="lib-info"><div class="lib-name">${invEsc(it.name)}${it.conc ? ' <span style="font-size:12px;color:var(--text-dim);font-weight:500">· ' + invEsc(it.conc) + '</span>' : ''}</div>
+          <div class="lib-desc">${lt ? '🔗 Linked to ' + invEsc(lt) : 'Not linked to your protocol'}</div></div>
+          <span class="badge ${q === 0 ? 'badge-danger' : isLow ? 'badge-warning' : 'badge-success'}">${q} ${invEsc(it.unit || 'vials')}</span>
+        </div>`; }).join('') : '<div style="padding:16px 0;color:var(--text-dim)">No items in your inventory yet.</div>'}
+    </div>
+    <button class="btn btn-outline btn-full" style="margin-bottom:8px" onclick="renderInventory(true)">↻ Refresh</button>
+    <a class="btn btn-outline btn-full" style="margin-bottom:8px" href="${INV_APP_URL}" target="_blank" rel="noopener">Open Inventory app ↗</a>
+    <button class="btn btn-ghost btn-full" onclick="openInvSetup(()=>renderInventory(true))">☁️ Inventory connection</button>`;
+}
+
 // Fuzzy-match a free-text inventory name to a library peptide id.
 function matchPeptideId(name) {
   const norm = s => String(s || '').toLowerCase().replace(/[^a-z0-9]/g, '');
@@ -13419,361 +13549,12 @@ function matchPeptideId(name) {
   }
   return null;
 }
-function shopItems() { return Object.keys(state.store.catalog || {}).filter(id => { const c = state.store.catalog[id]; return c && c.forSale && c.price > 0; }); }
-function cartCount() { return Object.values(state.cart || {}).reduce((a, b) => a + b, 0); }
-function cartTotal() { let t = 0; Object.keys(state.cart || {}).forEach(id => { const c = catalogEntry(id); if (c) t += c.price * state.cart[id]; }); return t; }
-function shipFeeVal() { return Number(state.store.shipFee) || 0; }
-function orderTotal() { return cartTotal() + ((state.shipping && state.shipping.method === 'ship') ? shipFeeVal() : 0); }
-
-function addToCart(id, qty, silent) {
-  if (!catalogEntry(id) || !catalogEntry(id).forSale) { if (!silent) showToast('This item isn\'t listed for sale yet', 'warning'); return; }
-  state.cart[id] = (state.cart[id] || 0) + qty;
-  if (state.cart[id] < 1) delete state.cart[id];
-  saveState();
-  if (!silent) { renderShop(); showToast('Added to order', 'success'); }
-  updateMoreBadges();
-}
-
-function renderShop() {
-  const intro = document.getElementById('shop-intro');
-  const list = document.getElementById('shop-list');
-  const bar = document.getElementById('cart-bar');
-  const items = shopItems();
-  const methods = payMethods();
-  intro.innerHTML = methods.length
-    ? `<div class="card card-sm" style="margin-bottom:12px"><div style="font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:0.5px;color:var(--text-dim)">Accepted payments</div><div style="font-size:14px;font-weight:600;margin-top:3px">${methods.map(m=>m.label).join(' · ')}</div>${state.store.cashtag&&state.store.autoBtc?'<div style="font-size:11px;color:var(--text-dim);margin-top:3px">Cash App payments auto-convert to Bitcoin</div>':''}</div>`
-    : '';
-  if (items.length === 0) {
-    list.innerHTML = '<div class="empty-state"><svg width="56" height="56" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/></svg><h3>Store not set up yet</h3><p>Your supplier hasn\'t published prices yet. Check back soon.</p></div>';
-    bar.innerHTML = ''; return;
-  }
-  list.innerHTML = items.map(id => {
-    const c = catalogEntry(id); const inf = pInfo(id);
-    const name = inf.name; const cat = inf.cat; const pd = inf.pd;
-    const inCart = state.cart[id] || 0;
-    const oos = c.stock != null && c.stock <= 0;
-    const stockTxt = oos ? '· <span style="color:var(--danger)">Out of stock</span>' : (c.stock != null ? '· ' + c.stock + ' in stock' : '');
-    return `<div class="card" style="display:flex;align-items:center;gap:12px;padding:14px">
-      <div class="lib-icon" style="background:${cat?cat.color+'22':'#33333355'}">${cat?cat.icon:'💉'}</div>
-      <div style="flex:1;min-width:0">
-        <div style="font-size:15px;font-weight:600">${name}</div>
-        <div style="font-size:12px;color:var(--text-dim);margin-top:2px">$${c.price.toFixed(2)}${c.size?' · '+c.size+' vial':''} ${stockTxt}</div>
-      </div>
-      ${oos ? '<span class="badge badge-ghost">Sold out</span>' : (inCart>0
-        ? `<div style="display:flex;align-items:center;gap:10px"><button class="btn btn-ghost btn-sm" style="padding:6px 11px" onclick="addToCart('${id}',-1)">–</button><span style="font-weight:700;min-width:16px;text-align:center">${inCart}</span><button class="btn btn-ghost btn-sm" style="padding:6px 11px" onclick="addToCart('${id}',1)">+</button></div>`
-        : `<button class="btn btn-primary btn-sm" onclick="addToCart('${id}',1)">Add</button>`)}
-    </div>`;
-  }).join('');
-  const count = cartCount();
-  const ship = state.shipping || { method: 'pickup' };
-  const shipFields = `
-    <div style="display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-bottom:${ship.method==='ship'?'8px':'12px'}">
-      <input class="form-input" id="ship-name" placeholder="Your name" value="${ship.name||''}" onchange="saveShipField('name',this.value)" style="padding:10px">
-      <input class="form-input" id="ship-phone" placeholder="Phone" value="${ship.phone||''}" onchange="saveShipField('phone',this.value)" style="padding:10px">
-    </div>` + (ship.method === 'ship' ? `
-    <div style="display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-bottom:12px">
-      <input class="form-input" id="ship-addr" placeholder="Street address" value="${ship.addr||''}" onchange="saveShipField('addr',this.value)" style="grid-column:1/3;padding:10px">
-      <input class="form-input" id="ship-city" placeholder="City" value="${ship.city||''}" onchange="saveShipField('city',this.value)" style="padding:10px">
-      <input class="form-input" id="ship-state" placeholder="State" value="${ship.state||''}" onchange="saveShipField('state',this.value)" style="padding:10px">
-      <input class="form-input" id="ship-zip" placeholder="ZIP" value="${ship.zip||''}" onchange="saveShipField('zip',this.value)" style="padding:10px">
-    </div>` : '');
-  bar.innerHTML = count === 0 ? '' : `<div class="card" style="position:sticky;bottom:10px;border-color:var(--primary);box-shadow:0 -6px 20px rgba(0,0,0,0.25)">
-    <div style="font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:0.6px;color:var(--text-dim);margin-bottom:8px">Delivery</div>
-    <div style="display:flex;gap:8px;margin-bottom:12px">
-      <button class="btn btn-sm ${ship.method!=='ship'?'btn-primary':'btn-ghost'}" style="flex:1" onclick="setDelivery('pickup')">Local pickup</button>
-      <button class="btn btn-sm ${ship.method==='ship'?'btn-primary':'btn-ghost'}" style="flex:1" onclick="setDelivery('ship')">Ship to me</button>
-    </div>
-    ${shipFields}
-    <div style="font-size:13px;color:var(--text-dim);display:flex;justify-content:space-between;margin-bottom:4px"><span>${count} item${count===1?'':'s'}</span><span>$${cartTotal().toFixed(2)}</span></div>
-    ${ship.method==='ship'?`<div style="font-size:13px;color:var(--text-dim);display:flex;justify-content:space-between;margin-bottom:4px"><span>USPS shipping</span><span>$${shipFeeVal().toFixed(2)}</span></div>`:''}
-    <div style="display:flex;justify-content:space-between;align-items:center;margin:8px 0 12px;padding-top:8px;border-top:1px solid var(--border)"><div style="font-size:14px;font-weight:600">Total</div><div style="font-size:20px;font-weight:800">$${orderTotal().toFixed(2)}</div></div>
-    ${(()=>{const ms=payMethods();return ms.length?ms.map(m=>`<button class="btn btn-primary btn-full" style="padding:13px;border-radius:14px;font-size:15px;margin-bottom:8px" onclick="checkout('${m.key}')">Pay with ${m.label} · $${orderTotal().toFixed(2)}</button>`).join(''):`<button class="btn btn-primary btn-full" style="padding:14px;border-radius:14px;font-size:15px" onclick="checkout('')">Place order · $${orderTotal().toFixed(2)}</button>`;})()}
-  </div>`;
-}
-
-function setDelivery(m) { state.shipping = state.shipping || {}; state.shipping.method = m; saveState(); renderShop(); }
-function saveShipField(f, v) { state.shipping = state.shipping || {}; state.shipping[f] = String(v||'').trim(); saveState(); }
-
-function payMethods() {
-  const s = state.store, m = [];
-  if (s.cashtag) m.push({ key:'cashapp', label:'Cash App', handle:s.cashtag });
-  if (s.venmo)   m.push({ key:'venmo',   label:'Venmo',    handle:s.venmo });
-  if (s.paypal)  m.push({ key:'paypal',  label:'PayPal',   handle:s.paypal });
-  if (s.zelle)   m.push({ key:'zelle',   label:'Zelle',    handle:s.zelle });
-  if (s.applePayUrl) m.push({ key:'applepay', label:'Card / Apple Pay', handle:s.applePayUrl });
-  return m;
-}
-function paymentUrl(method, amount, orderId) {
-  const s = state.store, amt = amount.toFixed(2);
-  if (method === 'cashapp' && s.cashtag) return 'https://cash.app/$' + s.cashtag.replace(/^\$/, '') + '/' + amt;
-  if (method === 'venmo' && s.venmo) return 'https://venmo.com/' + encodeURIComponent(s.venmo.replace(/^@/, '')) + '?txn=pay&amount=' + amt + '&note=' + encodeURIComponent('Peptide order ' + orderId);
-  if (method === 'paypal' && s.paypal) return 'https://paypal.me/' + encodeURIComponent(s.paypal.replace(/^.*paypal\.me\//i, '').replace(/^@/, '')) + '/' + amt;
-  if (method === 'applepay' && s.applePayUrl) return s.applePayUrl.includes('{amount}') ? s.applePayUrl.replace('{amount}', amt) : s.applePayUrl;
-  return null; // Zelle has no payment link
-}
-const ORDERS_BASE = 'https://api.jsonbin.io/v3/b';
-const ORDERS_BIN = '6a384334da38895dfee816ef';
-const ORDERS_KEY = '$2a$10$m4RQwci2m44C0SJdDRwZWObmVU2/VGClTuGt8lHofY.2T/q8SwBlq';
-async function submitOrderToCloud(order) {
-  try {
-    const res = await fetch(ORDERS_BASE + '/' + ORDERS_BIN + '/latest', { headers: { 'X-Master-Key': ORDERS_KEY } });
-    let data = { orders: [] };
-    if (res.ok) { const j = await res.json(); data = j.record || data; }
-    if (!Array.isArray(data.orders)) data.orders = [];
-    data.orders.push(order);
-    await fetch(ORDERS_BASE + '/' + ORDERS_BIN, { method: 'PUT', headers: { 'Content-Type': 'application/json', 'X-Master-Key': ORDERS_KEY }, body: JSON.stringify(data) });
-  } catch(e) { /* offline — order still shared via the share sheet */ }
-}
-
-function checkout(method) {
-  const count = cartCount(); if (count === 0) return;
-  const ship = state.shipping || { method: 'pickup' };
-  if (!ship.name) { showToast('Add your name first', 'warning'); return; }
-  if (ship.method === 'ship' && (!ship.addr || !ship.city || !ship.zip)) {
-    showToast('Add your shipping address first', 'warning'); return;
-  }
-  const isShip = ship.method === 'ship';
-  const fee = isShip ? shipFeeVal() : 0;
-  const total = cartTotal() + fee;
-  const lines = Object.keys(state.cart).map(id => { const c = catalogEntry(id); return `${state.cart[id]}x ${pInfo(id).name} @ $${c.price.toFixed(2)} = $${(c.price*state.cart[id]).toFixed(2)}`; });
-  const orderId = 'PS-' + Date.now().toString().slice(-6);
-  const shipBlock = isShip
-    ? `\n\nSHIP TO:\n${ship.name}\n${ship.addr}\n${ship.city}, ${ship.state||''} ${ship.zip}${ship.phone?'\n'+ship.phone:''}`
-    : '\n\nDelivery: Local pickup';
-  const labels = { cashapp:'Cash App', venmo:'Venmo', paypal:'PayPal', zelle:'Zelle', applepay:'Card / Apple Pay' };
-  const mLabel = labels[method] || 'Pay';
-  const handleMap = { cashapp:'cashtag', venmo:'venmo', paypal:'paypal', zelle:'zelle', applepay:'applePayUrl' };
-  const handle = (state.store[handleMap[method]] || '(ask supplier)');
-  const summary = `Peptide order ${orderId}\n\n${lines.join('\n')}\n\nSubtotal: $${cartTotal().toFixed(2)}${isShip?'\nUSPS shipping: $'+fee.toFixed(2):''}\nTOTAL: $${total.toFixed(2)}${shipBlock}\nPay: ${mLabel} ${handle}${method==='cashapp'&&state.store.autoBtc?' (auto-converted to BTC)':''}`;
-  state.orders.unshift({ id: orderId, items: { ...state.cart }, total, shipFee: fee, method: method||'', ts: Date.now(), shipping: isShip ? { ...ship } : null });
-  submitOrderToCloud({ id: orderId, ts: Date.now(), status: 'new', total, shipFee: fee, payMethod: method||'', delivery: ship.method, customer: { name: ship.name||'', phone: ship.phone||'' }, address: isShip ? { addr: ship.addr, city: ship.city, state: ship.state, zip: ship.zip } : null, items: Object.keys(state.cart).map(id => ({ name: pInfo(id).name, qty: state.cart[id], price: catalogEntry(id) ? catalogEntry(id).price : 0 })) });
-  if (navigator.share) { navigator.share({ title: 'Peptide order ' + orderId, text: summary }).catch(() => {}); }
-  const url = paymentUrl(method, total, orderId);
-  if (url) {
-    setTimeout(() => { window.open(url, '_blank'); }, navigator.share ? 700 : 0);
-    showToast('Order placed! Complete payment in ' + mLabel + ' 💸', 'success');
-  } else if (method === 'zelle' && state.store.zelle) {
-    try { navigator.clipboard && navigator.clipboard.writeText(state.store.zelle); } catch(e) {}
-    showToast('Zelle: send $' + total.toFixed(2) + ' to ' + state.store.zelle + ' (copied)', 'success');
-  } else {
-    showToast('Order recorded — details shared', 'info');
-  }
-  state.cart = {};
-  saveState(); renderShop(); updateMoreBadges();
-}
-
-// ================================================================
-// STORE OWNER PANEL (PIN-gated)
-// ================================================================
-let ownerUnlocked = false;
-let ownerSearch = '';
-
-function renderOwner() {
-  const body = document.getElementById('owner-body');
-  if (!state.store.ownerPin) {
-    body.innerHTML = `<div class="card">
-      <div class="card-title">Set an owner PIN</div>
-      <p style="font-size:13px;color:var(--text-dim);line-height:1.5;margin-bottom:14px">Protect your prices &amp; payout settings. You'll enter this PIN to manage your store.</p>
-      <input type="password" inputmode="numeric" class="form-input" id="owner-newpin" placeholder="Choose a 4+ digit PIN" style="margin-bottom:10px">
-      <button class="btn btn-primary btn-full" onclick="setOwnerPin()">Create PIN &amp; open store</button>
-    </div>`;
-    return;
-  }
-  if (!ownerUnlocked) {
-    body.innerHTML = `<div class="card">
-      <div class="card-title">Enter owner PIN</div>
-      <input type="password" inputmode="numeric" class="form-input" id="owner-pin" placeholder="PIN" style="margin-bottom:10px">
-      <button class="btn btn-primary btn-full" onclick="unlockOwner()">Unlock</button>
-    </div>`;
-    return;
-  }
-  body.innerHTML = `
-    <div class="card">
-      <div class="card-title">Payout</div>
-      <div class="form-group"><label class="form-label">Cash App $Cashtag</label><input type="text" class="form-input" id="own-cashtag" value="${state.store.cashtag||''}" placeholder="$YourTag" oninput="saveOwnerMeta()"></div>
-      <div class="form-group"><label class="form-label">Venmo username</label><input type="text" class="form-input" id="own-venmo" value="${state.store.venmo||''}" placeholder="@username" oninput="saveOwnerMeta()"></div>
-      <div class="form-group"><label class="form-label">PayPal.Me username</label><input type="text" class="form-input" id="own-paypal" value="${state.store.paypal||''}" placeholder="username (paypal.me/…)" oninput="saveOwnerMeta()"></div>
-      <div class="form-group"><label class="form-label">Zelle email or phone</label><input type="text" class="form-input" id="own-zelle" value="${state.store.zelle||''}" placeholder="email@x.com or 555-555-5555" oninput="saveOwnerMeta()"></div>
-      <div class="form-group"><label class="form-label">Card / Apple Pay link (Square or Stripe)</label><input type="text" class="form-input" id="own-applepay" value="${state.store.applePayUrl||''}" placeholder="https://square.link/… or buy.stripe.com/…" oninput="saveOwnerMeta()"></div>
-      <div class="form-group"><label class="form-label">USPS shipping fee ($)</label><input type="number" step="any" class="form-input" id="own-shipfee" value="${state.store.shipFee!=null?state.store.shipFee:30}" oninput="saveOwnerMeta()"></div>
-      <div class="toggle-row"><div><div style="font-size:14px;font-weight:600">Auto-convert to Bitcoin</div><div style="font-size:12px;color:var(--text-dim)">Show buyers payments convert to BTC</div></div>
-        <label class="toggle"><input type="checkbox" id="own-btc" ${state.store.autoBtc?'checked':''} onchange="saveOwnerMeta()"><span class="toggle-slider"></span></label></div>
-      <div class="form-hint" style="margin-top:8px">⚡ Turn on auto-buy in <strong>Cash App → Bitcoin → Auto-Invest</strong>. This app routes payments to your $Cashtag; Cash App performs the BTC conversion.</div>
-    </div>
-    <div class="card">
-      <div class="card-title">Inventory &amp; pricing</div>
-      <div class="search-box" style="margin-bottom:12px"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg><input type="text" placeholder="Search peptides to stock…" id="own-search" value="${ownerSearch}" oninput="ownerSearchInput(this.value)"></div>
-      <div id="owner-catalog"></div>
-    </div>
-    <div class="card">
-      <div class="card-title">Add item manually</div>
-      <div class="form-group" style="margin-bottom:10px"><label class="form-label">Peptide name</label><input id="man-name" class="form-input" placeholder="e.g. MOT-c"></div>
-      <div style="display:grid;grid-template-columns:1fr 1fr 1fr;gap:8px">
-        <div><div style="font-size:10px;color:var(--text-muted);margin-bottom:3px">VIAL SIZE</div><input id="man-size" class="form-input" style="padding:10px" placeholder="40mg"></div>
-        <div><div style="font-size:10px;color:var(--text-muted);margin-bottom:3px">PRICE $</div><input id="man-price" type="number" step="any" class="form-input" style="padding:10px" placeholder="0.00"></div>
-        <div><div style="font-size:10px;color:var(--text-muted);margin-bottom:3px">STOCK</div><input id="man-stock" type="number" step="1" class="form-input" style="padding:10px" placeholder="0"></div>
-      </div>
-      <button class="btn btn-primary btn-full" onclick="addManualItem()" style="margin-top:12px">Add to store</button>
-      <div class="form-hint" style="margin-top:8px">Use this for sizes or peptides not in your Inventory app yet.</div>
-    </div>
-    <div class="card">
-      <div class="card-title">Publish &amp; data</div>
-      <div style="display:flex;flex-direction:column;gap:10px">
-        <button class="btn btn-outline btn-full" onclick="importInventory()">📥 Import stock from Inventory app</button>
-        <button class="btn btn-outline btn-full" onclick="exportStoreConfig()">📤 Export store-config.json (for buyers)</button>
-        <button class="btn btn-ghost btn-full" onclick="ownerLock()">🔒 Lock store</button>
-      </div>
-      <div class="form-hint" style="margin-top:10px">Upload <strong>store-config.json</strong> next to your app so every buyer sees live prices &amp; stock.</div>
-    </div>
-    ${state.orders.length?`<div class="card"><div class="card-title">Recent orders (this device)</div>${state.orders.slice(0,8).map(o=>`<div style="padding:9px 0;border-bottom:1px solid var(--border);font-size:13px"><div style="display:flex;justify-content:space-between"><span>${o.id}</span><span style="font-weight:700">$${o.total.toFixed(2)}</span></div>${o.shipping?`<div style="font-size:11px;color:var(--text-dim);margin-top:3px">📦 ${o.shipping.name} · ${o.shipping.addr}, ${o.shipping.city} ${o.shipping.state||''} ${o.shipping.zip}${o.shipping.phone?' · '+o.shipping.phone:''}</div>`:'<div style="font-size:11px;color:var(--text-muted);margin-top:3px">🏠 Local pickup</div>'}</div>`).join('')}</div>`:''}
-  `;
-  renderOwnerCatalog();
-}
-
-function renderOwnerCatalog() {
-  const wrap = document.getElementById('owner-catalog'); if (!wrap) return;
-  const q = ownerSearch.toLowerCase();
-  const custom = Object.keys(state.store.catalog);
-  let ids;
-  if (q) {
-    const dbMatch = PEPTIDE_DB.filter(pd => pd.name.toLowerCase().includes(q)).map(pd => pd.id);
-    const cusMatch = custom.filter(id => pInfo(id).name.toLowerCase().includes(q));
-    ids = Array.from(new Set([...cusMatch, ...dbMatch])).slice(0, 16);
-  } else {
-    const dbHead = PEPTIDE_DB.map(pd => pd.id).slice(0, 8);
-    ids = Array.from(new Set([...custom, ...dbHead]));
-  }
-  wrap.innerHTML = ids.map(id => {
-    const inf = pInfo(id);
-    const c = state.store.catalog[id] || { price: 0, stock: 0, forSale: false };
-    const tag = id.startsWith('inv:') ? '<span style="font-size:10px;color:var(--secondary);font-weight:600"> · inventory</span>' : '';
-    return `<div style="padding:10px 0;border-bottom:1px solid var(--border)">
-      <div style="display:flex;align-items:center;justify-content:space-between">
-        <div style="font-size:14px;font-weight:600">${inf.name}${tag}</div>
-        <label class="toggle" style="transform:scale(0.85)"><input type="checkbox" ${c.forSale?'checked':''} onchange="ownerToggle('${id}',this.checked)"><span class="toggle-slider"></span></label>
-      </div>
-      <div style="display:${c.forSale?'flex':'none'};gap:8px;margin-top:8px">
-        <div style="flex:1"><div style="font-size:10px;color:var(--text-muted);margin-bottom:3px">PRICE $</div><input type="number" class="form-input" style="padding:8px 10px" value="${c.price||''}" step="any" placeholder="0.00" oninput="ownerField('${id}','price',this.value)"></div>
-        <div style="flex:1"><div style="font-size:10px;color:var(--text-muted);margin-bottom:3px">IN STOCK</div><input type="number" class="form-input" style="padding:8px 10px" value="${c.stock!=null?c.stock:''}" step="1" placeholder="0" oninput="ownerField('${id}','stock',this.value)"></div>
-      </div>
-    </div>`;
-  }).join('');
-}
-
-function ownerSearchInput(v) { ownerSearch = v; renderOwnerCatalog(); }
-function ownerToggle(id, on) {
-  if (!state.store.catalog[id]) state.store.catalog[id] = { price: 0, stock: 0, forSale: false };
-  state.store.catalog[id].forSale = on;
-  saveState(); updateMoreBadges(); renderOwnerCatalog();
-}
-function ownerField(id, field, val) {
-  if (!state.store.catalog[id]) state.store.catalog[id] = { price: 0, stock: 0, forSale: true };
-  state.store.catalog[id][field] = field === 'stock' ? (parseInt(val) || 0) : (parseFloat(val) || 0);
-  saveState();
-}
-function addManualItem() {
-  const norm = s => String(s || '').toLowerCase().replace(/[^a-z0-9]/g, '');
-  const name = (document.getElementById('man-name').value || '').trim();
-  if (!name) { showToast('Enter a peptide name', 'warning'); return; }
-  const size = (document.getElementById('man-size').value || '').trim();
-  const price = parseFloat(document.getElementById('man-price').value) || 0;
-  const stock = parseInt(document.getElementById('man-stock').value) || 0;
-  const matchedId = matchPeptideId(name);
-  const baseId = matchedId || ('inv:' + norm(name));
-  const variant = size ? norm(size) : ('m' + Date.now().toString().slice(-4));
-  const id = baseId + '@' + variant;
-  const baseName = matchedId && getPeptideData(baseId) ? getPeptideData(baseId).name : name;
-  state.store.catalog[id] = { price, stock, forSale: true, name: baseName + (size ? ' ' + size : ''), size, baseId, manual: true };
-  saveState(); updateMoreBadges(); renderOwner();
-  showToast(baseName + (size ? ' ' + size : '') + ' added to store', 'success');
-}
-function saveOwnerMeta() {
-  const gv = id => { const e = document.getElementById(id); return e ? e.value.trim() : undefined; };
-  state.store.cashtag = document.getElementById('own-cashtag').value.trim();
-  if (gv('own-venmo') !== undefined) state.store.venmo = gv('own-venmo');
-  if (gv('own-paypal') !== undefined) state.store.paypal = gv('own-paypal');
-  if (gv('own-zelle') !== undefined) state.store.zelle = gv('own-zelle');
-  if (gv('own-applepay') !== undefined) state.store.applePayUrl = gv('own-applepay');
-  state.store.autoBtc = document.getElementById('own-btc').checked;
-  const sf = document.getElementById('own-shipfee'); if (sf) state.store.shipFee = parseFloat(sf.value) || 0;
-  saveState();
-}
-function setOwnerPin() {
-  const v = document.getElementById('owner-newpin').value.trim();
-  if (v.length < 4) { showToast('Use at least 4 digits', 'warning'); return; }
-  state.store.ownerPin = v; ownerUnlocked = true; saveState(); renderOwner();
-  showToast('Owner store unlocked', 'success');
-}
-function unlockOwner() {
-  const v = document.getElementById('owner-pin').value.trim();
-  if (v === state.store.ownerPin) { ownerUnlocked = true; renderOwner(); } else showToast('Wrong PIN', 'danger');
-}
-function ownerLock() { ownerUnlocked = false; renderOwner(); }
-
-function exportStoreConfig() {
-  const cfg = { cashtag: state.store.cashtag, venmo: state.store.venmo, paypal: state.store.paypal, zelle: state.store.zelle, applePayUrl: state.store.applePayUrl, autoBtc: state.store.autoBtc, note: state.store.note, shipFee: state.store.shipFee, catalog: state.store.catalog };
-  const blob = new Blob([JSON.stringify(cfg, null, 2)], { type: 'application/json' });
-  const url = URL.createObjectURL(blob); const a = document.createElement('a');
-  a.href = url; a.download = 'store-config.json'; a.click(); URL.revokeObjectURL(url);
-  showToast('Exported — upload next to your app', 'success');
-}
-
-// Pull live stock from the separate Peptide Inventory app.
-// It syncs to a shared jsonbin.io bin (cross-device) and mirrors to localStorage 'peptide_v4'.
-async function importInventory() {
-  const SK = 'peptide_v4';
-  const JBIN_BASE = 'https://api.jsonbin.io/v3/b';
-  const JBIN_BIN = '6a03d785c0954111d815cc1f';
-  const JBIN_KEY = '$2a$10$m4RQwci2m44C0SJdDRwZWObmVU2/VGClTuGt8lHofY.2T/q8SwBlq';
-  showToast('Syncing inventory…', 'info');
-  let inv = null, source = '';
-  // 1) shared cloud bin — live, works across devices
-  try {
-    const res = await fetch(JBIN_BASE + '/' + JBIN_BIN + '/latest', { headers: { 'X-Master-Key': JBIN_KEY } });
-    if (res.ok) { const j = await res.json(); const rec = j.record || j; if (rec && Array.isArray(rec.P)) { inv = rec.P; source = 'cloud'; } }
-  } catch(e) {}
-  // 2) fallback: this device's local inventory data
-  if (!inv) {
-    try { const raw = localStorage.getItem(SK); if (raw) { const j = JSON.parse(raw); if (j && Array.isArray(j.P)) { inv = j.P; source = 'this device'; } } } catch(e) {}
-  }
-  if (!inv || inv.length === 0) { showToast('No inventory found. Open your Inventory app once to sync the cloud.', 'warning'); return; }
-  const norm = s => String(s || '').toLowerCase().replace(/[^a-z0-9]/g, '');
-  let matched = 0;
-  const baseCount = {};
-  inv.forEach(item => { const m = matchPeptideId(item.name) || ('inv:' + norm(item.name)); baseCount[m] = (baseCount[m] || 0) + 1; });
-  // Remove any legacy "collapsed" entries (bare baseId keys from older imports) so duplicates re-split cleanly.
-  Object.keys(baseCount).forEach(b => { if (state.store.catalog[b]) delete state.store.catalog[b]; });
-  inv.forEach(item => {
-    const matchedId = matchPeptideId(item.name);
-    const isCustom = !matchedId;
-    const baseId = matchedId || ('inv:' + norm(item.name));
-    // Distinct product per inventory row: differentiate by size, else concentration, else a stable id suffix —
-    // so two same-named rows (e.g. two Reta sizes) never collapse into one store item.
-    const variant = item.size ? norm(item.size) : (item.conc ? norm(item.conc) : ('x' + String(item.id || matched).slice(-4)));
-    const id = baseId + '@' + variant;
-    const baseName = isCustom ? item.name : (getPeptideData(baseId) ? getPeptideData(baseId).name : item.name);
-    // Only add a label suffix when it helps: always show a real vial size; otherwise show concentration
-    // only when more than one row shares this peptide (keeps single items clean).
-    let suffix = '';
-    if (item.size) suffix = ' ' + item.size;
-    else if (baseCount[baseId] > 1 && item.conc) suffix = ' · ' + item.conc;
-    if (!state.store.catalog[id]) state.store.catalog[id] = { price: 0, stock: 0, forSale: true };
-    state.store.catalog[id].stock = (item.qty != null ? Math.round(item.qty) : state.store.catalog[id].stock);
-    state.store.catalog[id].name = baseName + suffix;
-    state.store.catalog[id].size = item.size || '';
-    state.store.catalog[id].baseId = baseId;
-    state.store.catalog[id].invId = item.id || '';
-    matched++;
-  });
-  saveState(); updateMoreBadges(); renderOwner();
-  showToast(matched ? `Synced ${matched} item${matched===1?'':'s'} from ${source} · set prices below` : 'Inventory loaded, but no names matched the library', matched ? 'success' : 'warning');
-}
 
 function updateMoreBadges() {
   const sb = document.getElementById('supply-badge');
   if (sb) { const n = lowSupplyCount(); if (n > 0) { sb.textContent = n; sb.style.display = 'flex'; } else sb.style.display = 'none'; }
-  const cb = document.getElementById('cart-badge');
-  if (cb) { const n = cartCount(); if (n > 0) { cb.textContent = n; cb.style.display = 'flex'; } else cb.style.display = 'none'; }
+  const ib = document.getElementById('inv-badge');
+  if (ib) { const n = (state.invQueue || []).length; if (n > 0) { ib.textContent = n; ib.style.display = 'flex'; } else ib.style.display = 'none'; }
 }
 
 // ================================================================
