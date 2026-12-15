@@ -1,6 +1,6 @@
 {
   "version": "1.1",
-  "source": "peptidedosages.com (verified 2026-12-15: 6 identical pulls + syringe-unit cross-check; Retatrutide left as-is)",
+  "source": "peptidedosages.com (verified 2026-12-15: 6 identical pulls + syringe-unit cross-check; 47 complex charts encoded by hand; Retatrutide left as-is)",
   "lastUpdated": "2026-12-15",
   "disclaimer": "For educational and research purposes only. Not medical advice. Consult a qualified healthcare professional before starting any protocol.",
   "categories": [
@@ -1005,10 +1005,10 @@
       ],
       "dosing": {
         "unit": "mg",
-        "minDose": 5,
-        "maxDose": 10,
-        "typicalDose": 10,
-        "startDose": 5,
+        "minDose": 5.0,
+        "maxDose": 5.0,
+        "typicalDose": 5.0,
+        "startDose": 5.0,
         "daysPerWeek": 7,
         "injectionTimingOptions": [
           "Evening (before bed)",
@@ -1016,7 +1016,7 @@
         ],
         "defaultTiming": "Evening (before bed)",
         "cycleWeeks": {
-          "min": 2,
+          "min": 3,
           "max": 3,
           "typical": 3
         },
@@ -1027,12 +1027,25 @@
         },
         "route": "Subcutaneous",
         "notes": "Long break periods between cycles (6-12 months). Annual or biannual protocol is common.",
-        "siteReview": "week label: Days 1–20 (Cycle On); week label: Weeks 4–26 (Cycle Off)"
+        "titration": [
+          {
+            "weeks": "1-20 days",
+            "dose": 5.0,
+            "units": 100
+          }
+        ],
+        "siteVerified": "2026-12-15",
+        "siteManual": true,
+        "siteNote": "20 days on, then 4-6 months off.",
+        "courseDays": 20,
+        "vialAmount": 10.0,
+        "vialLabel": "10 mg"
       },
       "reconstitution": {
-        "bacWaterML": 2.0,
+        "bacWaterML": 2,
         "concentrationMgPerML": 5.0,
-        "shelfLifeDays": 30
+        "shelfLifeDays": 30,
+        "unitsPer10mcg": "1 unit on U-100 syringe = 50.0 mcg"
       },
       "storage": {
         "lyophilized": "Refrigerate 2-8°C or freeze -20°C",
@@ -1544,7 +1557,7 @@
       "dosing": {
         "unit": "mg",
         "minDose": 0.25,
-        "maxDose": 1,
+        "maxDose": 1.0,
         "typicalDose": 0.5,
         "startDose": 0.25,
         "daysPerWeek": 7,
@@ -1565,12 +1578,45 @@
         },
         "route": "Subcutaneous",
         "notes": "Start very low to assess nausea. Use sunscreen still required. Monitor moles.",
-        "siteReview": "week label: Maintenance (after Week 8)"
+        "titration": [
+          {
+            "weeks": "1",
+            "dose": 0.25,
+            "units": 7.5
+          },
+          {
+            "weeks": "2",
+            "dose": 0.5,
+            "units": 15
+          },
+          {
+            "weeks": "3",
+            "dose": 0.75,
+            "units": 22.5
+          },
+          {
+            "weeks": "4-8",
+            "dose": 1.0,
+            "units": 30
+          },
+          {
+            "weeks": "9+",
+            "dose": 0.5,
+            "units": 15,
+            "note": "Maintenance"
+          }
+        ],
+        "siteVerified": "2026-12-15",
+        "siteManual": true,
+        "siteNote": "Site maintenance after week 8: 500-1,000 mcg 1-2 times per week (set your injection days to 1-2).",
+        "vialAmount": 10.0,
+        "vialLabel": "10 mg"
       },
       "reconstitution": {
-        "bacWaterML": 2.0,
-        "concentrationMgPerML": 5.0,
-        "shelfLifeDays": 28
+        "bacWaterML": 3,
+        "concentrationMgPerML": 3.33333,
+        "shelfLifeDays": 28,
+        "unitsPer10mcg": "1 unit on U-100 syringe = 33.3333 mcg"
       },
       "storage": {
         "lyophilized": "Freeze at -20°C",
@@ -1764,28 +1810,40 @@
       ],
       "dosing": {
         "unit": "mcg",
-        "minDose": 250,
-        "maxDose": 3000,
-        "typicalDose": 500,
-        "startDose": 250,
+        "minDose": 300.0,
+        "maxDose": 300.0,
+        "typicalDose": 300.0,
+        "startDose": 300.0,
         "daysPerWeek": 7,
         "injectionTimingOptions": [
           "Morning",
-          "As needed"
+          "Afternoon",
+          "Evening"
         ],
         "defaultTiming": "Morning",
         "cycleWeeks": {
           "min": 2,
           "max": 4,
-          "typical": 4
+          "typical": 2
         },
         "breakWeeks": {
           "min": 2,
           "max": 4,
           "typical": 2
         },
-        "route": "Subcutaneous or intranasal",
-        "siteReview": "units column unclear: Period | Amount | Spray Volume | Frequency; extra columns: Period | Amount | Spray Volume | Frequency"
+        "route": "Nasal",
+        "titration": [
+          {
+            "weeks": "1-14 days",
+            "dose": 300.0,
+            "spray": "2 sprays (0.20 mL)"
+          }
+        ],
+        "siteVerified": "2026-12-15",
+        "siteManual": true,
+        "siteNote": "Nasal spray, 3 times daily. Site mix: 5 mg made up to 3.33 mL total = 1.5 mg/mL, 0.10 mL per spray.",
+        "courseDays": 14,
+        "timesPerDay": 3
       },
       "reconstitution": {
         "bacWaterML": 2.0,
@@ -1823,28 +1881,40 @@
       ],
       "dosing": {
         "unit": "mcg",
-        "minDose": 300,
-        "maxDose": 2500,
-        "typicalDose": 600,
-        "startDose": 300,
+        "minDose": 200.0,
+        "maxDose": 200.0,
+        "typicalDose": 200.0,
+        "startDose": 200.0,
         "daysPerWeek": 7,
         "injectionTimingOptions": [
           "Morning",
-          "Before cognitive tasks"
+          "Afternoon",
+          "Evening"
         ],
         "defaultTiming": "Morning",
         "cycleWeeks": {
-          "min": 2,
+          "min": 1,
           "max": 8,
-          "typical": 4
+          "typical": 1
         },
         "breakWeeks": {
           "min": 2,
           "max": 4,
           "typical": 2
         },
-        "route": "Subcutaneous or intranasal",
-        "siteReview": "units column unclear: Period | Amount | Spray Volume | Frequency; extra columns: Period | Amount | Spray Volume | Frequency"
+        "route": "Nasal",
+        "titration": [
+          {
+            "weeks": "1-5 days",
+            "dose": 200.0,
+            "spray": "2 sprays (0.20 mL)"
+          }
+        ],
+        "siteVerified": "2026-12-15",
+        "siteManual": true,
+        "siteNote": "Nasal spray, 2-3 times in the first half of the day, 200-300 mcg each. Site mix: 5 mg made up to 5 mL = 1 mg/mL, 0.10 mL per spray.",
+        "courseDays": 5,
+        "timesPerDay": 2
       },
       "reconstitution": {
         "bacWaterML": 2.0,
@@ -1972,10 +2042,10 @@
       ],
       "dosing": {
         "unit": "mg",
-        "minDose": 50,
-        "maxDose": 100,
-        "typicalDose": 100,
-        "startDose": 50,
+        "minDose": 50.0,
+        "maxDose": 100.0,
+        "typicalDose": 100.0,
+        "startDose": 50.0,
         "daysPerWeek": 7,
         "injectionTimingOptions": [
           "Any consistent time"
@@ -1996,26 +2066,31 @@
         "titration": [
           {
             "weeks": "1",
-            "dose": 50,
-            "note": ""
+            "dose": 50.0,
+            "units": 30
           },
           {
             "weeks": "2",
-            "dose": 75,
-            "note": ""
+            "dose": 75.0,
+            "units": 45
           },
           {
-            "weeks": "3-16",
-            "dose": 100,
-            "note": ""
+            "weeks": "3+",
+            "dose": 100.0,
+            "units": 60
           }
         ],
-        "siteReview": "Chart format needs a manual check"
+        "siteVerified": "2026-12-15",
+        "siteManual": true,
+        "siteNote": "Weeks 3-16: 100 mg daily.",
+        "vialAmount": 500.0,
+        "vialLabel": "500 mg"
       },
       "reconstitution": {
-        "bacWaterML": 3.0,
-        "concentrationMgPerML": 166.67,
-        "shelfLifeDays": 14
+        "bacWaterML": 3,
+        "concentrationMgPerML": 166.667,
+        "shelfLifeDays": 14,
+        "unitsPer10mcg": "1 unit on U-100 syringe = 1666.67 mcg"
       },
       "storage": {
         "lyophilized": "Refrigerate 2-8°C, protect from light",
@@ -2049,11 +2124,11 @@
       ],
       "dosing": {
         "unit": "mg",
-        "minDose": 5,
-        "maxDose": 10,
-        "typicalDose": 10,
-        "startDose": 5,
-        "daysPerWeek": 3,
+        "minDose": 0.5,
+        "maxDose": 2.0,
+        "typicalDose": 2.0,
+        "startDose": 0.5,
+        "daysPerWeek": 7,
         "injectionTimingOptions": [
           "Morning",
           "Before exercise"
@@ -2070,12 +2145,41 @@
           "typical": 4
         },
         "route": "Subcutaneous",
-        "siteReview": "Chart format needs a manual check"
+        "titration": [
+          {
+            "weeks": "1-2",
+            "dose": 0.5,
+            "units": 30
+          },
+          {
+            "weeks": "3-4",
+            "dose": 1.0,
+            "units": 60
+          },
+          {
+            "weeks": "5-6",
+            "dose": 1.5,
+            "units": 90
+          },
+          {
+            "weeks": "7-8",
+            "dose": 2.0,
+            "units": 120,
+            "note": "two 60-unit injections",
+            "split": 2
+          }
+        ],
+        "siteVerified": "2026-12-15",
+        "siteManual": true,
+        "siteNote": "Site chart uses once daily; the page says protocols vary (daily or 1-3 times per week).",
+        "vialAmount": 5.0,
+        "vialLabel": "5 mg"
       },
       "reconstitution": {
-        "bacWaterML": 2.0,
-        "concentrationMgPerML": 5.0,
-        "shelfLifeDays": 28
+        "bacWaterML": 3,
+        "concentrationMgPerML": 1.66667,
+        "shelfLifeDays": 28,
+        "unitsPer10mcg": "1 unit on U-100 syringe = 16.6667 mcg"
       },
       "storage": {
         "lyophilized": "Freeze at -20°C",
@@ -2262,17 +2366,18 @@
         "Endurance"
       ],
       "dosing": {
-        "unit": "mg",
-        "minDose": 1,
-        "maxDose": 10,
-        "typicalDose": 5,
-        "startDose": 1,
-        "daysPerWeek": 5,
+        "unit": "mcg",
+        "minDose": 625.0,
+        "maxDose": 1250.0,
+        "typicalDose": 1250.0,
+        "startDose": 625.0,
+        "daysPerWeek": 7,
         "injectionTimingOptions": [
           "Morning",
-          "Pre-workout"
+          "Afternoon",
+          "Evening"
         ],
-        "defaultTiming": "Pre-workout",
+        "defaultTiming": "Morning",
         "cycleWeeks": {
           "min": 4,
           "max": 8,
@@ -2284,12 +2389,30 @@
           "typical": 4
         },
         "route": "Subcutaneous",
-        "siteReview": "extra columns: Phase | Daily Dose (mcg) | Per-Injection Dose (mcg) | Units per Injection (mL)"
+        "titration": [
+          {
+            "weeks": "1-2",
+            "dose": 625.0,
+            "units": 37.5
+          },
+          {
+            "weeks": "3-8",
+            "dose": 1250.0,
+            "units": 75
+          }
+        ],
+        "siteVerified": "2026-12-15",
+        "siteManual": true,
+        "siteNote": "Dose is per injection, twice daily (1,250 then 2,500 mcg per day). Site warns these numbers come from mouse studies (intraperitoneal).",
+        "timesPerDay": 2,
+        "vialAmount": 5000.0,
+        "vialLabel": "5 mg"
       },
       "reconstitution": {
-        "bacWaterML": 2.5,
-        "concentrationMgPerML": 2.0,
-        "shelfLifeDays": 28
+        "bacWaterML": 3,
+        "concentrationMgPerML": 1.66667,
+        "shelfLifeDays": 28,
+        "unitsPer10mcg": "1 unit on U-100 syringe = 16.6667 mcg"
       },
       "storage": {
         "lyophilized": "Freeze at -20°C",
@@ -2320,11 +2443,11 @@
       ],
       "dosing": {
         "unit": "mcg",
-        "minDose": 100,
-        "maxDose": 500,
-        "typicalDose": 250,
-        "startDose": 100,
-        "daysPerWeek": 2,
+        "minDose": 50.0,
+        "maxDose": 100.0,
+        "typicalDose": 100.0,
+        "startDose": 50.0,
+        "daysPerWeek": 3,
         "injectionTimingOptions": [
           "Twice weekly",
           "3x weekly"
@@ -2341,12 +2464,37 @@
           "typical": 0
         },
         "route": "Subcutaneous",
-        "siteReview": "frequency unclear: Route: Subcutaneous injection. Frequency: 2–3 times per week on non‑consecutive days (e.g., Mon/Wed/Fri or Tue/Thu/Sat). / Route: Subcutaneous injecti"
+        "titration": [
+          {
+            "weeks": "1-2",
+            "dose": 50.0,
+            "units": 5,
+            "note": "Initiation"
+          },
+          {
+            "weeks": "3-4",
+            "dose": 100.0,
+            "units": 10,
+            "note": "Titration"
+          },
+          {
+            "weeks": "5-8",
+            "dose": 100.0,
+            "units": 10,
+            "note": "Maintenance: site 100-150 mcg"
+          }
+        ],
+        "siteVerified": "2026-12-15",
+        "siteManual": true,
+        "siteNote": "Site: 2-3 times per week on non-consecutive days (e.g. Mon/Wed/Fri).",
+        "vialAmount": 2000.0,
+        "vialLabel": "2 mg"
       },
       "reconstitution": {
-        "bacWaterML": 2.0,
+        "bacWaterML": 2,
         "concentrationMgPerML": 1.0,
-        "shelfLifeDays": 28
+        "shelfLifeDays": 28,
+        "unitsPer10mcg": "1 unit on U-100 syringe = 10.0 mcg"
       },
       "storage": {
         "lyophilized": "Freeze at -20°C",
@@ -2449,11 +2597,11 @@
         "Anti-aging"
       ],
       "dosing": {
-        "unit": "IU",
-        "minDose": 1,
-        "maxDose": 4,
-        "typicalDose": 2,
-        "startDose": 1,
+        "unit": "mcg",
+        "minDose": 200.0,
+        "maxDose": 1300.0,
+        "typicalDose": 900.0,
+        "startDose": 200.0,
         "daysPerWeek": 7,
         "injectionTimingOptions": [
           "Morning fasted",
@@ -2472,14 +2620,84 @@
         },
         "route": "Subcutaneous",
         "notes": "Inject morning for fat loss benefits. Evening for GH pulse synergy. Avoid eating 1hr before/after.",
-        "siteReview": "unit mcg vs app IU; unit mcg vs app IU"
+        "titration": [
+          {
+            "weeks": "1",
+            "dose": 200.0,
+            "units": 18
+          },
+          {
+            "weeks": "2",
+            "dose": 300.0,
+            "units": 27
+          },
+          {
+            "weeks": "3",
+            "dose": 400.0,
+            "units": 36
+          },
+          {
+            "weeks": "4",
+            "dose": 500.0,
+            "units": 45
+          },
+          {
+            "weeks": "5",
+            "dose": 600.0,
+            "units": 54
+          },
+          {
+            "weeks": "6",
+            "dose": 700.0,
+            "units": 63
+          },
+          {
+            "weeks": "7",
+            "dose": 800.0,
+            "units": 72
+          },
+          {
+            "weeks": "8",
+            "dose": 900.0,
+            "units": 81
+          },
+          {
+            "weeks": "9",
+            "dose": 1000.0,
+            "units": 90,
+            "note": "Optional"
+          },
+          {
+            "weeks": "10",
+            "dose": 1100.0,
+            "units": 99,
+            "note": "Optional"
+          },
+          {
+            "weeks": "11",
+            "dose": 1200.0,
+            "units": 108,
+            "note": "Optional"
+          },
+          {
+            "weeks": "12",
+            "dose": 1300.0,
+            "units": 117,
+            "note": "Optional"
+          }
+        ],
+        "siteVerified": "2026-12-15",
+        "siteManual": true,
+        "siteNote": "10 IU vial = 3.33 mg. Weeks 9-12 are the site's advanced extension.",
+        "vialAmount": 3333.33,
+        "vialLabel": "10 IU (3.33 mg)"
       },
       "reconstitution": {
-        "bacWaterML": 1.0,
-        "concentrationIUPerML": 10,
+        "bacWaterML": 3,
         "shelfLifeDays": 21,
         "notes": "Extremely gentle reconstitution - inject BAC water down vial wall slowly",
-        "concentrationMgPerML": 10.0
+        "concentrationMgPerML": 1.11111,
+        "unitsPer10mcg": "1 unit on U-100 syringe = 11.1111 mcg"
       },
       "storage": {
         "lyophilized": "Freeze at -20°C",
@@ -2773,10 +2991,10 @@
       ],
       "dosing": {
         "unit": "mg",
-        "minDose": 50,
-        "maxDose": 200,
-        "typicalDose": 100,
-        "startDose": 50,
+        "minDose": 2.5,
+        "maxDose": 5.0,
+        "typicalDose": 5.0,
+        "startDose": 2.5,
         "daysPerWeek": 7,
         "injectionTimingOptions": [
           "Morning",
@@ -2794,12 +3012,31 @@
           "typical": 4
         },
         "route": "Subcutaneous",
-        "siteReview": "week label: Alternative BID"
+        "titration": [
+          {
+            "weeks": "1-2 days",
+            "dose": 2.5,
+            "units": 50,
+            "note": "Tolerance"
+          },
+          {
+            "weeks": "3+ days",
+            "dose": 5.0,
+            "units": 100,
+            "note": "Standard"
+          }
+        ],
+        "siteVerified": "2026-12-15",
+        "siteManual": true,
+        "siteNote": "Site alternative: 2.5 mg twice daily (50 units each).",
+        "vialAmount": 10.0,
+        "vialLabel": "10 mg"
       },
       "reconstitution": {
-        "bacWaterML": 2.0,
+        "bacWaterML": 2,
         "concentrationMgPerML": 5.0,
-        "shelfLifeDays": 28
+        "shelfLifeDays": 28,
+        "unitsPer10mcg": "1 unit on U-100 syringe = 50.0 mcg"
       },
       "storage": {
         "lyophilized": "Freeze at -20°C",
@@ -2934,7 +3171,7 @@
           "typical": 4
         },
         "route": "Topical or subcutaneous",
-        "siteReview": "no main dosing table"
+        "siteReview": "Topical cream ingredient, not an injection. Nothing to schedule."
       },
       "reconstitution": {
         "bacWaterML": 2.0,
@@ -2969,10 +3206,10 @@
       ],
       "dosing": {
         "unit": "mg",
-        "minDose": 0.16,
+        "minDose": 0.6,
         "maxDose": 4.5,
-        "typicalDose": 2.4,
-        "startDose": 0.16,
+        "typicalDose": 4.5,
+        "startDose": 0.6,
         "daysPerWeek": 1,
         "injectionTimingOptions": [
           "Once weekly"
@@ -2989,12 +3226,39 @@
           "typical": 0
         },
         "route": "Subcutaneous",
-        "siteReview": "extra columns: Week/Phase | Peptide Amount | U-100 Units | Volume | Frequency; dose column unclear: Peptide Amount"
+        "titration": [
+          {
+            "weeks": "1-2",
+            "dose": 0.6,
+            "units": 12
+          },
+          {
+            "weeks": "3-4",
+            "dose": 1.2,
+            "units": 24
+          },
+          {
+            "weeks": "5-6",
+            "dose": 2.4,
+            "units": 48
+          },
+          {
+            "weeks": "7+",
+            "dose": 4.5,
+            "units": 90
+          }
+        ],
+        "siteVerified": "2026-12-15",
+        "siteManual": true,
+        "siteNote": "Once weekly.",
+        "vialAmount": 5.0,
+        "vialLabel": "5 mg"
       },
       "reconstitution": {
-        "bacWaterML": 2.0,
+        "bacWaterML": 1,
         "concentrationMgPerML": 5.0,
-        "shelfLifeDays": 28
+        "shelfLifeDays": 28,
+        "unitsPer10mcg": "1 unit on U-100 syringe = 50.0 mcg"
       },
       "storage": {
         "lyophilized": "Refrigerate 2-8°C",
@@ -3027,11 +3291,11 @@
         "PTSD support"
       ],
       "dosing": {
-        "unit": "IU",
-        "minDose": 10,
-        "maxDose": 40,
-        "typicalDose": 24,
-        "startDose": 10,
+        "unit": "mcg",
+        "minDose": 100.0,
+        "maxDose": 500.0,
+        "typicalDose": 500.0,
+        "startDose": 100.0,
         "daysPerWeek": 7,
         "injectionTimingOptions": [
           "Morning",
@@ -3049,14 +3313,44 @@
           "max": 8,
           "typical": 4
         },
-        "route": "Intranasal or subcutaneous",
-        "siteReview": "unit mcg vs app IU; unit mcg vs app IU"
+        "route": "Subcutaneous",
+        "titration": [
+          {
+            "weeks": "1-2",
+            "dose": 100.0,
+            "units": 6
+          },
+          {
+            "weeks": "3-4",
+            "dose": 200.0,
+            "units": 12
+          },
+          {
+            "weeks": "5-6",
+            "dose": 300.0,
+            "units": 18
+          },
+          {
+            "weeks": "7-8",
+            "dose": 400.0,
+            "units": 24
+          },
+          {
+            "weeks": "9-12",
+            "dose": 500.0,
+            "units": 30
+          }
+        ],
+        "siteVerified": "2026-12-15",
+        "siteManual": true,
+        "vialAmount": 5000.0,
+        "vialLabel": "5 mg"
       },
       "reconstitution": {
-        "bacWaterML": 2.0,
-        "concentrationIUPerML": 40,
+        "bacWaterML": 3,
         "shelfLifeDays": 28,
-        "concentrationMgPerML": 2.5
+        "concentrationMgPerML": 1.66667,
+        "unitsPer10mcg": "1 unit on U-100 syringe = 16.6667 mcg"
       },
       "storage": {
         "lyophilized": "Refrigerate 2-8°C",
@@ -3168,10 +3462,10 @@
       ],
       "dosing": {
         "unit": "mcg",
-        "minDose": 100,
-        "maxDose": 200,
-        "typicalDose": 200,
-        "startDose": 100,
+        "minDose": 100.0,
+        "maxDose": 200.0,
+        "typicalDose": 200.0,
+        "startDose": 100.0,
         "daysPerWeek": 7,
         "injectionTimingOptions": [
           "Any consistent time"
@@ -3191,22 +3485,27 @@
         "titration": [
           {
             "weeks": "1-2",
-            "dose": 100,
-            "note": "3 units"
+            "dose": 100.0,
+            "units": 3
           },
           {
             "weeks": "3+",
-            "dose": 200,
-            "note": "6 units"
+            "dose": 200.0,
+            "units": 6
           }
         ],
         "notes": "Daily SubQ. 1 unit = ~33 mcg at 3.33 mg/mL.",
-        "siteReview": "week label: Weeks 3–8 (or 3–12)"
+        "siteVerified": "2026-12-15",
+        "siteManual": true,
+        "siteNote": "Site: 200 mcg for weeks 3-8 (or 3-12).",
+        "vialAmount": 10000.0,
+        "vialLabel": "10 mg"
       },
       "reconstitution": {
-        "bacWaterML": 3.0,
-        "concentrationMgPerML": 3.33,
-        "shelfLifeDays": 28
+        "bacWaterML": 3,
+        "concentrationMgPerML": 3.33333,
+        "shelfLifeDays": 28,
+        "unitsPer10mcg": "1 unit on U-100 syringe = 33.3333 mcg"
       },
       "storage": {
         "lyophilized": "Freeze at -20°C",
@@ -3239,8 +3538,8 @@
       "dosing": {
         "unit": "mg",
         "minDose": 0.6,
-        "maxDose": 4.8,
-        "typicalDose": 2.4,
+        "maxDose": 6.0,
+        "typicalDose": 6.0,
         "startDose": 0.6,
         "daysPerWeek": 1,
         "injectionTimingOptions": [
@@ -3258,12 +3557,54 @@
           "typical": 0
         },
         "route": "Subcutaneous",
-        "siteReview": "extra columns: Week | Weekly Dose (mg) | Weekly Dose (mcg) | Units (mL)"
+        "titration": [
+          {
+            "weeks": "1-2",
+            "dose": 0.6,
+            "units": 12
+          },
+          {
+            "weeks": "3-4",
+            "dose": 1.2,
+            "units": 24
+          },
+          {
+            "weeks": "5-6",
+            "dose": 1.8,
+            "units": 36
+          },
+          {
+            "weeks": "7-8",
+            "dose": 2.4,
+            "units": 48
+          },
+          {
+            "weeks": "9-10",
+            "dose": 3.6,
+            "units": 72
+          },
+          {
+            "weeks": "11-12",
+            "dose": 4.8,
+            "units": 96
+          },
+          {
+            "weeks": "13+",
+            "dose": 6.0,
+            "units": 120
+          }
+        ],
+        "siteVerified": "2026-12-15",
+        "siteManual": true,
+        "siteNote": "Once weekly. Week 13+ is more than one full syringe.",
+        "vialAmount": 10.0,
+        "vialLabel": "10 mg"
       },
       "reconstitution": {
-        "bacWaterML": 2.0,
+        "bacWaterML": 2,
         "concentrationMgPerML": 5.0,
-        "shelfLifeDays": 28
+        "shelfLifeDays": 28,
+        "unitsPer10mcg": "1 unit on U-100 syringe = 50.0 mcg"
       },
       "storage": {
         "lyophilized": "Refrigerate 2-8°C",
@@ -3367,10 +3708,10 @@
       ],
       "dosing": {
         "unit": "mg",
-        "minDose": 50,
-        "maxDose": 200,
-        "typicalDose": 100,
-        "startDose": 50,
+        "minDose": 2.5,
+        "maxDose": 5.0,
+        "typicalDose": 5.0,
+        "startDose": 2.5,
         "daysPerWeek": 7,
         "injectionTimingOptions": [
           "Morning",
@@ -3388,12 +3729,31 @@
           "typical": 4
         },
         "route": "Subcutaneous",
-        "siteReview": "week label: Alternative BID"
+        "titration": [
+          {
+            "weeks": "1-2 days",
+            "dose": 2.5,
+            "units": 20,
+            "note": "Tolerance"
+          },
+          {
+            "weeks": "3+ days",
+            "dose": 5.0,
+            "units": 40,
+            "note": "Standard"
+          }
+        ],
+        "siteVerified": "2026-12-15",
+        "siteManual": true,
+        "siteNote": "Site alternative: 2.5 mg twice daily (20 units each).",
+        "vialAmount": 50.0,
+        "vialLabel": "50 mg"
       },
       "reconstitution": {
-        "bacWaterML": 10.0,
-        "concentrationMgPerML": 5.0,
-        "shelfLifeDays": 28
+        "bacWaterML": 4,
+        "concentrationMgPerML": 12.5,
+        "shelfLifeDays": 28,
+        "unitsPer10mcg": "1 unit on U-100 syringe = 125.0 mcg"
       },
       "storage": {
         "lyophilized": "Freeze at -20°C",
@@ -3578,10 +3938,10 @@
       ],
       "dosing": {
         "unit": "mg",
-        "minDose": 0.16,
+        "minDose": 0.6,
         "maxDose": 4.5,
-        "typicalDose": 2.4,
-        "startDose": 0.16,
+        "typicalDose": 4.5,
+        "startDose": 0.6,
         "daysPerWeek": 1,
         "injectionTimingOptions": [
           "Once weekly"
@@ -3598,12 +3958,39 @@
           "typical": 0
         },
         "route": "Subcutaneous",
-        "siteReview": "extra columns: Week/Phase | Peptide Amount | U-100 Units | Volume | Frequency; dose column unclear: Peptide Amount"
+        "titration": [
+          {
+            "weeks": "1-2",
+            "dose": 0.6,
+            "units": 18
+          },
+          {
+            "weeks": "3-4",
+            "dose": 1.2,
+            "units": 36
+          },
+          {
+            "weeks": "5-6",
+            "dose": 2.4,
+            "units": 72
+          },
+          {
+            "weeks": "7+",
+            "dose": 4.5,
+            "units": 135
+          }
+        ],
+        "siteVerified": "2026-12-15",
+        "siteManual": true,
+        "siteNote": "Once weekly. Week 7+ is more than one full syringe.",
+        "vialAmount": 10.0,
+        "vialLabel": "10 mg"
       },
       "reconstitution": {
-        "bacWaterML": 4.0,
-        "concentrationMgPerML": 2.5,
-        "shelfLifeDays": 28
+        "bacWaterML": 3,
+        "concentrationMgPerML": 3.33333,
+        "shelfLifeDays": 28,
+        "unitsPer10mcg": "1 unit on U-100 syringe = 33.3333 mcg"
       },
       "storage": {
         "lyophilized": "Refrigerate 2-8°C",
@@ -3635,10 +4022,10 @@
       ],
       "dosing": {
         "unit": "mcg",
-        "minDose": 500,
-        "maxDose": 2000,
-        "typicalDose": 1000,
-        "startDose": 500,
+        "minDose": 300.0,
+        "maxDose": 1000.0,
+        "typicalDose": 1000.0,
+        "startDose": 300.0,
         "daysPerWeek": 2,
         "injectionTimingOptions": [
           "Twice weekly",
@@ -3656,12 +4043,39 @@
           "typical": 4
         },
         "route": "Subcutaneous",
-        "siteReview": "extra columns: Week | Per-Injection Dose (mcg) | Units (per injection) (mL) | Weekly Total"
+        "titration": [
+          {
+            "weeks": "1-2",
+            "dose": 300.0,
+            "units": 12
+          },
+          {
+            "weeks": "3-4",
+            "dose": 500.0,
+            "units": 20
+          },
+          {
+            "weeks": "5-6",
+            "dose": 750.0,
+            "units": 30
+          },
+          {
+            "weeks": "7-12",
+            "dose": 1000.0,
+            "units": 40
+          }
+        ],
+        "siteVerified": "2026-12-15",
+        "siteManual": true,
+        "siteNote": "Twice weekly (e.g. Mon/Thu).",
+        "vialAmount": 5000.0,
+        "vialLabel": "5 mg"
       },
       "reconstitution": {
-        "bacWaterML": 5.0,
-        "concentrationMgPerML": 1.0,
-        "shelfLifeDays": 28
+        "bacWaterML": 2,
+        "concentrationMgPerML": 2.5,
+        "shelfLifeDays": 28,
+        "unitsPer10mcg": "1 unit on U-100 syringe = 25.0 mcg"
       },
       "storage": {
         "lyophilized": "Freeze at -20°C",
@@ -4258,11 +4672,11 @@
       ],
       "dosing": {
         "unit": "mg",
-        "minDose": 5,
-        "maxDose": 10,
-        "typicalDose": 10,
-        "startDose": 5,
-        "daysPerWeek": 3,
+        "minDose": 0.2,
+        "maxDose": 1.0,
+        "typicalDose": 1.0,
+        "startDose": 0.2,
+        "daysPerWeek": 7,
         "injectionTimingOptions": [
           "Morning",
           "Before exercise"
@@ -4279,12 +4693,44 @@
           "typical": 4
         },
         "route": "Subcutaneous",
-        "siteReview": "site says frequency varies (daily, or 1-3x per week)"
+        "titration": [
+          {
+            "weeks": "1-2",
+            "dose": 0.2,
+            "units": 6
+          },
+          {
+            "weeks": "3-4",
+            "dose": 0.4,
+            "units": 12
+          },
+          {
+            "weeks": "5-6",
+            "dose": 0.6,
+            "units": 18
+          },
+          {
+            "weeks": "7-8",
+            "dose": 0.8,
+            "units": 24
+          },
+          {
+            "weeks": "9+",
+            "dose": 1.0,
+            "units": 30
+          }
+        ],
+        "siteVerified": "2026-12-15",
+        "siteManual": true,
+        "siteNote": "Site chart uses once daily; the page says protocols vary (daily or 1-3 times per week).",
+        "vialAmount": 10.0,
+        "vialLabel": "10 mg"
       },
       "reconstitution": {
-        "bacWaterML": 4.0,
-        "concentrationMgPerML": 2.5,
-        "shelfLifeDays": 28
+        "bacWaterML": 3,
+        "concentrationMgPerML": 3.33333,
+        "shelfLifeDays": 28,
+        "unitsPer10mcg": "1 unit on U-100 syringe = 33.3333 mcg"
       },
       "storage": {
         "lyophilized": "Freeze at -20°C",
@@ -4316,11 +4762,11 @@
       ],
       "dosing": {
         "unit": "mg",
-        "minDose": 5,
-        "maxDose": 10,
-        "typicalDose": 10,
-        "startDose": 5,
-        "daysPerWeek": 3,
+        "minDose": 0.2,
+        "maxDose": 1.0,
+        "typicalDose": 1.0,
+        "startDose": 0.2,
+        "daysPerWeek": 7,
         "injectionTimingOptions": [
           "Morning",
           "Before exercise"
@@ -4337,12 +4783,44 @@
           "typical": 4
         },
         "route": "Subcutaneous",
-        "siteReview": "site says frequency varies (daily, or 1-3x per week)"
+        "titration": [
+          {
+            "weeks": "1-2",
+            "dose": 0.2,
+            "units": 3
+          },
+          {
+            "weeks": "3-4",
+            "dose": 0.4,
+            "units": 6
+          },
+          {
+            "weeks": "5-6",
+            "dose": 0.6,
+            "units": 9
+          },
+          {
+            "weeks": "7-8",
+            "dose": 0.8,
+            "units": 12
+          },
+          {
+            "weeks": "9+",
+            "dose": 1.0,
+            "units": 15
+          }
+        ],
+        "siteVerified": "2026-12-15",
+        "siteManual": true,
+        "siteNote": "Site chart uses once daily; the page says protocols vary (daily or 1-3 times per week).",
+        "vialAmount": 20.0,
+        "vialLabel": "20 mg"
       },
       "reconstitution": {
-        "bacWaterML": 8.0,
-        "concentrationMgPerML": 2.5,
-        "shelfLifeDays": 28
+        "bacWaterML": 3,
+        "concentrationMgPerML": 6.66667,
+        "shelfLifeDays": 28,
+        "unitsPer10mcg": "1 unit on U-100 syringe = 66.6667 mcg"
       },
       "storage": {
         "lyophilized": "Freeze at -20°C",
@@ -4376,7 +4854,7 @@
         "unit": "mg",
         "minDose": 0.2,
         "maxDose": 1.0,
-        "typicalDose": 0.4,
+        "typicalDose": 1.0,
         "startDose": 0.2,
         "daysPerWeek": 7,
         "injectionTimingOptions": [
@@ -4398,36 +4876,41 @@
           {
             "weeks": "1-2",
             "dose": 0.2,
-            "note": "1.5 units"
+            "units": 1.5
           },
           {
             "weeks": "3-4",
             "dose": 0.4,
-            "note": "3 units"
+            "units": 3
           },
           {
             "weeks": "5-6",
             "dose": 0.6,
-            "note": "4.5 units"
+            "units": 4.5
           },
           {
             "weeks": "7-8",
             "dose": 0.8,
-            "note": "6 units"
+            "units": 6
           },
           {
             "weeks": "9+",
             "dose": 1.0,
-            "note": "7.5 units"
+            "units": 7.5
           }
         ],
         "notes": "COMMUNITY-REPORTED, not validated. Daily 200 mcg-1 mg (mg shown). 1 unit = ~133 mcg at 13.33 mg/mL.",
-        "siteReview": "site says frequency varies (daily, or 1-3x per week)"
+        "siteVerified": "2026-12-15",
+        "siteManual": true,
+        "siteNote": "Site chart uses once daily; the page says protocols vary. Small volumes: a 30-unit syringe reads easier.",
+        "vialAmount": 40.0,
+        "vialLabel": "40 mg"
       },
       "reconstitution": {
-        "bacWaterML": 3.0,
-        "concentrationMgPerML": 13.33,
-        "shelfLifeDays": 28
+        "bacWaterML": 3,
+        "concentrationMgPerML": 13.3333,
+        "shelfLifeDays": 28,
+        "unitsPer10mcg": "1 unit on U-100 syringe = 133.333 mcg"
       },
       "storage": {
         "lyophilized": "Freeze at -20°C",
@@ -4459,11 +4942,11 @@
       ],
       "dosing": {
         "unit": "mg",
-        "minDose": 100,
-        "maxDose": 500,
-        "typicalDose": 250,
-        "startDose": 100,
-        "daysPerWeek": 5,
+        "minDose": 50.0,
+        "maxDose": 100.0,
+        "typicalDose": 100.0,
+        "startDose": 50.0,
+        "daysPerWeek": 7,
         "injectionTimingOptions": [
           "Morning",
           "Before exercise"
@@ -4481,12 +4964,34 @@
         },
         "route": "Subcutaneous or IV",
         "notes": "SubQ can cause burning sensation. Inject very slowly. IV preferred for higher doses.",
-        "siteReview": "extra columns: Week / Phase | Amount per Administration | U-100 Units (mL) | Frequency"
+        "titration": [
+          {
+            "weeks": "1",
+            "dose": 50.0,
+            "units": 15
+          },
+          {
+            "weeks": "2",
+            "dose": 75.0,
+            "units": 22.5
+          },
+          {
+            "weeks": "3+",
+            "dose": 100.0,
+            "units": 30
+          }
+        ],
+        "siteVerified": "2026-12-15",
+        "siteManual": true,
+        "siteNote": "Weeks 3-16: 100 mg daily.",
+        "vialAmount": 1000.0,
+        "vialLabel": "1000 mg"
       },
       "reconstitution": {
-        "bacWaterML": 20.0,
-        "concentrationMgPerML": 50.0,
-        "shelfLifeDays": 14
+        "bacWaterML": 3,
+        "concentrationMgPerML": 333.333,
+        "shelfLifeDays": 14,
+        "unitsPer10mcg": "1 unit on U-100 syringe = 3333.33 mcg"
       },
       "storage": {
         "lyophilized": "Refrigerate 2-8°C, protect from light",
@@ -4518,11 +5023,11 @@
         "PTSD support"
       ],
       "dosing": {
-        "unit": "IU",
-        "minDose": 10,
-        "maxDose": 40,
-        "typicalDose": 24,
-        "startDose": 10,
+        "unit": "mcg",
+        "minDose": 100.0,
+        "maxDose": 500.0,
+        "typicalDose": 500.0,
+        "startDose": 100.0,
         "daysPerWeek": 7,
         "injectionTimingOptions": [
           "Morning",
@@ -4540,14 +5045,44 @@
           "max": 8,
           "typical": 4
         },
-        "route": "Intranasal or subcutaneous",
-        "siteReview": "unit mcg vs app IU; unit mcg vs app IU"
+        "route": "Subcutaneous",
+        "titration": [
+          {
+            "weeks": "1-2",
+            "dose": 100.0,
+            "units": 3
+          },
+          {
+            "weeks": "3-4",
+            "dose": 200.0,
+            "units": 6
+          },
+          {
+            "weeks": "5-6",
+            "dose": 300.0,
+            "units": 9
+          },
+          {
+            "weeks": "7-8",
+            "dose": 400.0,
+            "units": 12
+          },
+          {
+            "weeks": "9-12",
+            "dose": 500.0,
+            "units": 15
+          }
+        ],
+        "siteVerified": "2026-12-15",
+        "siteManual": true,
+        "vialAmount": 10000.0,
+        "vialLabel": "10 mg"
       },
       "reconstitution": {
-        "bacWaterML": 4.0,
-        "concentrationIUPerML": 40,
+        "bacWaterML": 3,
         "shelfLifeDays": 28,
-        "concentrationMgPerML": 2.5
+        "concentrationMgPerML": 3.33333,
+        "unitsPer10mcg": "1 unit on U-100 syringe = 33.3333 mcg"
       },
       "storage": {
         "lyophilized": "Refrigerate 2-8°C",
@@ -4776,14 +5311,14 @@
       ],
       "dosing": {
         "unit": "mcg",
-        "minDose": 200,
-        "maxDose": 300,
-        "typicalDose": 300,
-        "startDose": 200,
+        "minDose": 300.0,
+        "maxDose": 300.0,
+        "typicalDose": 300.0,
+        "startDose": 300.0,
         "daysPerWeek": 7,
         "injectionTimingOptions": [
           "Morning",
-          "Early afternoon",
+          "Afternoon",
           "Evening"
         ],
         "defaultTiming": "Morning",
@@ -4797,9 +5332,20 @@
           "max": 4,
           "typical": 2
         },
-        "route": "Intranasal",
+        "route": "Nasal",
         "notes": "INTRANASAL per source: 200-300 mcg per administration, 3x daily, 14-day schedule. Reconstitute with 3.0 mL then dilute to 5 mL (2 mg/mL) or 10 mL (1 mg/mL).",
-        "siteReview": "units column unclear: Period | Amount | actuation Volume | Frequency; extra columns: Period | Amount | actuation Volume | Frequency"
+        "titration": [
+          {
+            "weeks": "1-14 days",
+            "dose": 300.0,
+            "spray": "2 sprays (0.20 mL)"
+          }
+        ],
+        "siteVerified": "2026-12-15",
+        "siteManual": true,
+        "siteNote": "Nasal spray, 3 times daily. Site mix: 10 mg made up to 6.67 mL total = 1.5 mg/mL, 0.10 mL per spray.",
+        "courseDays": 14,
+        "timesPerDay": 3
       },
       "reconstitution": {
         "bacWaterML": 5.0,
@@ -5018,28 +5564,41 @@
       ],
       "dosing": {
         "unit": "mcg",
-        "minDose": 200,
-        "maxDose": 300,
-        "typicalDose": 300,
-        "startDose": 200,
+        "minDose": 200.0,
+        "maxDose": 200.0,
+        "typicalDose": 200.0,
+        "startDose": 200.0,
         "daysPerWeek": 7,
         "injectionTimingOptions": [
-          "Morning"
+          "Morning",
+          "Afternoon",
+          "Evening"
         ],
         "defaultTiming": "Morning",
         "cycleWeeks": {
-          "min": 2,
+          "min": 1,
           "max": 8,
-          "typical": 4
+          "typical": 1
         },
         "breakWeeks": {
           "min": 2,
           "max": 4,
           "typical": 2
         },
-        "route": "Intranasal",
+        "route": "Nasal",
         "notes": "INTRANASAL per source: 200-300 mcg per administration (max 300), 2-3x in first half of day (400-900 mcg/day). Reconstitute with 3.0 mL then dilute to 5 mL (2 mg/mL) or 10 mL (1 mg/mL).",
-        "siteReview": "units column unclear: Period | Amount | Spray Volume | Frequency; extra columns: Period | Amount | Spray Volume | Frequency"
+        "titration": [
+          {
+            "weeks": "1-5 days",
+            "dose": 200.0,
+            "spray": "2 sprays (0.20 mL)"
+          }
+        ],
+        "siteVerified": "2026-12-15",
+        "siteManual": true,
+        "siteNote": "Nasal spray, 2-3 times in the first half of the day, 200-300 mcg each. Site mix: 10 mg made up to 10 mL = 1 mg/mL, 0.10 mL per spray.",
+        "courseDays": 5,
+        "timesPerDay": 2
       },
       "reconstitution": {
         "bacWaterML": 5.0,
@@ -6060,11 +6619,11 @@
         "Pain reduction"
       ],
       "dosing": {
-        "typicalDose": 4,
-        "minDose": 2,
-        "maxDose": 8,
+        "typicalDose": 4.0,
+        "minDose": 2.0,
+        "maxDose": 4.0,
         "unit": "mg",
-        "daysPerWeek": 3,
+        "daysPerWeek": 7,
         "defaultTiming": "Morning",
         "injectionTimingOptions": [
           "Morning",
@@ -6081,26 +6640,30 @@
           "typical": 4,
           "max": 8
         },
-        "startDose": 2,
+        "startDose": 2.0,
         "titration": [
           {
-            "weeks": "1-2",
-            "dose": 2,
-            "note": "Starting dose"
+            "weeks": "1",
+            "dose": 2.0,
+            "units": 25
           },
           {
-            "weeks": "3+",
-            "dose": 4,
-            "note": "Standard dose — 3x/week"
+            "weeks": "2+",
+            "dose": 4.0,
+            "units": 50
           }
         ],
-        "siteReview": "week label: Weeks 2–8 (or up to 16)"
+        "siteVerified": "2026-12-15",
+        "siteManual": true,
+        "siteNote": "Site: 4 mg daily for weeks 2-8 (or up to 16).",
+        "vialAmount": 16.0,
+        "vialLabel": "16 mg"
       },
       "reconstitution": {
-        "bacWaterML": 4.0,
-        "concentrationMgPerML": 4.0,
+        "bacWaterML": 2,
+        "concentrationMgPerML": 8.0,
         "shelfLifeDays": 28,
-        "unitsPer10mcg": "0.25 units on U-100 syringe (per 1mg dose)"
+        "unitsPer10mcg": "1 unit on U-100 syringe = 80.0 mcg"
       },
       "storage": {
         "lyophilized": "Freeze at -20°C (-4°F)",
@@ -6216,11 +6779,11 @@
         "Post-stroke recovery"
       ],
       "dosing": {
-        "typicalDose": 10,
-        "minDose": 5,
-        "maxDose": 30,
+        "typicalDose": 32.0,
+        "minDose": 20.0,
+        "maxDose": 32.0,
         "unit": "mg",
-        "daysPerWeek": 5,
+        "daysPerWeek": 7,
         "defaultTiming": "Morning",
         "injectionTimingOptions": [
           "Morning"
@@ -6236,26 +6799,46 @@
           "typical": 12,
           "max": 16
         },
-        "startDose": 5,
+        "startDose": 20.0,
         "titration": [
           {
             "weeks": "1",
-            "dose": 5,
-            "note": "Starting dose"
+            "dose": 20.0,
+            "units": 100
           },
           {
-            "weeks": "2+",
-            "dose": 10,
-            "note": "Standard dose — weekdays only"
+            "weeks": "2",
+            "dose": 24.0,
+            "units": 120,
+            "note": "split: 60 AM + 60 PM",
+            "split": 2
+          },
+          {
+            "weeks": "3",
+            "dose": 28.0,
+            "units": 140,
+            "note": "split: 70 AM + 70 PM",
+            "split": 2
+          },
+          {
+            "weeks": "4+",
+            "dose": 32.0,
+            "units": 160,
+            "note": "split: 80 AM + 80 PM",
+            "split": 2
           }
         ],
-        "siteReview": "units cell: 60 units (0.6 mL) AM + 60 units (0.6 mL) PM; units cell: 70 units (0.7 mL) AM + 70 units (0.7 mL) PM"
+        "siteVerified": "2026-12-15",
+        "siteManual": true,
+        "siteNote": "Site: doses over 100 units are split into AM and PM.",
+        "vialAmount": 60.0,
+        "vialLabel": "60 mg"
       },
       "reconstitution": {
-        "bacWaterML": 6.0,
-        "concentrationMgPerML": 10.0,
+        "bacWaterML": 3,
+        "concentrationMgPerML": 20.0,
         "shelfLifeDays": 14,
-        "unitsPer10mcg": "N/A — dose in mg"
+        "unitsPer10mcg": "1 unit on U-100 syringe = 200.0 mcg"
       },
       "storage": {
         "lyophilized": "Refrigerate 2-8°C (35.6-46.4°F) or freeze",
@@ -6466,9 +7049,9 @@
         "Hormonal restoration"
       ],
       "dosing": {
-        "typicalDose": 75,
-        "minDose": 75,
-        "maxDose": 225,
+        "typicalDose": 75.0,
+        "minDose": 75.0,
+        "maxDose": 75.0,
         "unit": "IU",
         "daysPerWeek": 3,
         "defaultTiming": "Evening",
@@ -6487,26 +7070,32 @@
           "typical": 8,
           "max": 12
         },
-        "startDose": 75,
+        "startDose": 75.0,
         "titration": [
           {
-            "weeks": "1-2",
-            "dose": 75,
-            "note": "75 IU — 3x/week"
+            "weeks": "1-12",
+            "dose": 75.0,
+            "units": 100
           },
           {
-            "weeks": "3+",
-            "dose": 75,
-            "note": "Adjust per clinical monitoring"
+            "weeks": "13-16",
+            "dose": 75.0,
+            "units": 100,
+            "note": "Optional"
           }
         ],
-        "siteReview": "units column unclear: Week/Phase | Dose per Injection | Volume per Injection; units cell: 1.0 mL"
+        "siteVerified": "2026-12-15",
+        "siteManual": true,
+        "siteNote": "Mix with 1.0 mL sterile 0.9% sodium chloride (not BAC water). 3 times per week; usually combined with hCG.",
+        "vialAmount": 75.0,
+        "vialLabel": "75 IU"
       },
       "reconstitution": {
-        "bacWaterML": 1.0,
-        "concentrationMgPerML": 75.0,
+        "bacWaterML": 1,
         "shelfLifeDays": 28,
-        "unitsPer10mcg": "1 IU = use 0.013mL (13 units on U-100)"
+        "unitsPer10mcg": "1 unit on U-100 syringe = 0.75 IU",
+        "concentrationIUPerML": 75.0,
+        "notes": "Use sterile 0.9% sodium chloride, not bacteriostatic water"
       },
       "storage": {
         "lyophilized": "Refrigerate 2-8°C or freeze at -20°C",
@@ -6796,9 +7385,9 @@
         "Anti-aging"
       ],
       "dosing": {
-        "typicalDose": 1,
-        "minDose": 0.5,
-        "maxDose": 2,
+        "typicalDose": 2.0,
+        "minDose": 1.0,
+        "maxDose": 2.0,
         "unit": "mg",
         "daysPerWeek": 7,
         "defaultTiming": "Morning",
@@ -6808,30 +7397,45 @@
         ],
         "route": "Subcutaneous",
         "cycleWeeks": {
-          "min": 1,
-          "typical": 2,
-          "max": 2
+          "min": 3,
+          "max": 3,
+          "typical": 3
         },
         "breakWeeks": {
           "min": 10,
           "typical": 12,
           "max": 16
         },
-        "startDose": 1,
+        "startDose": 1.0,
         "titration": [
           {
-            "weeks": "1-10 days",
-            "dose": 1,
-            "note": "10-day course, repeat 2-3x/year"
+            "weeks": "1-5 days",
+            "dose": 1.0,
+            "units": 15
+          },
+          {
+            "weeks": "6-14 days",
+            "dose": 1.5,
+            "units": 22.5
+          },
+          {
+            "weeks": "15-20 days",
+            "dose": 2.0,
+            "units": 30
           }
         ],
-        "siteReview": "no main dosing table"
+        "siteVerified": "2026-12-15",
+        "siteManual": true,
+        "siteNote": "Cycles of 10-20 days (can extend to 28), repeated every 2-3 months.",
+        "courseDays": 20,
+        "vialAmount": 20.0,
+        "vialLabel": "20 mg"
       },
       "reconstitution": {
-        "bacWaterML": 10.0,
-        "concentrationMgPerML": 2.0,
+        "bacWaterML": 3,
+        "concentrationMgPerML": 6.66667,
         "shelfLifeDays": 30,
-        "unitsPer10mcg": "0.5 units on U-100 syringe (per 1mg dose)"
+        "unitsPer10mcg": "1 unit on U-100 syringe = 66.6667 mcg"
       },
       "storage": {
         "lyophilized": "Freeze at -20°C (-4°F)",
@@ -7205,10 +7809,10 @@
         "Immune restoration"
       ],
       "dosing": {
-        "typicalDose": 1,
-        "minDose": 0.5,
-        "maxDose": 2,
-        "unit": "mg",
+        "typicalDose": 333.0,
+        "minDose": 67.0,
+        "maxDose": 333.0,
+        "unit": "mcg",
         "daysPerWeek": 7,
         "defaultTiming": "Morning",
         "injectionTimingOptions": [
@@ -7218,29 +7822,54 @@
         "route": "Subcutaneous",
         "cycleWeeks": {
           "min": 1,
-          "typical": 2,
-          "max": 2
+          "max": 2,
+          "typical": 1
         },
         "breakWeeks": {
           "min": 10,
           "typical": 12,
           "max": 16
         },
-        "startDose": 1,
+        "startDose": 67.0,
         "titration": [
           {
-            "weeks": "1-10 days",
-            "dose": 1,
-            "note": "10-day course, repeat 2-3x/year"
+            "weeks": "1 days",
+            "dose": 67.0,
+            "units": 1
+          },
+          {
+            "weeks": "2 days",
+            "dose": 133.0,
+            "units": 2
+          },
+          {
+            "weeks": "3 days",
+            "dose": 200.0,
+            "units": 3
+          },
+          {
+            "weeks": "4 days",
+            "dose": 267.0,
+            "units": 4
+          },
+          {
+            "weeks": "5 days",
+            "dose": 333.0,
+            "units": 5
           }
         ],
-        "siteReview": "no main dosing table"
+        "siteVerified": "2026-12-15",
+        "siteManual": true,
+        "siteNote": "First cycle: 5 days on, then rest the rest of a 4-week cycle. Site cycle 2+: 333-667 mcg (5-10 units) for 5 days.",
+        "courseDays": 5,
+        "vialAmount": 20000.0,
+        "vialLabel": "20 mg"
       },
       "reconstitution": {
-        "bacWaterML": 10.0,
-        "concentrationMgPerML": 2.0,
+        "bacWaterML": 3,
+        "concentrationMgPerML": 6.66667,
         "shelfLifeDays": 30,
-        "unitsPer10mcg": "0.5 units on U-100 syringe (per 1mg dose)"
+        "unitsPer10mcg": "1 unit on U-100 syringe = 66.6667 mcg"
       },
       "storage": {
         "lyophilized": "Freeze at -20°C (-4°F)",
@@ -7269,10 +7898,10 @@
       ],
       "dosing": {
         "unit": "mcg",
-        "minDose": 500,
-        "maxDose": 1000,
-        "typicalDose": 750,
-        "startDose": 500,
+        "minDose": 500.0,
+        "maxDose": 1000.0,
+        "typicalDose": 1000.0,
+        "startDose": 500.0,
         "daysPerWeek": 7,
         "injectionTimingOptions": [
           "Morning",
@@ -7292,12 +7921,37 @@
         },
         "route": "Subcutaneous",
         "notes": "Total combined dose per injection. Each vial contains equal parts BPC-157 and TB-500.",
-        "siteReview": "extra columns: Week | Daily Dose (Total Blend) | Each Peptide | U-100 Units (mL); dose cell has 2 different amounts: 666 mcg (0.67 mg)"
+        "titration": [
+          {
+            "weeks": "1-2",
+            "dose": 500.0,
+            "units": 15,
+            "note": "~250 each"
+          },
+          {
+            "weeks": "3-4",
+            "dose": 666.0,
+            "units": 20,
+            "note": "~333 each"
+          },
+          {
+            "weeks": "5-8",
+            "dose": 1000.0,
+            "units": 30,
+            "note": "~500 each"
+          }
+        ],
+        "siteVerified": "2026-12-15",
+        "siteManual": true,
+        "siteNote": "Total blend dose. Site loading option: 1,500 mcg (45 units) weeks 1-4, then 1,000 mcg weeks 5-8.",
+        "vialAmount": 10000.0,
+        "vialLabel": "10 mg"
       },
       "reconstitution": {
-        "bacWaterML": 2.0,
-        "concentrationMgPerML": 5.0,
-        "shelfLifeDays": 28
+        "bacWaterML": 3,
+        "concentrationMgPerML": 3.33333,
+        "shelfLifeDays": 28,
+        "unitsPer10mcg": "1 unit on U-100 syringe = 33.3333 mcg"
       },
       "storage": {
         "lyophilized": "Refrigerate 2-8°C (35.6-46.4°F) or freeze at -20°C",
@@ -7330,10 +7984,10 @@
       ],
       "dosing": {
         "unit": "mcg",
-        "minDose": 500,
-        "maxDose": 1500,
-        "typicalDose": 1000,
-        "startDose": 500,
+        "minDose": 500.0,
+        "maxDose": 1000.0,
+        "typicalDose": 1000.0,
+        "startDose": 500.0,
         "daysPerWeek": 7,
         "injectionTimingOptions": [
           "Morning",
@@ -7353,12 +8007,37 @@
         },
         "route": "Subcutaneous",
         "notes": "Total combined dose per injection from 20mg vial.",
-        "siteReview": "extra columns: Week | Daily Dose (total blend) | Per-Peptide Dose | Units (mL); dose cell has 2 different amounts: 666 mcg (0.67 mg)"
+        "titration": [
+          {
+            "weeks": "1-2",
+            "dose": 500.0,
+            "units": 7.5,
+            "note": "~250 each"
+          },
+          {
+            "weeks": "3-4",
+            "dose": 666.0,
+            "units": 10,
+            "note": "~333 each"
+          },
+          {
+            "weeks": "5-8",
+            "dose": 1000.0,
+            "units": 15,
+            "note": "~500 each"
+          }
+        ],
+        "siteVerified": "2026-12-15",
+        "siteManual": true,
+        "siteNote": "Total blend dose. Site loading option: 1,500 mcg (22.5 units) weeks 1-4, then 1,000 mcg weeks 5-8.",
+        "vialAmount": 20000.0,
+        "vialLabel": "20 mg"
       },
       "reconstitution": {
-        "bacWaterML": 4.0,
-        "concentrationMgPerML": 5.0,
-        "shelfLifeDays": 28
+        "bacWaterML": 3,
+        "concentrationMgPerML": 6.66667,
+        "shelfLifeDays": 28,
+        "unitsPer10mcg": "1 unit on U-100 syringe = 66.6667 mcg"
       },
       "storage": {
         "lyophilized": "Refrigerate 2-8°C (35.6-46.4°F) or freeze at -20°C",
@@ -7479,10 +8158,10 @@
       ],
       "dosing": {
         "unit": "mcg",
-        "minDose": 400,
-        "maxDose": 800,
-        "typicalDose": 400,
-        "startDose": 400,
+        "minDose": 400.0,
+        "maxDose": 800.0,
+        "typicalDose": 800.0,
+        "startDose": 400.0,
         "daysPerWeek": 7,
         "injectionTimingOptions": [
           "Morning fasted",
@@ -7502,12 +8181,37 @@
         },
         "route": "Subcutaneous",
         "notes": "Standard dose: 200 mcg AOD + 100 mcg CJC + 100 mcg Ipamorelin = 400 mcg total. Up to 800 mcg total for aggressive dosing.",
-        "siteReview": "dose cell has 2 different amounts: 200 mcg AOD / 100 mcg CJC / 100 mcg Ip; dose cell has 2 different amounts: 300 mcg AOD / 150 mcg CJC / 150 mcg Ip"
+        "titration": [
+          {
+            "weeks": "1",
+            "dose": 400.0,
+            "units": 10,
+            "note": "200 AOD / 100 CJC / 100 Ipa"
+          },
+          {
+            "weeks": "2",
+            "dose": 600.0,
+            "units": 15,
+            "note": "300 AOD / 150 CJC / 150 Ipa"
+          },
+          {
+            "weeks": "3-12",
+            "dose": 800.0,
+            "units": 20,
+            "note": "400 AOD / 200 CJC / 200 Ipa"
+          }
+        ],
+        "siteVerified": "2026-12-15",
+        "siteManual": true,
+        "siteNote": "Dose shown is the total blend per injection.",
+        "vialAmount": 12000.0,
+        "vialLabel": "12 mg"
       },
       "reconstitution": {
-        "bacWaterML": 2.0,
-        "concentrationMgPerML": 6.0,
-        "shelfLifeDays": 28
+        "bacWaterML": 3,
+        "concentrationMgPerML": 4.0,
+        "shelfLifeDays": 28,
+        "unitsPer10mcg": "1 unit on U-100 syringe = 40.0 mcg"
       },
       "storage": {
         "lyophilized": "Freeze at -20°C (-4°F)",
@@ -7541,10 +8245,10 @@
       ],
       "dosing": {
         "unit": "mg",
-        "minDose": 0.25,
-        "maxDose": 2.4,
-        "typicalDose": 1.2,
-        "startDose": 0.25,
+        "minDose": 0.5,
+        "maxDose": 4.8,
+        "typicalDose": 4.8,
+        "startDose": 0.5,
         "daysPerWeek": 1,
         "injectionTimingOptions": [
           "Once weekly"
@@ -7565,31 +8269,46 @@
         "titration": [
           {
             "weeks": "1-4",
-            "dose": 0.25,
-            "note": "Starting dose (0.25 mg each component)"
+            "dose": 0.5,
+            "units": 15,
+            "note": "0.25 mg each"
           },
           {
             "weeks": "5-8",
-            "dose": 0.5,
+            "dose": 1.0,
+            "units": 30,
             "note": "0.5 mg each"
           },
           {
             "weeks": "9-12",
-            "dose": 1.0,
-            "note": "1.0 mg each"
+            "dose": 2.0,
+            "units": 60,
+            "note": "1 mg each"
           },
           {
-            "weeks": "13+",
-            "dose": 2.4,
-            "note": "Up to 2.4 mg each at maximum"
+            "weeks": "13-16",
+            "dose": 3.4,
+            "units": 102,
+            "note": "1.7 mg each"
+          },
+          {
+            "weeks": "17+",
+            "dose": 4.8,
+            "units": 144,
+            "note": "2.4 mg each"
           }
         ],
-        "siteReview": "dose column unclear: Dose per Peptide (mcg / mg)"
+        "siteVerified": "2026-12-15",
+        "siteManual": true,
+        "siteNote": "Total blend dose, once weekly. Weeks 13+ are more than one full syringe.",
+        "vialAmount": 10.0,
+        "vialLabel": "10 mg"
       },
       "reconstitution": {
-        "bacWaterML": 2.0,
-        "concentrationMgPerML": 5.0,
-        "shelfLifeDays": 28
+        "bacWaterML": 3,
+        "concentrationMgPerML": 3.33333,
+        "shelfLifeDays": 28,
+        "unitsPer10mcg": "1 unit on U-100 syringe = 33.3333 mcg"
       },
       "storage": {
         "lyophilized": "Refrigerate 2-8°C (35.6-46.4°F) or freeze at -20°C",
@@ -7770,10 +8489,10 @@
       ],
       "dosing": {
         "unit": "mcg",
-        "minDose": 2000,
-        "maxDose": 6000,
-        "typicalDose": 4000,
-        "startDose": 2000,
+        "minDose": 2000.0,
+        "maxDose": 6000.0,
+        "typicalDose": 4000.0,
+        "startDose": 2000.0,
         "daysPerWeek": 7,
         "injectionTimingOptions": [
           "Morning",
@@ -7796,31 +8515,40 @@
         "titration": [
           {
             "weeks": "1-2",
-            "dose": 2000,
-            "note": "7.5 units"
+            "dose": 2000.0,
+            "units": 7.5,
+            "note": "TB/BPC/KPV 250 + GHK 1,250"
           },
           {
             "weeks": "3-4",
-            "dose": 4000,
-            "note": "15 units"
+            "dose": 4000.0,
+            "units": 15,
+            "note": "TB/BPC/KPV 500 + GHK 2,500"
           },
           {
             "weeks": "5-8",
-            "dose": 6000,
-            "note": "22.5 units"
+            "dose": 6000.0,
+            "units": 22.5,
+            "note": "TB/BPC/KPV 750 + GHK 3,750"
           },
           {
             "weeks": "9-12",
-            "dose": 4000,
-            "note": "15 units"
+            "dose": 4000.0,
+            "units": 15,
+            "note": "Maintenance"
           }
         ],
-        "siteReview": "dose cell has 2 different amounts: TB-500: 250 mcg | BPC-157: 250 mcg | KPV: 250 mcg | GHK-Cu: 1.25 mg; dose cell has 2 different amounts: TB-500: 500 mcg | BPC-157: 500 mcg | KPV: 500 mcg | GHK-Cu: 2"
+        "siteVerified": "2026-12-15",
+        "siteManual": true,
+        "siteNote": "Total blend dose per injection.",
+        "vialAmount": 80000.0,
+        "vialLabel": "80 mg"
       },
       "reconstitution": {
-        "bacWaterML": 3.0,
-        "concentrationMgPerML": 26.67,
-        "shelfLifeDays": 28
+        "bacWaterML": 3,
+        "concentrationMgPerML": 26.6667,
+        "shelfLifeDays": 28,
+        "unitsPer10mcg": "1 unit on U-100 syringe = 266.667 mcg"
       },
       "storage": {
         "lyophilized": "Refrigerate 2-8°C (35.6-46.4°F)",
@@ -7973,7 +8701,7 @@
             "note": "2000 mcg Tes + 1000 mcg Ipa (aggressive)"
           }
         ],
-        "siteReview": "extra columns: Week | Tesamorelin Dose | Ipamorelin Dose | Units (mL); dose column unclear: Tesamorelin Dose"
+        "siteReview": "The site's chart contradicts itself: its syringe units are about double what its own doses and mixing work out to (week 1: 375 mcg total at 3.33 mg/mL = 11 units, but it says 23)."
       },
       "reconstitution": {
         "bacWaterML": 2.0,
@@ -8098,10 +8826,10 @@
       ],
       "dosing": {
         "unit": "mcg",
-        "minDose": 100,
-        "maxDose": 300,
-        "typicalDose": 200,
-        "startDose": 100,
+        "minDose": 100.0,
+        "maxDose": 200.0,
+        "typicalDose": 200.0,
+        "startDose": 100.0,
         "daysPerWeek": 7,
         "injectionTimingOptions": [
           "Before bed",
@@ -8124,27 +8852,35 @@
         "titration": [
           {
             "weeks": "1-2",
-            "dose": 100,
-            "note": "Ipamorelin initiation (100 mcg)"
+            "dose": 100.0,
+            "units": 6,
+            "note": "Ipamorelin"
           },
           {
             "weeks": "3-4",
-            "dose": 150,
-            "note": "Ipamorelin titration (150 mcg)"
+            "dose": 150.0,
+            "units": 9,
+            "note": "Ipamorelin"
           },
           {
             "weeks": "5+",
-            "dose": 200,
-            "note": "Ipamorelin maintenance (200 mcg)"
+            "dose": 200.0,
+            "units": 12,
+            "note": "Ipamorelin"
           }
         ],
-        "siteReview": "extra columns: Phase | Weekly Dose (mcg / mg) | Units (mL) per Injection | Frequency; week label: Standard"
+        "siteVerified": "2026-12-15",
+        "siteManual": true,
+        "siteNote": "Dose shown is Ipamorelin daily (5 mg vial + 3 mL). PLUS CJC-1295 DAC 1,000 mcg once weekly = 100 units (2 mg vial + 2 mL). Add CJC-1295 DAC separately for its weekly reminder.",
+        "vialAmount": 5000.0,
+        "vialLabel": "5 mg"
       },
       "reconstitution": {
-        "bacWaterML": 3.0,
-        "concentrationMgPerML": 1.67,
+        "bacWaterML": 3,
+        "concentrationMgPerML": 1.66667,
         "shelfLifeDays": 28,
-        "notes": "Each vial reconstituted separately. CJC-1295 DAC: 2mL BW (1mg/mL). Ipamorelin: 3mL BW (1.67mg/mL)."
+        "notes": "Each vial reconstituted separately. CJC-1295 DAC: 2mL BW (1mg/mL). Ipamorelin: 3mL BW (1.67mg/mL).",
+        "unitsPer10mcg": "1 unit on U-100 syringe = 16.6667 mcg"
       },
       "storage": {
         "lyophilized": "Freeze at -15°C (5°F) or colder",
@@ -8180,10 +8916,10 @@
       ],
       "dosing": {
         "unit": "mcg",
-        "minDose": 100,
-        "maxDose": 300,
-        "typicalDose": 200,
-        "startDose": 100,
+        "minDose": 100.0,
+        "maxDose": 200.0,
+        "typicalDose": 200.0,
+        "startDose": 100.0,
         "daysPerWeek": 7,
         "injectionTimingOptions": [
           "Before bed",
@@ -8206,27 +8942,35 @@
         "titration": [
           {
             "weeks": "1-2",
-            "dose": 100,
-            "note": "Ipamorelin initiation (100 mcg)"
+            "dose": 100.0,
+            "units": 6,
+            "note": "Ipamorelin"
           },
           {
             "weeks": "3-4",
-            "dose": 150,
-            "note": "Ipamorelin titration (150 mcg)"
+            "dose": 150.0,
+            "units": 9,
+            "note": "Ipamorelin"
           },
           {
             "weeks": "5+",
-            "dose": 200,
-            "note": "Ipamorelin maintenance (200 mcg)"
+            "dose": 200.0,
+            "units": 12,
+            "note": "Ipamorelin"
           }
         ],
-        "siteReview": "extra columns: Phase | Weekly Dose (mcg / mg) | Units (mL) per Injection | Frequency; week label: Standard"
+        "siteVerified": "2026-12-15",
+        "siteManual": true,
+        "siteNote": "Dose shown is Ipamorelin daily (5 mg vial + 3 mL). PLUS CJC-1295 DAC 1,000 mcg once weekly = 40 units (5 mg vial + 2 mL). Add CJC-1295 DAC separately for its weekly reminder.",
+        "vialAmount": 5000.0,
+        "vialLabel": "5 mg"
       },
       "reconstitution": {
-        "bacWaterML": 3.0,
-        "concentrationMgPerML": 1.67,
+        "bacWaterML": 3,
+        "concentrationMgPerML": 1.66667,
         "shelfLifeDays": 28,
-        "notes": "CJC-1295 DAC: 2mL BW → 2.5mg/mL (25mcg/unit). Ipamorelin: 3mL BW → 1.67mg/mL (16.7mcg/unit)."
+        "notes": "CJC-1295 DAC: 2mL BW → 2.5mg/mL (25mcg/unit). Ipamorelin: 3mL BW → 1.67mg/mL (16.7mcg/unit).",
+        "unitsPer10mcg": "1 unit on U-100 syringe = 16.6667 mcg"
       },
       "storage": {
         "lyophilized": "Freeze at -15°C (5°F) or colder",
@@ -8261,10 +9005,10 @@
       ],
       "dosing": {
         "unit": "mcg",
-        "minDose": 250,
-        "maxDose": 1000,
-        "typicalDose": 750,
-        "startDose": 250,
+        "minDose": 250.0,
+        "maxDose": 1000.0,
+        "typicalDose": 1000.0,
+        "startDose": 250.0,
         "daysPerWeek": 7,
         "injectionTimingOptions": [
           "Any consistent time",
@@ -8287,32 +9031,41 @@
         "titration": [
           {
             "weeks": "1",
-            "dose": 250,
-            "note": "MT-II: 250 mcg/day"
+            "dose": 250.0,
+            "units": 7.5,
+            "note": "Melanotan II"
           },
           {
             "weeks": "2",
-            "dose": 500,
-            "note": "MT-II: 500 mcg/day"
+            "dose": 500.0,
+            "units": 15,
+            "note": "Melanotan II"
           },
           {
             "weeks": "3-4",
-            "dose": 750,
-            "note": "MT-II: 750 mcg/day"
+            "dose": 750.0,
+            "units": 22,
+            "note": "Melanotan II"
           },
           {
             "weeks": "5+",
-            "dose": 1000,
-            "note": "MT-II: up to 1000 mcg/day then maintenance 2-3×/week"
+            "dose": 1000.0,
+            "units": 30,
+            "note": "Melanotan II loading"
           }
         ],
-        "siteReview": "no main dosing table"
+        "siteVerified": "2026-12-15",
+        "siteManual": true,
+        "siteNote": "Dose shown is Melanotan II daily. PT-141 is as needed, 45+ min before activity: start 500-750 mcg (15-22 units), standard 1,000-1,500 mcg (30-45 units), max 1,750 mcg (52 units).",
+        "vialAmount": 10000.0,
+        "vialLabel": "10 mg"
       },
       "reconstitution": {
-        "bacWaterML": 3.0,
-        "concentrationMgPerML": 3.33,
+        "bacWaterML": 3,
+        "concentrationMgPerML": 3.33333,
         "shelfLifeDays": 7,
-        "notes": "Both vials: 3mL BW → ~3.33mg/mL (33.3mcg/unit). Reconstituted MT-II: use within ~1 week."
+        "notes": "Both vials: 3mL BW → ~3.33mg/mL (33.3mcg/unit). Reconstituted MT-II: use within ~1 week.",
+        "unitsPer10mcg": "1 unit on U-100 syringe = 33.3333 mcg"
       },
       "storage": {
         "lyophilized": "Freeze at -20°C (-4°F); PT-141 stable ~3 weeks at room temp",
@@ -8348,10 +9101,10 @@
       ],
       "dosing": {
         "unit": "mcg",
-        "minDose": 250,
-        "maxDose": 500,
-        "typicalDose": 500,
-        "startDose": 250,
+        "minDose": 250.0,
+        "maxDose": 500.0,
+        "typicalDose": 250.0,
+        "startDose": 250.0,
         "daysPerWeek": 7,
         "injectionTimingOptions": [
           "Morning",
@@ -8374,27 +9127,35 @@
         "titration": [
           {
             "weeks": "1-2",
-            "dose": 250,
-            "note": "BPC-157: 250 mcg/day (TB-500: 1250 mcg 2×/week)"
+            "dose": 250.0,
+            "units": 10,
+            "note": "BPC-157"
           },
           {
             "weeks": "3-8",
-            "dose": 500,
-            "note": "BPC-157: 500 mcg/day (TB-500: 1250 mcg 2×/week then 1×/week)"
+            "dose": 500.0,
+            "units": 20,
+            "note": "BPC-157"
           },
           {
             "weeks": "9-12",
-            "dose": 250,
-            "note": "BPC-157: 250 mcg/day (TB-500: 1250 mcg 1×/week)"
+            "dose": 250.0,
+            "units": 10,
+            "note": "BPC-157"
           }
         ],
-        "siteReview": "extra columns: Week | Dose (mcg) | Units (per injection) (mL) | Frequency; dose column unclear: Dose (mcg)"
+        "siteVerified": "2026-12-15",
+        "siteManual": true,
+        "siteNote": "Dose shown is BPC-157 daily (5 mg + 2 mL). PLUS TB-500 1,250 mcg = 50 units (5 mg + 2 mL): twice weekly weeks 1-4, once weekly weeks 5-12. Add TB-500 separately for its reminders.",
+        "vialAmount": 5000.0,
+        "vialLabel": "5 mg"
       },
       "reconstitution": {
-        "bacWaterML": 2.0,
+        "bacWaterML": 2,
         "concentrationMgPerML": 2.5,
         "shelfLifeDays": 30,
-        "notes": "Both vials: 2mL BW → 2.5mg/mL (25mcg/unit on U-100). Reconstituted solutions usable ~30 days."
+        "notes": "Both vials: 2mL BW → 2.5mg/mL (25mcg/unit on U-100). Reconstituted solutions usable ~30 days.",
+        "unitsPer10mcg": "1 unit on U-100 syringe = 25.0 mcg"
       },
       "storage": {
         "lyophilized": "Refrigerate 2-8°C (35.6-46.4°F); long-term: -20°C (-4°F)",
@@ -9749,8 +10510,8 @@
       "dosing": {
         "unit": "mg",
         "minDose": 2.5,
-        "maxDose": 5,
-        "typicalDose": 2.5,
+        "maxDose": 5.0,
+        "typicalDose": 5.0,
         "startDose": 2.5,
         "daysPerWeek": 7,
         "injectionTimingOptions": [
@@ -9769,13 +10530,31 @@
         },
         "route": "Subcutaneous",
         "notes": "Daily, 2.5-5 mg. Only the chart row was available for this vial (BAC volume inferred from 5 mg at 5 mg/mL); verify on the protocol page.",
-        "siteReview": "week label: Alternative BID"
+        "titration": [
+          {
+            "weeks": "1-2 days",
+            "dose": 2.5,
+            "units": 50,
+            "note": "Tolerance"
+          },
+          {
+            "weeks": "3+ days",
+            "dose": 5.0,
+            "units": 100,
+            "note": "Standard"
+          }
+        ],
+        "siteVerified": "2026-12-15",
+        "siteManual": true,
+        "siteNote": "Site alternative: 2.5 mg twice daily (50 units each). One 5 mg vial lasts 1-2 days.",
+        "vialAmount": 5.0,
+        "vialLabel": "5 mg"
       },
       "reconstitution": {
-        "bacWaterML": 1.0,
+        "bacWaterML": 1,
         "concentrationMgPerML": 5.0,
         "shelfLifeDays": 28,
-        "unitsPer10mcg": "1 unit on U-100 syringe = 50 mcg"
+        "unitsPer10mcg": "1 unit on U-100 syringe = 50.0 mcg"
       },
       "storage": {
         "lyophilized": "Freeze at -20°C, dry and dark",
@@ -9802,10 +10581,10 @@
       ],
       "dosing": {
         "unit": "mcg",
-        "minDose": 80,
-        "maxDose": 80,
-        "typicalDose": 80,
-        "startDose": 80,
+        "minDose": 80.0,
+        "maxDose": 80.0,
+        "typicalDose": 80.0,
+        "startDose": 80.0,
         "daysPerWeek": 7,
         "injectionTimingOptions": [
           "Any consistent time"
@@ -9823,14 +10602,25 @@
         },
         "route": "Subcutaneous",
         "notes": "80 mcg once daily from human trials/label. 3 mg vial is NOT equivalent to the approved pen.",
-        "siteReview": "week label: 37 daily administrations (one-vial arithmetic)"
+        "titration": [
+          {
+            "weeks": "1+",
+            "dose": 80.0,
+            "units": 8
+          }
+        ],
+        "siteVerified": "2026-12-15",
+        "siteManual": true,
+        "siteNote": "One 3 mg vial = about 37 daily doses.",
+        "vialAmount": 3000.0,
+        "vialLabel": "3 mg"
       },
       "reconstitution": {
-        "bacWaterML": 3.0,
+        "bacWaterML": 3,
         "concentrationMgPerML": 1.0,
         "shelfLifeDays": 28,
         "concentrationMcgPerML": 1000.0,
-        "unitsPer10mcg": "1 unit on U-100 syringe = 10 mcg"
+        "unitsPer10mcg": "1 unit on U-100 syringe = 10.0 mcg"
       },
       "storage": {
         "lyophilized": "Follow product label; protect from light",
@@ -10024,10 +10814,10 @@
       ],
       "dosing": {
         "unit": "mg",
-        "minDose": 1,
-        "maxDose": 2,
-        "typicalDose": 1,
-        "startDose": 1,
+        "minDose": 1.0,
+        "maxDose": 1.0,
+        "typicalDose": 1.0,
+        "startDose": 1.0,
         "daysPerWeek": 7,
         "injectionTimingOptions": [
           "Any consistent time"
@@ -10045,13 +10835,24 @@
         },
         "route": "Subcutaneous (community-reported)",
         "notes": "COMMUNITY-REPORTED, NOT VALIDATED. 1-2 mg daily, 8 or 12 week cycles. No human trial supports an injectable regimen.",
-        "siteReview": "week label: 8 weeks; week label: 12 weeks"
+        "titration": [
+          {
+            "weeks": "1+",
+            "dose": 1.0,
+            "units": 3
+          }
+        ],
+        "siteVerified": "2026-12-15",
+        "siteManual": true,
+        "siteNote": "Site options: 1 mg (3 units) or 2 mg (6 units) daily, for 8 or 12 weeks.",
+        "vialAmount": 100.0,
+        "vialLabel": "100 mg"
       },
       "reconstitution": {
-        "bacWaterML": 3.0,
-        "concentrationMgPerML": 33.33,
+        "bacWaterML": 3,
+        "concentrationMgPerML": 33.3333,
         "shelfLifeDays": 28,
-        "unitsPer10mcg": "1 unit on U-100 syringe = 333.3 mcg"
+        "unitsPer10mcg": "1 unit on U-100 syringe = 333.333 mcg"
       },
       "storage": {
         "lyophilized": "Follow product label",
@@ -10362,17 +11163,17 @@
       ],
       "dosing": {
         "unit": "mg",
-        "minDose": 1,
-        "maxDose": 2,
-        "typicalDose": 1,
-        "startDose": 1,
+        "minDose": 1.0,
+        "maxDose": 1.0,
+        "typicalDose": 1.0,
+        "startDose": 1.0,
         "daysPerWeek": 7,
         "injectionTimingOptions": [
           "Any consistent time"
         ],
         "defaultTiming": "Any consistent time",
         "cycleWeeks": {
-          "min": 1,
+          "min": 2,
           "max": 3,
           "typical": 2
         },
@@ -10383,13 +11184,25 @@
         },
         "route": "Subcutaneous (community-reported)",
         "notes": "COMMUNITY-REPORTED. 1-2 mg daily for 10-20 days. No human dosing trial.",
-        "siteReview": "week label: 10 days; week label: 20 days"
+        "titration": [
+          {
+            "weeks": "1-10 days",
+            "dose": 1.0,
+            "units": 15
+          }
+        ],
+        "siteVerified": "2026-12-15",
+        "siteManual": true,
+        "siteNote": "Site options: 1 mg (15 units) or 2 mg (30 units) daily, for 10 or 20 days.",
+        "courseDays": 10,
+        "vialAmount": 20.0,
+        "vialLabel": "20 mg"
       },
       "reconstitution": {
-        "bacWaterML": 3.0,
-        "concentrationMgPerML": 6.667,
+        "bacWaterML": 3,
+        "concentrationMgPerML": 6.66667,
         "shelfLifeDays": 28,
-        "unitsPer10mcg": "1 unit on U-100 syringe = 66.67 mcg"
+        "unitsPer10mcg": "1 unit on U-100 syringe = 66.6667 mcg"
       },
       "storage": {
         "lyophilized": "Follow product label",
@@ -10416,19 +11229,19 @@
       ],
       "dosing": {
         "unit": "mg",
-        "minDose": 1,
-        "maxDose": 2,
-        "typicalDose": 1,
-        "startDose": 1,
+        "minDose": 1.0,
+        "maxDose": 1.0,
+        "typicalDose": 1.0,
+        "startDose": 1.0,
         "daysPerWeek": 7,
         "injectionTimingOptions": [
           "Any consistent time"
         ],
         "defaultTiming": "Any consistent time",
         "cycleWeeks": {
-          "min": 0,
-          "max": 0,
-          "typical": 0
+          "min": 2,
+          "max": 2,
+          "typical": 2
         },
         "breakWeeks": {
           "min": 0,
@@ -10437,13 +11250,25 @@
         },
         "route": "Subcutaneous (community-reported)",
         "notes": "COMMUNITY-REPORTED. 1 mg = 15 units, 2 mg = 30 units daily. No human dosing trial; cycle length not stated.",
-        "siteReview": "week label: 10 days; week label: 20 days"
+        "titration": [
+          {
+            "weeks": "1-10 days",
+            "dose": 1.0,
+            "units": 15
+          }
+        ],
+        "siteVerified": "2026-12-15",
+        "siteManual": true,
+        "siteNote": "Site options: 1 mg (15 units) or 2 mg (30 units) daily, for 10 or 20 days.",
+        "courseDays": 10,
+        "vialAmount": 20.0,
+        "vialLabel": "20 mg"
       },
       "reconstitution": {
-        "bacWaterML": 3.0,
-        "concentrationMgPerML": 6.667,
+        "bacWaterML": 3,
+        "concentrationMgPerML": 6.66667,
         "shelfLifeDays": 28,
-        "unitsPer10mcg": "1 unit on U-100 syringe = 66.67 mcg"
+        "unitsPer10mcg": "1 unit on U-100 syringe = 66.6667 mcg"
       },
       "storage": {
         "lyophilized": "Follow product label",
@@ -10548,10 +11373,10 @@
       ],
       "dosing": {
         "unit": "mg",
-        "minDose": 1,
-        "maxDose": 9,
-        "typicalDose": 1,
-        "startDose": 1,
+        "minDose": 1.0,
+        "maxDose": 1.0,
+        "typicalDose": 1.0,
+        "startDose": 1.0,
         "daysPerWeek": 1,
         "injectionTimingOptions": [
           "Once weekly"
@@ -10569,13 +11394,24 @@
         },
         "route": "Subcutaneous",
         "notes": "Fixed weekly doses studied: 1, 3, 6, 9 mg for 48 weeks.",
-        "siteReview": "week label: 48 weeks; week label: 48 weeks"
+        "titration": [
+          {
+            "weeks": "1+",
+            "dose": 1.0,
+            "units": 10
+          }
+        ],
+        "siteVerified": "2026-12-15",
+        "siteManual": true,
+        "siteNote": "Once weekly. Site options from the trial: 1, 3, 6 or 9 mg (10, 30, 60, 90 units).",
+        "vialAmount": 10.0,
+        "vialLabel": "10 mg"
       },
       "reconstitution": {
-        "bacWaterML": 1.0,
+        "bacWaterML": 1,
         "concentrationMgPerML": 10.0,
         "shelfLifeDays": 28,
-        "unitsPer10mcg": "1 unit on U-100 syringe = 100 mcg"
+        "unitsPer10mcg": "1 unit on U-100 syringe = 100.0 mcg"
       },
       "storage": {
         "lyophilized": "Follow product label",
@@ -10680,10 +11516,10 @@
       ],
       "dosing": {
         "unit": "mg",
-        "minDose": 1,
-        "maxDose": 3,
-        "typicalDose": 1,
-        "startDose": 1,
+        "minDose": 1.0,
+        "maxDose": 1.0,
+        "typicalDose": 1.0,
+        "startDose": 1.0,
         "daysPerWeek": 2,
         "injectionTimingOptions": [
           "Twice weekly"
@@ -10701,13 +11537,24 @@
         },
         "route": "Subcutaneous (community-reported)",
         "notes": "COMMUNITY-REPORTED. 1-3 mg twice weekly for 8 weeks (30-90 units).",
-        "siteReview": "week label: 8 weeks; week label: 8 weeks"
+        "titration": [
+          {
+            "weeks": "1-8",
+            "dose": 1.0,
+            "units": 30
+          }
+        ],
+        "siteVerified": "2026-12-15",
+        "siteManual": true,
+        "siteNote": "Twice weekly. Site options: 1, 2 or 3 mg (30, 60, 90 units) for 8 weeks.",
+        "vialAmount": 10.0,
+        "vialLabel": "10 mg"
       },
       "reconstitution": {
-        "bacWaterML": 3.0,
-        "concentrationMgPerML": 3.33,
+        "bacWaterML": 3,
+        "concentrationMgPerML": 3.33333,
         "shelfLifeDays": 28,
-        "unitsPer10mcg": "1 unit on U-100 syringe = 33.3 mcg"
+        "unitsPer10mcg": "1 unit on U-100 syringe = 33.3333 mcg"
       },
       "storage": {
         "lyophilized": "Follow product label",
@@ -10734,10 +11581,10 @@
       ],
       "dosing": {
         "unit": "mg",
-        "minDose": 0.08,
-        "maxDose": 0.21,
-        "typicalDose": 0.08,
-        "startDose": 0.08,
+        "minDose": 5.6,
+        "maxDose": 5.6,
+        "typicalDose": 5.6,
+        "startDose": 5.6,
         "daysPerWeek": 5,
         "injectionTimingOptions": [
           "Once daily x5 days, repeat 2nd week"
@@ -10755,13 +11602,25 @@
         },
         "route": "Subcutaneous",
         "notes": "!! DOSE IS PER KG OF BODY WEIGHT (0.08-0.21 mg/kg = 0.036-0.095 mg/lb), NOT a flat dose. Daily on 5 consecutive days, repeated for a 2nd week.",
-        "siteReview": "week label: 5 consecutive days per week for 2 weeks (10 administrations)"
+        "titration": [
+          {
+            "weeks": "1-2",
+            "dose": 5.6,
+            "units": 56
+          }
+        ],
+        "siteVerified": "2026-12-15",
+        "siteManual": true,
+        "siteNote": "Weight-based: 0.08 mg/kg. 5.6 mg is for 154 lb (70 kg) - adjust to your weight. 5 days on per week for 2 weeks.",
+        "courseDays": 14,
+        "vialAmount": 10.0,
+        "vialLabel": "10 mg"
       },
       "reconstitution": {
-        "bacWaterML": 1.0,
+        "bacWaterML": 1,
         "concentrationMgPerML": 10.0,
         "shelfLifeDays": 28,
-        "unitsPer10mcg": "1 unit on U-100 syringe = 100 mcg"
+        "unitsPer10mcg": "1 unit on U-100 syringe = 100.0 mcg"
       },
       "storage": {
         "lyophilized": "Follow product label",
@@ -10788,10 +11647,10 @@
       ],
       "dosing": {
         "unit": "mcg",
-        "minDose": 20,
-        "maxDose": 20,
-        "typicalDose": 20,
-        "startDose": 20,
+        "minDose": 20.0,
+        "maxDose": 20.0,
+        "typicalDose": 20.0,
+        "startDose": 20.0,
         "daysPerWeek": 7,
         "injectionTimingOptions": [
           "Any consistent time"
@@ -10809,10 +11668,21 @@
         },
         "route": "Subcutaneous",
         "notes": "20 mcg once daily (8 units at 250 mcg/mL). 1 unit = 2.5 mcg.",
-        "siteReview": "week label: 37 daily administrations (one-vial arithmetic)"
+        "titration": [
+          {
+            "weeks": "1+",
+            "dose": 20.0,
+            "units": 8
+          }
+        ],
+        "siteVerified": "2026-12-15",
+        "siteManual": true,
+        "siteNote": "One 750 mcg vial = about 37 daily doses.",
+        "vialAmount": 750.0,
+        "vialLabel": "0.75 mg"
       },
       "reconstitution": {
-        "bacWaterML": 3.0,
+        "bacWaterML": 3,
         "concentrationMgPerML": 0.25,
         "shelfLifeDays": 28,
         "concentrationMcgPerML": 250.0,
